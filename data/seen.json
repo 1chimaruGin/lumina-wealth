@@ -1,5 +1,5 @@
 {
-  "count": 876,
+  "count": 888,
   "items": {
     "002beefa35c739dc": {
       "first_seen": "2026-10-27",
@@ -320,6 +320,11 @@
       "first_seen": "2026-09-21",
       "source": "hn_show",
       "title": "Show HN: Gdocs-me-up: a high-fidelity Google Docs exporter"
+    },
+    "124067d1f8103d8c": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
     },
     "1287b03e5be07bb6": {
       "first_seen": "2026-09-17",
@@ -656,6 +661,11 @@
       "source": "hn_ask",
       "title": "Ask HN: What is the state of self-hosting email in 2026?"
     },
+    "2981e7e03d916fba": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
+    },
     "29e9658fc03818e7": {
       "first_seen": "2026-11-12",
       "source": "marketwatch",
@@ -700,6 +710,11 @@
       "first_seen": "2026-09-30",
       "source": "marketwatch",
       "title": "Junk bonds are heading for worst month since 2022 after punishing global selloff"
+    },
+    "2b64f422fe087af0": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
     },
     "2b6dc67e5ac6a764": {
       "first_seen": "2026-11-06",
@@ -1226,6 +1241,11 @@
       "source": "hn_show",
       "title": "Show HN: Museum of Numbers"
     },
+    "45fec4c821ec0e7f": {
+      "first_seen": "2026-11-30",
+      "source": "hn_ask",
+      "title": "I was hired by an AI agent"
+    },
     "463ffc77f7161b15": {
       "first_seen": "2026-10-23",
       "source": "hn_show",
@@ -1335,6 +1355,11 @@
       "first_seen": "2026-11-03",
       "source": "hn_show",
       "title": "Show HN: Warsaw in voxels – an interactive 3D map of the city centre"
+    },
+    "4c34d3e22340b644": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images"
     },
     "4c44ba8727c5a9fb": {
       "first_seen": "2026-10-21",
@@ -2396,6 +2421,11 @@
       "source": "hn_show",
       "title": "Show HN: Ax-check.com – Can agents use your product?"
     },
+    "838f36571ffdda95": {
+      "first_seen": "2026-11-30",
+      "source": "ft_companies",
+      "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival"
+    },
     "83d972a9b2df7a88": {
       "first_seen": "2026-10-13",
       "source": "marketwatch",
@@ -2641,6 +2671,11 @@
       "source": "hn_show",
       "title": "Show HN: Quake ported to safe Rust, playable in browser"
     },
+    "91a1bade31a290a3": {
+      "first_seen": "2026-11-30",
+      "source": "marketwatch",
+      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
+    },
     "91dd07bfecbe334c": {
       "first_seen": "2026-11-22",
       "source": "hn_show",
@@ -2825,6 +2860,11 @@
       "first_seen": "2026-11-26",
       "source": "hn_ask",
       "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?"
+    },
+    "9d99aa1e89c4b8a9": {
+      "first_seen": "2026-11-30",
+      "source": "awealthofcommonsense",
+      "title": "Is It Harder to be a Long-Term Investor Today?"
     },
     "9dc6be4c8edededb": {
       "first_seen": "2026-10-25",
@@ -3406,6 +3446,11 @@
       "source": "coindesk",
       "title": "Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases"
     },
+    "becbc7a6fa595436": {
+      "first_seen": "2026-11-30",
+      "source": "ft_companies",
+      "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners"
+    },
     "becfd432b03324ca": {
       "first_seen": "2026-11-20",
       "source": "ft_companies",
@@ -3916,6 +3961,11 @@
       "source": "hn_show",
       "title": "Show HN: Ranet3 – High performance policy routed IPsec mesh SD-WAN"
     },
+    "e03d97fc25a0e7e7": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: I made a tiny live replica of SFO"
+    },
     "e051f0f7e469a78c": {
       "first_seen": "2026-10-25",
       "source": "hn_show",
@@ -4050,6 +4100,11 @@
       "first_seen": "2026-10-17",
       "source": "ft_companies",
       "title": "Big Tech stocks suffer biggest weekly drop since ‘liberation day’"
+    },
+    "e8bd01b2f10bd64f": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: Archive95, an independent archive of the early web"
     },
     "e8ed40cc9955e3cb": {
       "first_seen": "2026-11-10",
@@ -4255,6 +4310,11 @@
       "first_seen": "2026-09-17",
       "source": "awealthofcommonsense",
       "title": "Why Are Valuations Falling in a Bull Market?"
+    },
+    "f6c740c76ab1f0df": {
+      "first_seen": "2026-11-30",
+      "source": "hn_show",
+      "title": "Show HN: A free online PDF editor that runs in the browser"
     },
     "f76d02742cac31c7": {
       "first_seen": "2026-10-11",
