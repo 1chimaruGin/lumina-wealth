@@ -1,5 +1,5 @@
 {
-  "count": 888,
+  "count": 900,
   "items": {
     "002beefa35c739dc": {
       "first_seen": "2026-10-27",
@@ -1421,6 +1421,11 @@
       "source": "reddit_builders",
       "title": "Looking for SaaS project ideas that solve real world problems"
     },
+    "50dd8fdd6ad6b2f0": {
+      "first_seen": "2026-12-01",
+      "source": "nikkei_asia",
+      "title": "Japanese companies aim to spur tourist spending under new tax-free system"
+    },
     "50e888fb9132ba09": {
       "first_seen": "2026-10-03",
       "source": "hn_ask",
@@ -1561,6 +1566,11 @@
       "source": "hn_show",
       "title": "Show HN: Birds as Code"
     },
+    "567321e0fee9a62c": {
+      "first_seen": "2026-12-01",
+      "source": "hn_show",
+      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit"
+    },
     "569ae022ea2f0e60": {
       "first_seen": "2026-09-24",
       "source": "reddit_sideproject",
@@ -1655,6 +1665,11 @@
       "first_seen": "2026-11-04",
       "source": "ofdollarsanddata",
       "title": "How Many Americans Are Millionaires?"
+    },
+    "5c206e1efeb9cae8": {
+      "first_seen": "2026-12-01",
+      "source": "hn_ask",
+      "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?"
     },
     "5c4f352f53a33584": {
       "first_seen": "2026-11-15",
@@ -2026,6 +2041,11 @@
       "source": "reddit_builders",
       "title": "Needed a faster way to check IFC models without launching desktop software, so I built a lightweight browser viewer (Apache-2.0)"
     },
+    "6e1a726c4b3b580b": {
+      "first_seen": "2026-12-01",
+      "source": "hn_ask",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed"
+    },
     "6e93a757e35ab48f": {
       "first_seen": "2026-10-29",
       "source": "reddit_builders",
@@ -2260,6 +2280,11 @@
       "first_seen": "2026-11-18",
       "source": "hn_show",
       "title": "Show HN: Rbit – Self Hosted Git Forge in Rust"
+    },
+    "787948ec65aebbc9": {
+      "first_seen": "2026-12-01",
+      "source": "ft_companies",
+      "title": "UK commits extra £2.2bn to troubled Ajax programme despite damning report"
     },
     "79207398062de82e": {
       "first_seen": "2026-11-28",
@@ -2511,6 +2536,11 @@
       "source": "nikkei_asia",
       "title": "Japan's tourist spending windfall shrinks as Chinese visitors plunge"
     },
+    "891ac61846fee6ba": {
+      "first_seen": "2026-12-01",
+      "source": "hn_ask",
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond"
+    },
     "894ca695df68e574": {
       "first_seen": "2026-10-04",
       "source": "marginalrevolution",
@@ -2706,6 +2736,11 @@
       "source": "marketwatch",
       "title": "The Social Security Administration wants more babies signed up for ‘Trump accounts.’ But there’s still a catch."
     },
+    "94823de199e2310e": {
+      "first_seen": "2026-12-01",
+      "source": "hn_show",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)"
+    },
     "948fbd4b8616e899": {
       "first_seen": "2026-10-26",
       "source": "reddit_builders",
@@ -2745,6 +2780,11 @@
       "first_seen": "2026-11-23",
       "source": "economist_fin",
       "title": "Saudi Arabia’s $1trn wealth pot suffers an identity crisis"
+    },
+    "965bb4d71a2bb6ba": {
+      "first_seen": "2026-12-01",
+      "source": "indicator",
+      "title": "The Killing of an Invasive Deer"
     },
     "96e7da2e2d90b9a4": {
       "first_seen": "2026-09-29",
@@ -3536,6 +3576,11 @@
       "source": "hn_show",
       "title": "Show HN: I put employees inside S&P 500 market-cap bubbles"
     },
+    "c31658f83713648a": {
+      "first_seen": "2026-12-01",
+      "source": "marketwatch",
+      "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?"
+    },
     "c3a14134953bd7c9": {
       "first_seen": "2026-10-19",
       "source": "hn_show",
@@ -3565,6 +3610,11 @@
       "first_seen": "2026-10-14",
       "source": "reddit_builders",
       "title": "Webmcp for your app ?"
+    },
+    "c6a43a45d7c87ff4": {
+      "first_seen": "2026-12-01",
+      "source": "hn_show",
+      "title": "Show HN: Pippin – Message your agents from any device"
     },
     "c6b64c6f66589d18": {
       "first_seen": "2026-11-04",
@@ -3825,6 +3875,11 @@
       "first_seen": "2026-11-11",
       "source": "hn_show",
       "title": "Show HN: A 15 MB self-hosted Netflix and Spotify for your media server"
+    },
+    "d74e2f5d4c28926b": {
+      "first_seen": "2026-12-01",
+      "source": "hn_show",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens"
     },
     "d7608f1b23b7d603": {
       "first_seen": "2026-11-12",
@@ -4145,6 +4200,11 @@
       "first_seen": "2026-10-28",
       "source": "hn_ask",
       "title": "Ask HN: Is it not possible to enroll for Apple Developer anymore?"
+    },
+    "eafd373d362f796f": {
+      "first_seen": "2026-12-01",
+      "source": "hn_show",
+      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck"
     },
     "eb728733a295bf87": {
       "first_seen": "2026-11-14",
