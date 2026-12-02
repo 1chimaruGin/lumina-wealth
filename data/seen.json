@@ -1,5 +1,5 @@
 {
-  "count": 912,
+  "count": 924,
   "items": {
     "002beefa35c739dc": {
       "first_seen": "2026-10-27",
@@ -846,6 +846,11 @@
       "source": "ft_companies",
       "title": "UK biodiesel industry attacks rejection of duties on cheaper US imports"
     },
+    "32b8aaeb57f582c1": {
+      "first_seen": "2026-12-03",
+      "source": "hn_show",
+      "title": "Show HN: Gully Cricket"
+    },
     "331037b7a40d5e0a": {
       "first_seen": "2026-10-11",
       "source": "coindesk",
@@ -1320,6 +1325,11 @@
       "first_seen": "2026-10-26",
       "source": "awealthofcommonsense",
       "title": "Talk Your Book: Investing in Single Stock Futures"
+    },
+    "49233f30508dab4f": {
+      "first_seen": "2026-12-03",
+      "source": "hn_show",
+      "title": "Show HN: Age of Empires II HD decompiled to C++, playable in the browser"
     },
     "494a98817cd2626d": {
       "first_seen": "2026-10-31",
@@ -1906,6 +1916,11 @@
       "source": "indicator",
       "title": "SNAP strains, youth baseball's class divide, and Meta's bug bounty"
     },
+    "6654c81a11bb9c90": {
+      "first_seen": "2026-12-03",
+      "source": "hn_show",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative"
+    },
     "6669707f3d1e3930": {
       "first_seen": "2026-11-06",
       "source": "hn_show",
@@ -2010,6 +2025,11 @@
       "first_seen": "2026-11-01",
       "source": "reddit_builders",
       "title": "Got 98+ Founding members in my SaaS post launching multi-lingual support"
+    },
+    "6c38f98d16c47ad3": {
+      "first_seen": "2026-12-03",
+      "source": "hn_ask",
+      "title": "Ask HN: How do independent engineers make a living from open-source work?"
     },
     "6cb1371eb8947994": {
       "first_seen": "2026-11-03",
@@ -2536,6 +2556,11 @@
       "source": "marketwatch",
       "title": "These surprising stocks could be some of the biggest drivers of S&P 500 earnings growth"
     },
+    "87e38cf4d0402398": {
+      "first_seen": "2026-12-03",
+      "source": "hn_ask",
+      "title": "Ask HN: Who is hiring? (December 2026)"
+    },
     "88362ab1cef9a649": {
       "first_seen": "2026-09-18",
       "source": "sethgodin",
@@ -2675,6 +2700,11 @@
       "first_seen": "2026-11-22",
       "source": "abnormalreturns",
       "title": "Friday links: people of honor"
+    },
+    "8f08d60b3313a5de": {
+      "first_seen": "2026-12-03",
+      "source": "hn_ask",
+      "title": "Ask HN: Who wants to be hired? (December 2026)"
     },
     "8f1df3eb2c3a7583": {
       "first_seen": "2026-11-21",
@@ -2986,10 +3016,20 @@
       "source": "hn_show",
       "title": "Show HN: OneDeploy – Managed open-source apps with nightly backups and TLS"
     },
+    "9f57847137a8a829": {
+      "first_seen": "2026-12-03",
+      "source": "hn_show",
+      "title": "Show HN: Code like a Viking (Hávamál programming language)"
+    },
     "9f652a2c4d20a371": {
       "first_seen": "2026-11-14",
       "source": "hn_show",
       "title": "Show HN: AgentRun – open-source, Self-improving Managed Agents"
+    },
+    "9f91f038f2dc9e63": {
+      "first_seen": "2026-12-03",
+      "source": "hn_show",
+      "title": "Show HN: Learn Japanese kanji by understanding their parts"
     },
     "a03656ddad0f54fd": {
       "first_seen": "2026-10-19",
@@ -3431,6 +3471,11 @@
       "source": "hn_show",
       "title": "Show HN: Koi.rest – watch some fish and regain your balance"
     },
+    "b81508ce7e31100e": {
+      "first_seen": "2026-12-03",
+      "source": "planetmoney",
+      "title": "Remembering Warren Buffett’s big bet"
+    },
     "b82a9e9571df3927": {
       "first_seen": "2026-10-31",
       "source": "hn_ask",
@@ -3486,10 +3531,20 @@
       "source": "hn_show",
       "title": "Show HN: To Honor Sir Patrick Stewart, Enjoy the TNG Episode Guessing Game"
     },
+    "bc0a5f40b1abe157": {
+      "first_seen": "2026-12-03",
+      "source": "ft_companies",
+      "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’"
+    },
     "bc416201cfee9126": {
       "first_seen": "2026-09-27",
       "source": "hn_show",
       "title": "Show HN: Doom or Bloom, map your AI worldview"
+    },
+    "bcb381f847bb556b": {
+      "first_seen": "2026-12-03",
+      "source": "ft_companies",
+      "title": "Healey’s defence plan is too reliant on other people’s war chests"
     },
     "bcedd58cb29bc178": {
       "first_seen": "2026-11-15",
@@ -3665,6 +3720,11 @@
       "first_seen": "2026-12-02",
       "source": "hn_show",
       "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device"
+    },
+    "c7c93b479cd9bb7d": {
+      "first_seen": "2026-12-03",
+      "source": "ft_companies",
+      "title": "FT Wealth: December"
     },
     "c851d13813897def": {
       "first_seen": "2026-09-24",
