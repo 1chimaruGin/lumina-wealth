@@ -1,5 +1,5 @@
 {
-  "count": 924,
+  "count": 936,
   "items": {
     "002beefa35c739dc": {
       "first_seen": "2026-10-27",
@@ -120,6 +120,11 @@
       "first_seen": "2026-11-15",
       "source": "marginalrevolution",
       "title": "Are we witnessing an intelligence explosion?"
+    },
+    "0650c97d517b76a0": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios"
     },
     "06a00580e9d43bf3": {
       "first_seen": "2026-11-03",
@@ -526,6 +531,11 @@
       "source": "reddit_builders",
       "title": "How can I publish my SaaS to windows?"
     },
+    "1fb169c9a76c9499": {
+      "first_seen": "2026-12-04",
+      "source": "bbc_business",
+      "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars"
+    },
     "2073550217e33683": {
       "first_seen": "2026-10-29",
       "source": "hn_show",
@@ -656,6 +666,11 @@
       "source": "hn_show",
       "title": "Show HN: Opus 5.5 made a fully featured Figma clone in 3 hours / 8 prompts"
     },
+    "28c8a2b091a8674d": {
+      "first_seen": "2026-12-04",
+      "source": "bbc_business",
+      "title": "Where will Warren Buffett's billions go?"
+    },
     "290e94fd146cae35": {
       "first_seen": "2026-10-20",
       "source": "marketwatch",
@@ -700,6 +715,11 @@
       "first_seen": "2026-09-19",
       "source": "awealthofcommonsense",
       "title": "5% Bond Yields"
+    },
+    "2b107948bcd05ed6": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance"
     },
     "2b40b585359d0124": {
       "first_seen": "2026-11-14",
@@ -861,6 +881,11 @@
       "source": "hn_show",
       "title": "Show HN: Umbrella – macOS app to capture audio from any app"
     },
+    "332cd10de9a8b99b": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC"
+    },
     "334a6646400953dd": {
       "first_seen": "2026-09-28",
       "source": "hn_show",
@@ -875,6 +900,11 @@
       "first_seen": "2026-10-20",
       "source": "hn_show",
       "title": "Show HN: KiviDB, a faster Redis-compatible memory database and vector cache"
+    },
+    "33a8c4d5f9d8f69c": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs"
     },
     "33b960f5d23aee12": {
       "first_seen": "2026-10-15",
@@ -1581,6 +1611,11 @@
       "source": "hn_show",
       "title": "Show HN: PaperMono, e-ink fridge magnet shopping list with mobile web page"
     },
+    "54e82f16d892d9d5": {
+      "first_seen": "2026-12-04",
+      "source": "awealthofcommonsense",
+      "title": "Do Retirees Have Too Much Money in the Stock Market?"
+    },
     "55aa1dc18cbb251b": {
       "first_seen": "2026-11-09",
       "source": "hn_show",
@@ -1735,6 +1770,11 @@
       "first_seen": "2026-11-14",
       "source": "marketwatch",
       "title": "If you could change one thing about caregiving, what would it be?"
+    },
+    "5d6392635f45e981": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust"
     },
     "5d63c736fb7cf98e": {
       "first_seen": "2026-10-05",
@@ -2186,6 +2226,11 @@
       "source": "hn_show",
       "title": "Show HN: Jevman – AI decision models play Pac-Man"
     },
+    "7307a9c47def3ad5": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU"
+    },
     "7311406471007f4b": {
       "first_seen": "2026-11-19",
       "source": "hn_ask",
@@ -2496,6 +2541,11 @@
       "source": "ft_companies",
       "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival"
     },
+    "839da9410b28ed4d": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts"
+    },
     "83d972a9b2df7a88": {
       "first_seen": "2026-10-13",
       "source": "marketwatch",
@@ -2770,6 +2820,11 @@
       "first_seen": "2026-11-17",
       "source": "nikkei_asia",
       "title": "China's economy softens across the board as factory output, spending slow"
+    },
+    "927402cf20a7474f": {
+      "first_seen": "2026-12-04",
+      "source": "hn_show",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs"
     },
     "928727e5fe5c949c": {
       "first_seen": "2026-09-17",
@@ -3850,6 +3905,11 @@
       "first_seen": "2026-09-26",
       "source": "hn_show",
       "title": "Show HN: Radix – Visual UI for agentic programming"
+    },
+    "d03fd7e8940c2fa4": {
+      "first_seen": "2026-12-04",
+      "source": "nikkei_asia",
+      "title": "Takaichi's tax cut push crowds out plans for more defense spending"
     },
     "d055b625ae405aa6": {
       "first_seen": "2026-10-14",
