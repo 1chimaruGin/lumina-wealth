@@ -1,5 +1,5 @@
 {
-  "count": 936,
+  "count": 948,
   "items": {
     "002beefa35c739dc": {
       "first_seen": "2026-10-27",
@@ -20,6 +20,11 @@
       "first_seen": "2026-10-09",
       "source": "marketwatch",
       "title": "The Treasury market is facing a crucial vote of investor confidence"
+    },
+    "00e22dcb26eb94f1": {
+      "first_seen": "2026-12-05",
+      "source": "bbc_business",
+      "title": "Number of billionaires hits record high, banking giant says"
     },
     "00f9a35730188d0a": {
       "first_seen": "2026-10-26",
@@ -670,6 +675,11 @@
       "first_seen": "2026-12-04",
       "source": "bbc_business",
       "title": "Where will Warren Buffett's billions go?"
+    },
+    "28d0659e63f4cdc6": {
+      "first_seen": "2026-12-05",
+      "source": "hn_ask",
+      "title": "Ask HN: Should kids today learn programming or jump to directing agents"
     },
     "290e94fd146cae35": {
       "first_seen": "2026-10-20",
@@ -1666,6 +1676,11 @@
       "source": "marketwatch",
       "title": "Trump’s Iran war has changed the future of Social Security"
     },
+    "577d91c08063c6e7": {
+      "first_seen": "2026-12-05",
+      "source": "hn_show",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
+    },
     "587281d93e4949fe": {
       "first_seen": "2026-10-14",
       "source": "hn_show",
@@ -2106,6 +2121,11 @@
       "source": "hn_show",
       "title": "Show HN: Impossible Machines: declaratively program the physical world"
     },
+    "6d7618e57e7f95d9": {
+      "first_seen": "2026-12-05",
+      "source": "bbc_business",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away"
+    },
     "6d94eabab0b15f71": {
       "first_seen": "2026-09-27",
       "source": "hn_show",
@@ -2235,6 +2255,11 @@
       "first_seen": "2026-11-19",
       "source": "hn_ask",
       "title": "Codeberg seems to have vanished from DNS"
+    },
+    "73136751e6abc7aa": {
+      "first_seen": "2026-12-05",
+      "source": "hn_show",
+      "title": "Show HN: Fuck it – how I surrendered my privacy to agents"
     },
     "7320319a1718b24e": {
       "first_seen": "2026-10-02",
@@ -3026,6 +3051,11 @@
       "source": "hn_ask",
       "title": "Open-source, cross-harness memory for AI agents"
     },
+    "9e1904ce12d08c02": {
+      "first_seen": "2026-12-05",
+      "source": "ft_companies",
+      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat"
+    },
     "9e1ed62749839d21": {
       "first_seen": "2026-11-28",
       "source": "ft_companies",
@@ -3186,6 +3216,11 @@
       "source": "hn_show",
       "title": "Show HN: Guitoro, a virtual guitar you strum with your keyboard"
     },
+    "a575c265e88cb0b2": {
+      "first_seen": "2026-12-05",
+      "source": "hn_ask",
+      "title": "Ask HN: What non-AI products are you working on?"
+    },
     "a5a1e66d3b1e8f47": {
       "first_seen": "2026-11-07",
       "source": "hn_ask",
@@ -3255,6 +3290,11 @@
       "first_seen": "2026-10-08",
       "source": "reddit_builders",
       "title": "I’m looking for some honest advice from people who have actually bought or sold small SaaS products."
+    },
+    "a94fb36c5136298b": {
+      "first_seen": "2026-12-05",
+      "source": "hn_show",
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch"
     },
     "a9d1da02010a0270": {
       "first_seen": "2026-10-26",
@@ -3626,6 +3666,11 @@
       "source": "marketwatch",
       "title": "China’s hottest stocks these days have one thing in common: names that sound like sheep"
     },
+    "be118404cd444b46": {
+      "first_seen": "2026-12-05",
+      "source": "hn_show",
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup"
+    },
     "bea9afe10cbe8efa": {
       "first_seen": "2026-11-26",
       "source": "hn_show",
@@ -3860,6 +3905,11 @@
       "first_seen": "2026-10-22",
       "source": "ft_companies",
       "title": "Meta agrees deal to keep Zuckerberg in California despite wealth tax proposal"
+    },
+    "cc915a93e0c513fa": {
+      "first_seen": "2026-12-05",
+      "source": "abnormalreturns",
+      "title": "Personal finance links: saving heartache"
     },
     "cd69215e60e4b7a4": {
       "first_seen": "2026-09-21",
@@ -4166,6 +4216,11 @@
       "source": "hn_show",
       "title": "Show HN: Yavashark: I've Built a JavaScript Engine Every Day for 950 Days"
     },
+    "de93d36731271a93": {
+      "first_seen": "2026-12-05",
+      "source": "hn_ask",
+      "title": "The New York Times is shutting down their API"
+    },
     "ded0e18f39e00679": {
       "first_seen": "2026-09-26",
       "source": "ft_companies",
@@ -4345,6 +4400,11 @@
       "first_seen": "2026-10-17",
       "source": "hn_show",
       "title": "Show HN: Sygal – Convert PDFs, scans and web pages to Markdown, locally"
+    },
+    "ea140642dfa55dcc": {
+      "first_seen": "2026-12-05",
+      "source": "hn_show",
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator"
     },
     "ea90d022311e9479": {
       "first_seen": "2026-09-18",
