@@ -1,6 +1,11 @@
 {
-  "count": 948,
+  "count": 960,
   "items": {
+    "0011f826a1d9a10a": {
+      "first_seen": "2026-12-06",
+      "source": "hn_ask",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?"
+    },
     "002beefa35c739dc": {
       "first_seen": "2026-10-27",
       "source": "reddit_builders",
@@ -125,6 +130,11 @@
       "first_seen": "2026-11-15",
       "source": "marginalrevolution",
       "title": "Are we witnessing an intelligence explosion?"
+    },
+    "0596a6fc033831b9": {
+      "first_seen": "2026-12-06",
+      "source": "hn_show",
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique"
     },
     "0650c97d517b76a0": {
       "first_seen": "2026-12-04",
@@ -330,6 +340,11 @@
       "first_seen": "2026-09-21",
       "source": "hn_show",
       "title": "Show HN: Gdocs-me-up: a high-fidelity Google Docs exporter"
+    },
+    "121866df961c3b6b": {
+      "first_seen": "2026-12-06",
+      "source": "ft_companies",
+      "title": "Where have all the ‘cushy’ retirement jobs gone?"
     },
     "124067d1f8103d8c": {
       "first_seen": "2026-11-30",
@@ -681,6 +696,11 @@
       "source": "hn_ask",
       "title": "Ask HN: Should kids today learn programming or jump to directing agents"
     },
+    "28da1f91b2164e3a": {
+      "first_seen": "2026-12-06",
+      "source": "marketwatch",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
     "290e94fd146cae35": {
       "first_seen": "2026-10-20",
       "source": "marketwatch",
@@ -960,6 +980,11 @@
       "first_seen": "2026-11-16",
       "source": "hn_show",
       "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax"
+    },
+    "356c1d0b305cb2b7": {
+      "first_seen": "2026-12-06",
+      "source": "hn_ask",
+      "title": "Ask HN: What are you working on? (December 2026)"
     },
     "3587cfcfff14264d": {
       "first_seen": "2026-11-23",
@@ -1680,6 +1705,11 @@
       "first_seen": "2026-12-05",
       "source": "hn_show",
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
+    },
+    "582131a7fe8952fe": {
+      "first_seen": "2026-12-06",
+      "source": "hn_show",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads"
     },
     "587281d93e4949fe": {
       "first_seen": "2026-10-14",
@@ -2561,6 +2591,11 @@
       "source": "hn_show",
       "title": "Show HN: Ax-check.com – Can agents use your product?"
     },
+    "82fc1ecdb0cacf24": {
+      "first_seen": "2026-12-06",
+      "source": "ft_companies",
+      "title": "UK pharma bill set to fall despite deal with Trump to spend more"
+    },
     "838f36571ffdda95": {
       "first_seen": "2026-11-30",
       "source": "ft_companies",
@@ -2730,6 +2765,11 @@
       "first_seen": "2026-09-17",
       "source": "hn_show",
       "title": "Show HN: Swift-Qwen3.8-27B, -58.3% thinking, x1.95 speed, accuracy of xhigh"
+    },
+    "8c3fad3c2d2317d0": {
+      "first_seen": "2026-12-06",
+      "source": "awealthofcommonsense",
+      "title": "Are Baby Boomers Recession-Resistant?"
     },
     "8caf905bf681196c": {
       "first_seen": "2026-09-18",
@@ -3111,6 +3151,11 @@
       "source": "hn_show",
       "title": "Show HN: AgentRun – open-source, Self-improving Managed Agents"
     },
+    "9f8e15b1de489ad9": {
+      "first_seen": "2026-12-06",
+      "source": "hn_show",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2"
+    },
     "9f91f038f2dc9e63": {
       "first_seen": "2026-12-03",
       "source": "hn_show",
@@ -3475,6 +3520,11 @@
       "first_seen": "2026-11-01",
       "source": "ft_companies",
       "title": "US tech stocks tumble as concerns over AI spending intensify"
+    },
+    "b450e551abb74931": {
+      "first_seen": "2026-12-06",
+      "source": "hn_show",
+      "title": "Show HN: Plastic disk force chain simulator"
     },
     "b4840a985d26f811": {
       "first_seen": "2026-09-19",
@@ -4191,6 +4241,11 @@
       "source": "economist_fin",
       "title": "In search of tax alpha"
     },
+    "dd23b6754dfdde09": {
+      "first_seen": "2026-12-06",
+      "source": "hn_show",
+      "title": "Show HN: My little VHS digitization project that turned into a family archive"
+    },
     "dd482db15e1f035b": {
       "first_seen": "2026-10-06",
       "source": "hn_show",
@@ -4410,6 +4465,11 @@
       "first_seen": "2026-09-18",
       "source": "hn_show",
       "title": "Show HN: Craigslist for agent skills, curated by a human"
+    },
+    "eaa156d8ea49fd5d": {
+      "first_seen": "2026-12-06",
+      "source": "hn_show",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
     },
     "eab9539b71f3f59c": {
       "first_seen": "2026-09-19",
