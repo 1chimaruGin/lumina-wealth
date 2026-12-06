@@ -1,5 +1,5 @@
 {
-  "count": 960,
+  "count": 972,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -376,6 +376,11 @@
       "source": "hn_show",
       "title": "Show HN: Pi pod – Run your pi coding agent in sandboxes on your own server"
     },
+    "13fdfca7733d1562": {
+      "first_seen": "2026-12-07",
+      "source": "hn_ask",
+      "title": "Ask HN: Will we need gyms for our brains in the age of AI?"
+    },
     "14242a0d03562ba4": {
       "first_seen": "2026-10-21",
       "source": "hn_show",
@@ -495,6 +500,11 @@
       "first_seen": "2026-11-24",
       "source": "hn_show",
       "title": "Show HN: I used Fable to make an open source 80s-style Skyrim browser game"
+    },
+    "1c82148664f36ccb": {
+      "first_seen": "2026-12-07",
+      "source": "marketwatch",
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
     },
     "1cf9d162bd34860a": {
       "first_seen": "2026-11-06",
@@ -1020,6 +1030,11 @@
       "first_seen": "2026-11-10",
       "source": "hn_show",
       "title": "Show HN: JavaScript web apps with WASM layout and GPU rendering in 280 KB"
+    },
+    "371bac428f27bd7c": {
+      "first_seen": "2026-12-07",
+      "source": "hn_show",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
     },
     "376c796fbe430399": {
       "first_seen": "2026-09-23",
@@ -2051,6 +2066,11 @@
       "source": "awealthofcommonsense",
       "title": "What’s the Right Level of Interest Rates For the Economy?"
     },
+    "6894eb2de6a0e095": {
+      "first_seen": "2026-12-07",
+      "source": "hn_ask",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?"
+    },
     "68a8443cc3d881a6": {
       "first_seen": "2026-09-19",
       "source": "hn_ask",
@@ -2391,6 +2411,11 @@
       "source": "bbc_business",
       "title": "Government 'looking seriously' at banning under-16s from Vinted and eBay"
     },
+    "77302414b19b44c1": {
+      "first_seen": "2026-12-07",
+      "source": "ft_companies",
+      "title": "Man City leaders rebuked in full misconduct ruling"
+    },
     "7737ad254ded6080": {
       "first_seen": "2026-09-23",
       "source": "hn_show",
@@ -2501,6 +2526,11 @@
       "source": "bbc_business",
       "title": "Californians reject wealth tax for billionaires"
     },
+    "7d86902d25513969": {
+      "first_seen": "2026-12-07",
+      "source": "abnormalreturns",
+      "title": "Sunday links: preternaturally unflappable"
+    },
     "7da2495c97e2ebe7": {
       "first_seen": "2026-10-29",
       "source": "marketwatch",
@@ -2595,6 +2625,11 @@
       "first_seen": "2026-12-06",
       "source": "ft_companies",
       "title": "UK pharma bill set to fall despite deal with Trump to spend more"
+    },
+    "83360f162e3e9173": {
+      "first_seen": "2026-12-07",
+      "source": "hn_show",
+      "title": "Show HN: Tacit, silent speech headphones that work without calibration"
     },
     "838f36571ffdda95": {
       "first_seen": "2026-11-30",
@@ -2756,6 +2791,11 @@
       "source": "hn_show",
       "title": "Show HN: AgentRun: DSL to turn agents into workflows"
     },
+    "8bf7db41037ada85": {
+      "first_seen": "2026-12-07",
+      "source": "hn_show",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
+    },
     "8c286b055cc0e963": {
       "first_seen": "2026-10-09",
       "source": "bbc_business",
@@ -2860,6 +2900,11 @@
       "first_seen": "2026-10-07",
       "source": "marketwatch",
       "title": "Google makes a fresh bet on nuclear power as the AI energy crunch intensifies"
+    },
+    "9100698699f4e012": {
+      "first_seen": "2026-12-07",
+      "source": "marketwatch",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     "913625feb7cf57af": {
       "first_seen": "2026-11-29",
@@ -3125,6 +3170,11 @@
       "first_seen": "2026-11-23",
       "source": "hn_show",
       "title": "Show HN: I built a game where you are an LLM's subagent"
+    },
+    "9f01c2f36645d1e7": {
+      "first_seen": "2026-12-07",
+      "source": "hn_show",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project"
     },
     "9f16b8b1938ff02c": {
       "first_seen": "2026-11-15",
@@ -4096,6 +4146,11 @@
       "source": "reddit_builders",
       "title": "250 signups, 50% activation rate, but only 2 paying customers. What am I missing?"
     },
+    "d565a6855e951d74": {
+      "first_seen": "2026-12-07",
+      "source": "hn_show",
+      "title": "Show HN: Turaen / Local-first AI coding workspace for Windows"
+    },
     "d5844b51c3278a55": {
       "first_seen": "2026-10-01",
       "source": "hn_show",
@@ -4225,6 +4280,11 @@
       "first_seen": "2026-11-07",
       "source": "abnormalreturns",
       "title": "Thursday links: having an answer"
+    },
+    "db631c2a3324db9b": {
+      "first_seen": "2026-12-07",
+      "source": "hn_show",
+      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps"
     },
     "dbb06f4b858fb0a2": {
       "first_seen": "2026-09-21",
