@@ -1,5 +1,5 @@
 {
-  "count": 972,
+  "count": 984,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -186,6 +186,11 @@
       "source": "ft_companies",
       "title": "National Crime Agency wins freezing order over £15mn London flat"
     },
+    "0b0f109c7e7b28dd": {
+      "first_seen": "2026-12-08",
+      "source": "awealthofcommonsense",
+      "title": "What I Learned From Warren Buffett"
+    },
     "0b540d37febda4a8": {
       "first_seen": "2026-09-24",
       "source": "hn_show",
@@ -265,6 +270,11 @@
       "first_seen": "2026-10-19",
       "source": "hn_show",
       "title": "Show HN: Sphinx – A hook that quizzes you on your AI's code before shipping"
+    },
+    "0e83a890f5986210": {
+      "first_seen": "2026-12-08",
+      "source": "bbc_business",
+      "title": "Report calls for government spending transparency"
     },
     "0ea575d9c4e561dc": {
       "first_seen": "2026-09-21",
@@ -405,6 +415,11 @@
       "first_seen": "2026-10-04",
       "source": "hn_show",
       "title": "Show HN: Made an open-source Lego AI generator"
+    },
+    "164b762a771ee33a": {
+      "first_seen": "2026-12-08",
+      "source": "producthunt",
+      "title": "Spyfolio"
     },
     "16dc45523745c64d": {
       "first_seen": "2026-11-28",
@@ -676,6 +691,11 @@
       "source": "ft_companies",
       "title": "Investors trim growth bets over fears of US economy’s AI exposure"
     },
+    "27d3bc1315282e1f": {
+      "first_seen": "2026-12-08",
+      "source": "hn_ask",
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?"
+    },
     "2855c72d82b82b45": {
       "first_seen": "2026-10-13",
       "source": "hn_show",
@@ -840,6 +860,11 @@
       "first_seen": "2026-12-02",
       "source": "hn_show",
       "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
+    },
+    "2e308c4c1a3f7cb0": {
+      "first_seen": "2026-12-08",
+      "source": "hn_show",
+      "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features"
     },
     "2e872540e50a8ee3": {
       "first_seen": "2026-09-28",
@@ -1435,6 +1460,11 @@
       "first_seen": "2026-09-22",
       "source": "hn_show",
       "title": "Show HN: Drop – A rootless Linux sandbox with gVisor support"
+    },
+    "4b7252e87ab194e6": {
+      "first_seen": "2026-12-08",
+      "source": "nikkei_asia",
+      "title": "China calls for party discipline to keep economy stable in 2027"
     },
     "4b794ebcf4fa144c": {
       "first_seen": "2026-10-03",
@@ -2061,6 +2091,11 @@
       "source": "hn_show",
       "title": "Show HN: jevals – replacing LLM judges with typed Jev decisions"
     },
+    "67cd336307931de8": {
+      "first_seen": "2026-12-08",
+      "source": "hn_show",
+      "title": "Show HN: Low-Poly Version of Helsinki"
+    },
     "68311c89f6595a23": {
       "first_seen": "2026-10-18",
       "source": "awealthofcommonsense",
@@ -2620,6 +2655,11 @@
       "first_seen": "2026-09-18",
       "source": "hn_show",
       "title": "Show HN: Ax-check.com – Can agents use your product?"
+    },
+    "828f1d1e4b7b70a9": {
+      "first_seen": "2026-12-08",
+      "source": "bbc_business",
+      "title": "Are you already spending too much? Here's how to stop"
     },
     "82fc1ecdb0cacf24": {
       "first_seen": "2026-12-06",
@@ -3436,6 +3476,11 @@
       "source": "hn_ask",
       "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?"
     },
+    "acdc81f6f3f93367": {
+      "first_seen": "2026-12-08",
+      "source": "hn_show",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
+    },
     "ad4d9bf888fcb213": {
       "first_seen": "2026-11-12",
       "source": "hn_show",
@@ -3885,6 +3930,11 @@
       "first_seen": "2026-10-26",
       "source": "coindesk",
       "title": "UK banks face 10,000 complaints in 3 months over crypto restrictions"
+    },
+    "c4428119929b1e51": {
+      "first_seen": "2026-12-08",
+      "source": "hn_show",
+      "title": "Show HN: German Enigma Machine Walkthrough"
     },
     "c4479fafdff7b0f4": {
       "first_seen": "2026-10-01",
@@ -4446,6 +4496,11 @@
       "source": "reddit_builders",
       "title": "Posso lanciare una SaaS per 30 giorni con Lemon Squeezy senza partita IVA italiana?"
     },
+    "e5bf94c4fb0fb7a1": {
+      "first_seen": "2026-12-08",
+      "source": "hn_show",
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts"
+    },
     "e6753b8422696224": {
       "first_seen": "2026-10-13",
       "source": "hn_show",
@@ -4625,6 +4680,11 @@
       "first_seen": "2026-09-17",
       "source": "hn_ask",
       "title": "Neovim have a ~$800k Bitcoin donation sitting untouched since 2023"
+    },
+    "efd8f3fdf12f4187": {
+      "first_seen": "2026-12-08",
+      "source": "hn_show",
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements"
     },
     "f00530e1d5e94b4a": {
       "first_seen": "2026-11-05",
