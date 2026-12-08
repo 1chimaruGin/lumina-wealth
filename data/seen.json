@@ -1,5 +1,5 @@
 {
-  "count": 984,
+  "count": 996,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -345,6 +345,11 @@
       "first_seen": "2026-11-20",
       "source": "hn_show",
       "title": "Show HN: Robotics needs better CAD, so I wrote a B-rep kernel and 3,487 tests"
+    },
+    "11bc17084bf48e7b": {
+      "first_seen": "2026-12-09",
+      "source": "hn_ask",
+      "title": "Ask HN: How do I make less mistakes?"
     },
     "11dba99efb7b77f7": {
       "first_seen": "2026-09-21",
@@ -2291,6 +2296,11 @@
       "source": "hn_ask",
       "title": "Ask HN: How to deal with shipping AI-written code you don't understand?"
     },
+    "7146a2c9412fa2a4": {
+      "first_seen": "2026-12-09",
+      "source": "hn_show",
+      "title": "Show HN: A map of where your savings would last a lifetime"
+    },
     "7168a868b9419878": {
       "first_seen": "2026-11-06",
       "source": "reddit_builders",
@@ -2386,6 +2396,11 @@
       "source": "hn_show",
       "title": "Show HN: Hack – my Hacker News mobile client now lets you block AI posts"
     },
+    "746e36a1457dfadf": {
+      "first_seen": "2026-12-09",
+      "source": "hn_ask",
+      "title": "Ten years ago I asked HN for help"
+    },
     "74d816fb25305bd5": {
       "first_seen": "2026-11-25",
       "source": "hn_show",
@@ -2410,6 +2425,11 @@
       "first_seen": "2026-10-23",
       "source": "ft_companies",
       "title": "UK waters down ‘fit and proper’ rules set up to hold bankers to account"
+    },
+    "753f9a9421aad3af": {
+      "first_seen": "2026-12-09",
+      "source": "ofdollarsanddata",
+      "title": "What it Took to Be Warren Buffett"
     },
     "75595565cfa7bcfd": {
       "first_seen": "2026-10-29",
@@ -2475,6 +2495,11 @@
       "first_seen": "2026-10-05",
       "source": "hn_show",
       "title": "Show HN: Thoreau BASIC – What if BASIC hadn't gone out of fashion?"
+    },
+    "7826ccb5e1d3c1f9": {
+      "first_seen": "2026-12-09",
+      "source": "marketwatch",
+      "title": "I’m 70, on Social Security and working, but it isn’t enough. What now?"
     },
     "7859879abc853f1e": {
       "first_seen": "2026-10-06",
@@ -2886,6 +2911,11 @@
       "source": "marketwatch",
       "title": "Nvidia is spending more than ever on Washington lobbying. It may not stop Congress from limiting China chip sales now."
     },
+    "8ddddf49f94604e2": {
+      "first_seen": "2026-12-09",
+      "source": "hn_show",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius"
+    },
     "8de0d2c1cbc7beef": {
       "first_seen": "2026-10-02",
       "source": "marketwatch",
@@ -2965,6 +2995,11 @@
       "first_seen": "2026-11-22",
       "source": "hn_show",
       "title": "Show HN: Drive around my village in 3D"
+    },
+    "92001ea4b207e66a": {
+      "first_seen": "2026-12-09",
+      "source": "hn_show",
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
     },
     "923a984e5c2e0ade": {
       "first_seen": "2026-11-17",
@@ -3055,6 +3090,11 @@
       "first_seen": "2026-09-29",
       "source": "ft_companies",
       "title": "Shein’s profits fall by two-thirds in first earnings report as a public company"
+    },
+    "972336b98b976099": {
+      "first_seen": "2026-12-09",
+      "source": "hn_show",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it"
     },
     "9738c85c5733ec46": {
       "first_seen": "2026-10-26",
@@ -3976,6 +4016,11 @@
       "source": "ft_companies",
       "title": "FT Wealth: December"
     },
+    "c7f4e97f9ef11b7b": {
+      "first_seen": "2026-12-09",
+      "source": "hn_show",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
+    },
     "c851d13813897def": {
       "first_seen": "2026-09-24",
       "source": "hn_show",
@@ -4231,6 +4276,11 @@
       "source": "reddit_builders",
       "title": "What is the fastest tech stack to build and launch a SaaS MVP?"
     },
+    "d6d54fda6ec06c11": {
+      "first_seen": "2026-12-09",
+      "source": "hn_show",
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows"
+    },
     "d6f4d4f7e23ee601": {
       "first_seen": "2026-10-30",
       "source": "bbc_business",
@@ -4470,6 +4520,11 @@
       "first_seen": "2026-11-13",
       "source": "hn_show",
       "title": "Show HN: Yogurt – Free, private, open-source alternative to Granola"
+    },
+    "e404fd2549377ef1": {
+      "first_seen": "2026-12-09",
+      "source": "ft_companies",
+      "title": "US unveils final rules opening up retirement funds to private equity"
     },
     "e44323c655e717f3": {
       "first_seen": "2026-10-10",
@@ -4810,6 +4865,11 @@
       "first_seen": "2026-10-28",
       "source": "hn_show",
       "title": "Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT"
+    },
+    "f9b54d49a5849a4b": {
+      "first_seen": "2026-12-09",
+      "source": "marketwatch",
+      "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard"
     },
     "fa1208bfa03f5e19": {
       "first_seen": "2026-12-02",
