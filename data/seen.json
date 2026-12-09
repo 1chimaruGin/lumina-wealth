@@ -1,5 +1,5 @@
 {
-  "count": 996,
+  "count": 1008,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -51,6 +51,11 @@
       "source": "ft_companies",
       "title": "JetBlue tries to sweet-talk an unforgiving bond market"
     },
+    "01cc0bebaf92ab2e": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Ask HN: Is learning a waste of time?"
+    },
     "01eff61eed2a9591": {
       "first_seen": "2026-10-11",
       "source": "marketwatch",
@@ -65,6 +70,11 @@
       "first_seen": "2026-10-18",
       "source": "hn_show",
       "title": "Show HN: Esp32sim – Run ESP32 firmware in the browser"
+    },
+    "02aed7570a698e49": {
+      "first_seen": "2026-12-10",
+      "source": "marketwatch",
+      "title": "The affordability crisis is barreling down on retirees. Here’s what might help."
     },
     "02b82d367685ef5a": {
       "first_seen": "2026-10-21",
@@ -150,6 +160,11 @@
       "first_seen": "2026-11-09",
       "source": "hn_show",
       "title": "Show HN: Goethe – The infrastructure for self-hosted AI"
+    },
+    "073e224170b68876": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Why are we taking AI executives seriously?"
     },
     "075dbf6e272e1e5a": {
       "first_seen": "2026-09-20",
@@ -580,6 +595,11 @@
       "first_seen": "2026-11-09",
       "source": "reddit_builders",
       "title": "How can I publish my SaaS to windows?"
+    },
+    "1f700d41f830aaca": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?"
     },
     "1fb169c9a76c9499": {
       "first_seen": "2026-12-04",
@@ -1366,6 +1386,11 @@
       "source": "hn_show",
       "title": "Show HN: Museum of Numbers"
     },
+    "45e0a974bc0d341e": {
+      "first_seen": "2026-12-10",
+      "source": "marketwatch",
+      "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027"
+    },
     "45fec4c821ec0e7f": {
       "first_seen": "2026-11-30",
       "source": "hn_ask",
@@ -1955,6 +1980,11 @@
       "first_seen": "2026-10-17",
       "source": "ft_companies",
       "title": "Italy secures EU deal to lower its electricity prices"
+    },
+    "624b23a927cc9374": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Ask HN: What are the best resources/examples for writing well?"
     },
     "6257c59c9d88fbc3": {
       "first_seen": "2026-10-17",
@@ -2891,6 +2921,11 @@
       "source": "ft_companies",
       "title": "English football on ‘edge of financial disaster’, warns game’s new regulator"
     },
+    "8cebf75622998f14": {
+      "first_seen": "2026-12-10",
+      "source": "nikkei_asia",
+      "title": "US keeps defense spending pressure on Japan, eyeing China's rise"
+    },
     "8d3cc7be190c47e5": {
       "first_seen": "2026-11-05",
       "source": "hn_ask",
@@ -2970,6 +3005,11 @@
       "first_seen": "2026-10-07",
       "source": "marketwatch",
       "title": "Google makes a fresh bet on nuclear power as the AI energy crunch intensifies"
+    },
+    "90ad06a9a93d7fe1": {
+      "first_seen": "2026-12-10",
+      "source": "awealthofcommonsense",
+      "title": "Animal Spirits: Is Bitcoin Really Dead This Time?"
     },
     "9100698699f4e012": {
       "first_seen": "2026-12-07",
@@ -3686,6 +3726,11 @@
       "source": "hn_show",
       "title": "Show HN: Beat – a to-do list that completes its own tasks"
     },
+    "b5a6d9e11b580740": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Ask HN: What is your personal infosec setup?"
+    },
     "b5c30ecf844d89d3": {
       "first_seen": "2026-09-26",
       "source": "hn_show",
@@ -4086,6 +4131,11 @@
       "source": "hn_show",
       "title": "Show HN: Turned a $5 AliExpress clock into a desk Clawd pet(+usage)"
     },
+    "cc002c2bf9a00d55": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Thank You HN: Six Years of Mathematics"
+    },
     "cc198026e3a4c56f": {
       "first_seen": "2026-11-20",
       "source": "hn_show",
@@ -4230,6 +4280,11 @@
       "first_seen": "2026-10-04",
       "source": "reddit_builders",
       "title": "I made a 34-second animated demo for my IT side project. Does the problem come across?"
+    },
+    "d41cf6f493c765af": {
+      "first_seen": "2026-12-10",
+      "source": "hn_show",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents"
     },
     "d441541cb42d2da5": {
       "first_seen": "2026-09-22",
@@ -4405,6 +4460,11 @@
       "first_seen": "2026-12-06",
       "source": "hn_show",
       "title": "Show HN: My little VHS digitization project that turned into a family archive"
+    },
+    "dd3328d3d7bf3dee": {
+      "first_seen": "2026-12-10",
+      "source": "hn_ask",
+      "title": "Ask HN: I'm burned out"
     },
     "dd482db15e1f035b": {
       "first_seen": "2026-10-06",

@@ -1152,6 +1152,20 @@
       "picks": 3,
       "run": "daily:2026-12-09",
       "stopped": null
+    },
+    {
+      "at": "2026-12-10",
+      "billed": false,
+      "calls": 0,
+      "cost_usd": 0.0,
+      "equivalent_usd_not_charged": 0.0,
+      "input_tokens": 0,
+      "items": 278,
+      "mode": "daily",
+      "output_tokens": 0,
+      "picks": 3,
+      "run": "daily:2026-12-10",
+      "stopped": null
     }
   ],
   "totals_last_400_runs": {
