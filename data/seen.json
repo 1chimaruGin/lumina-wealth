@@ -1,5 +1,5 @@
 {
-  "count": 1008,
+  "count": 1020,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -670,6 +670,11 @@
       "first_seen": "2026-09-29",
       "source": "reddit_builders",
       "title": "Before you pay a launch directory for a \"backlink\", check these 4 things. Takes 2 minutes."
+    },
+    "243d161b0eaebc6a": {
+      "first_seen": "2026-12-11",
+      "source": "awealthofcommonsense",
+      "title": "Markets Are Having a Pop Culture Moment"
     },
     "243dfaa22eaec489": {
       "first_seen": "2026-11-27",
@@ -1461,6 +1466,11 @@
       "source": "awealthofcommonsense",
       "title": "Talk Your Book: Investing in Single Stock Futures"
     },
+    "491deacf37bf69e8": {
+      "first_seen": "2026-12-11",
+      "source": "hn_ask",
+      "title": "Ask HN: Is there a real need for agentic transactions?"
+    },
     "49233f30508dab4f": {
       "first_seen": "2026-12-03",
       "source": "hn_show",
@@ -1791,6 +1801,11 @@
       "source": "hn_show",
       "title": "Show HN: An experimental pattern-first DAW that supports MCP"
     },
+    "58cb8e56d1c39adf": {
+      "first_seen": "2026-12-11",
+      "source": "marketwatch",
+      "title": "Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts"
+    },
     "592afc86efe2f556": {
       "first_seen": "2026-12-02",
       "source": "ft_companies",
@@ -1940,6 +1955,11 @@
       "first_seen": "2026-09-26",
       "source": "hn_show",
       "title": "Show HN: Trader News – Hacker News for Finance"
+    },
+    "5f37d703427da042": {
+      "first_seen": "2026-12-11",
+      "source": "hn_show",
+      "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers"
     },
     "5f85cf6c7fc2ee3b": {
       "first_seen": "2026-10-29",
@@ -2190,6 +2210,11 @@
       "first_seen": "2026-10-13",
       "source": "ft_companies",
       "title": "Labour plan to cut funds from heat pump scheme sparks industry backlash"
+    },
+    "6b7d96a03f76c4b3": {
+      "first_seen": "2026-12-11",
+      "source": "hn_show",
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works"
     },
     "6bcbd1b996df15e7": {
       "first_seen": "2026-10-21",
@@ -2906,6 +2931,11 @@
       "source": "awealthofcommonsense",
       "title": "Are Baby Boomers Recession-Resistant?"
     },
+    "8ca0a254a42c1450": {
+      "first_seen": "2026-12-11",
+      "source": "hn_ask",
+      "title": "Ask HN: Is there is any open source Hacker News alternative?"
+    },
     "8caf905bf681196c": {
       "first_seen": "2026-09-18",
       "source": "hn_show",
@@ -3241,6 +3271,11 @@
       "source": "hn_show",
       "title": "Show HN: ADRs for AI – Deliberation records for human–AI work, versioned in Git"
     },
+    "9d85ca0bf83958d4": {
+      "first_seen": "2026-12-11",
+      "source": "hn_show",
+      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor"
+    },
     "9d8ef44660a0fb71": {
       "first_seen": "2026-11-26",
       "source": "hn_ask",
@@ -3391,6 +3426,16 @@
       "source": "hn_show",
       "title": "Show HN: Tinnitus frequency finder and audio notch tool"
     },
+    "a3145ac9eef417ef": {
+      "first_seen": "2026-12-11",
+      "source": "hn_ask",
+      "title": "Ask HN: Where Is the AI Productivity?"
+    },
+    "a35aa65040c62c19": {
+      "first_seen": "2026-12-11",
+      "source": "hn_show",
+      "title": "Show HN: Trunk Dynamic CI – Only run the jobs you need"
+    },
     "a3d8f734a10741b6": {
       "first_seen": "2026-09-27",
       "source": "hn_show",
@@ -3425,6 +3470,11 @@
       "first_seen": "2026-10-04",
       "source": "reddit_builders",
       "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do"
+    },
+    "a51ac9285ef77cd3": {
+      "first_seen": "2026-12-11",
+      "source": "bbc_business",
+      "title": "Gatwick Airport announces £7bn investment"
     },
     "a52daacfcae86727": {
       "first_seen": "2026-10-16",
@@ -4051,6 +4101,11 @@
       "source": "hn_show",
       "title": "Show HN: Hacker Times, a New York Times-inspired version of Hacker News"
     },
+    "c6d40a0fd0e88006": {
+      "first_seen": "2026-12-11",
+      "source": "hn_show",
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending"
+    },
     "c729bd1cf5623867": {
       "first_seen": "2026-12-02",
       "source": "hn_show",
@@ -4620,6 +4675,11 @@
       "first_seen": "2026-10-13",
       "source": "hn_show",
       "title": "Show HN: BetterWispr – Free, open-source dictation for Mac"
+    },
+    "e6a145b0b538b755": {
+      "first_seen": "2026-12-11",
+      "source": "bbc_business",
+      "title": "Can you trim your Christmas food bill?"
     },
     "e6b37f47d4c262f0": {
       "first_seen": "2026-09-26",
