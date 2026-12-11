@@ -1,5 +1,5 @@
 {
-  "count": 1020,
+  "count": 1032,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -240,6 +240,11 @@
       "first_seen": "2026-11-21",
       "source": "hn_ask",
       "title": "Claude Gets Hella Paranoid"
+    },
+    "0cb4a4ca5fb121f8": {
+      "first_seen": "2026-12-12",
+      "source": "hn_ask",
+      "title": "Ask HN: Why does LinkedIn have games?"
     },
     "0cbf21adf73aa952": {
       "first_seen": "2026-11-04",
@@ -1536,6 +1541,11 @@
       "source": "bbc_business",
       "title": "Audit regulator looking into Manchester City accounting"
     },
+    "4c4a8c6836aa1d35": {
+      "first_seen": "2026-12-12",
+      "source": "awealthofcommonsense",
+      "title": "Pretax or Roth 401k?"
+    },
     "4c8a99b52af74ce9": {
       "first_seen": "2026-11-10",
       "source": "hn_ask",
@@ -1956,6 +1966,11 @@
       "source": "hn_show",
       "title": "Show HN: Trader News – Hacker News for Finance"
     },
+    "5f1adc66dece4c1e": {
+      "first_seen": "2026-12-12",
+      "source": "hn_ask",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?"
+    },
     "5f37d703427da042": {
       "first_seen": "2026-12-11",
       "source": "hn_show",
@@ -2030,6 +2045,11 @@
       "first_seen": "2026-10-26",
       "source": "bbc_business",
       "title": "Zuckerberg wins Meta deal to help him foot bill for possible California billionaire tax"
+    },
+    "63a29f918bc61c76": {
+      "first_seen": "2026-12-12",
+      "source": "hn_ask",
+      "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?"
     },
     "63bad746129764fb": {
       "first_seen": "2026-10-20",
@@ -2786,6 +2806,11 @@
       "source": "hn_show",
       "title": "Show HN: An open-source manufacturing ERP/MES/QMS"
     },
+    "853066f0b7d41f4a": {
+      "first_seen": "2026-12-12",
+      "source": "hn_show",
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+    },
     "853dbb82b8173f9f": {
       "first_seen": "2026-11-13",
       "source": "hn_show",
@@ -3256,6 +3281,11 @@
       "source": "hn_show",
       "title": "Show HN: Factorio but with unreliable components"
     },
+    "9b5bd3d8a4fffda5": {
+      "first_seen": "2026-12-12",
+      "source": "hn_ask",
+      "title": "GitHub – Dec 10th 2026 outage"
+    },
     "9ba26f056f84bfae": {
       "first_seen": "2026-10-13",
       "source": "reddit_builders",
@@ -3471,6 +3501,11 @@
       "source": "reddit_builders",
       "title": "Solo SaaS finally has momentum, experienced exited founder wants to join - and I genuinely have no idea what I should do"
     },
+    "a5100487f38bbcdf": {
+      "first_seen": "2026-12-12",
+      "source": "coindesk",
+      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year"
+    },
     "a51ac9285ef77cd3": {
       "first_seen": "2026-12-11",
       "source": "bbc_business",
@@ -3610,6 +3645,11 @@
       "first_seen": "2026-12-08",
       "source": "hn_show",
       "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
+    },
+    "ad297f4c88b8f141": {
+      "first_seen": "2026-12-12",
+      "source": "hn_ask",
+      "title": "GitHub Issues, Again"
     },
     "ad4d9bf888fcb213": {
       "first_seen": "2026-11-12",
@@ -3820,6 +3860,11 @@
       "first_seen": "2026-12-02",
       "source": "hn_show",
       "title": "Show HN: Understanding FAT16 – an interactive filesystem explainer"
+    },
+    "b712a0ff50635f86": {
+      "first_seen": "2026-12-12",
+      "source": "ft_companies",
+      "title": "Cyber attack at Hargreaves Lansdown prompts rivals to check their security"
     },
     "b722d5fe788efcd8": {
       "first_seen": "2026-10-06",
@@ -4106,6 +4151,11 @@
       "source": "hn_show",
       "title": "Show HN: Canaryfile. Post-quantum E2EE file sending"
     },
+    "c6f03271b8ba4fac": {
+      "first_seen": "2026-12-12",
+      "source": "hn_show",
+      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them"
+    },
     "c729bd1cf5623867": {
       "first_seen": "2026-12-02",
       "source": "hn_show",
@@ -4316,6 +4366,11 @@
       "source": "hn_ask",
       "title": "Median product \"lifespan\" has fallen from ~4y down to ~1.5y"
     },
+    "d31d319cf1df35a2": {
+      "first_seen": "2026-12-12",
+      "source": "hn_show",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI"
+    },
     "d34342f6364b5387": {
       "first_seen": "2026-10-26",
       "source": "coindesk",
@@ -4480,6 +4535,11 @@
       "first_seen": "2026-11-13",
       "source": "indicator",
       "title": "Should personal finance be part of the liberal arts?"
+    },
+    "daba916b6c26b4b3": {
+      "first_seen": "2026-12-12",
+      "source": "bbc_business",
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?"
     },
     "dabd36d6ac350fc5": {
       "first_seen": "2026-09-25",
