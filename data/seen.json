@@ -1,5 +1,5 @@
 {
-  "count": 1032,
+  "count": 1044,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -331,6 +331,11 @@
       "source": "hn_show",
       "title": "Show HN: A proof-of-concept formalization of the IRS federal tax forms"
     },
+    "1044326e96f96846": {
+      "first_seen": "2026-12-13",
+      "source": "hn_show",
+      "title": "Show HN: Building a Peer to Peer \"Internet\""
+    },
     "104d64f17d79311c": {
       "first_seen": "2026-11-08",
       "source": "abnormalreturns",
@@ -400,6 +405,11 @@
       "first_seen": "2026-11-07",
       "source": "nikkei_asia",
       "title": "Foreign-student spending in Japan hits $4.3bn amid soft yen"
+    },
+    "131e5287d6842e7f": {
+      "first_seen": "2026-12-13",
+      "source": "marketwatch",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
     },
     "13b54d558a1deb49": {
       "first_seen": "2026-11-21",
@@ -641,6 +651,11 @@
       "source": "coindesk",
       "title": "EU securities regulator gives crypto platforms 3 months to remove unauthorized stablecoins"
     },
+    "2260d27773aedc98": {
+      "first_seen": "2026-12-13",
+      "source": "hn_show",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
+    },
     "229228a0add68ee8": {
       "first_seen": "2026-09-21",
       "source": "hn_show",
@@ -700,6 +715,11 @@
       "first_seen": "2026-11-07",
       "source": "hn_show",
       "title": "Show HN: Stroq – a local audit of what your coding agent did and why"
+    },
+    "25da9c1289801aa5": {
+      "first_seen": "2026-12-13",
+      "source": "hn_ask",
+      "title": "Dark Mode for HN (Request)"
     },
     "26f1aa9b16410b70": {
       "first_seen": "2026-09-26",
@@ -1295,6 +1315,11 @@
       "first_seen": "2026-10-28",
       "source": "bbc_business",
       "title": "Minimum wage set to rise but 18-20 year-olds will not get bigger increase"
+    },
+    "4048ab81475d20b6": {
+      "first_seen": "2026-12-13",
+      "source": "hn_show",
+      "title": "Show HN: I built a retro game console for my kids"
     },
     "40a3cce8ddc83803": {
       "first_seen": "2026-10-08",
@@ -2596,6 +2621,11 @@
       "source": "marginalrevolution",
       "title": "Friday assorted links"
     },
+    "79433da35c079d3e": {
+      "first_seen": "2026-12-13",
+      "source": "marketwatch",
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?"
+    },
     "7a1c643f34bc792e": {
       "first_seen": "2026-11-07",
       "source": "hn_ask",
@@ -2630,6 +2660,11 @@
       "first_seen": "2026-09-30",
       "source": "hn_show",
       "title": "Show HN: HN.watch – Videos of all Hacker News posts"
+    },
+    "7c06ad19a156a27c": {
+      "first_seen": "2026-12-13",
+      "source": "coindesk",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason"
     },
     "7c92b328b2e9e017": {
       "first_seen": "2026-10-12",
@@ -3405,6 +3440,11 @@
       "first_seen": "2026-09-24",
       "source": "awealthofcommonsense",
       "title": "Why Didn’t We Get a Housing Bubble?"
+    },
+    "a0b7a510c0ada281": {
+      "first_seen": "2026-12-13",
+      "source": "awealthofcommonsense",
+      "title": "5 Questions About The Economy & The Fed"
     },
     "a0c7550df46155b0": {
       "first_seen": "2026-10-02",
@@ -4916,6 +4956,11 @@
       "source": "hn_ask",
       "title": "Neovim have a ~$800k Bitcoin donation sitting untouched since 2023"
     },
+    "efb32bc22f7d498b": {
+      "first_seen": "2026-12-13",
+      "source": "hn_ask",
+      "title": "One-shot fifteen minute game creation as an AI benchmark"
+    },
     "efd8f3fdf12f4187": {
       "first_seen": "2026-12-08",
       "source": "hn_show",
@@ -5071,10 +5116,20 @@
       "source": "reddit_builders",
       "title": "After 5 Months of GRINDING... I hit 11k in revenue!"
     },
+    "fb735d06e12e7609": {
+      "first_seen": "2026-12-13",
+      "source": "hn_show",
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login"
+    },
     "fbdc29cb0da6040f": {
       "first_seen": "2026-10-07",
       "source": "indicator",
       "title": "Inside Norway's sovereign wealth fund dilemma to divest from Israel"
+    },
+    "fcfd2688faa12a1e": {
+      "first_seen": "2026-12-13",
+      "source": "hn_show",
+      "title": "Show HN: Danish public transport isochrones computed in the browser"
     },
     "fd12eef4f1ff6dc9": {
       "first_seen": "2026-09-28",
@@ -5095,6 +5150,11 @@
       "first_seen": "2026-11-09",
       "source": "ft_companies",
       "title": "Meet the people saving England’s peatlands"
+    },
+    "fe0f06fa7f9ea47a": {
+      "first_seen": "2026-12-13",
+      "source": "hn_ask",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?"
     },
     "fe1d679e74709694": {
       "first_seen": "2026-11-03",
