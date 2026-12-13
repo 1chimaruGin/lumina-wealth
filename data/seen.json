@@ -1,5 +1,5 @@
 {
-  "count": 1044,
+  "count": 1056,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -140,6 +140,11 @@
       "first_seen": "2026-11-15",
       "source": "marginalrevolution",
       "title": "Are we witnessing an intelligence explosion?"
+    },
+    "057aecf9d54fd4a8": {
+      "first_seen": "2026-12-14",
+      "source": "hn_show",
+      "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js"
     },
     "0596a6fc033831b9": {
       "first_seen": "2026-12-06",
@@ -465,6 +470,11 @@
       "first_seen": "2026-11-12",
       "source": "economist_fin",
       "title": "For boomers, economic boom times are over"
+    },
+    "17b311412db5ea89": {
+      "first_seen": "2026-12-14",
+      "source": "hn_show",
+      "title": "Show HN: Hacker News Power Tools"
     },
     "180c301438cacf64": {
       "first_seen": "2026-11-17",
@@ -1041,6 +1051,11 @@
       "source": "hn_show",
       "title": "Show HN: I turned my iPhone and a $20 smart plug into an f-stop timer"
     },
+    "33f92a55a8610b1d": {
+      "first_seen": "2026-12-14",
+      "source": "ft_companies",
+      "title": "Reform starts spending its £72mn war chest — on Christmas cards"
+    },
     "344725e2b5a5353e": {
       "first_seen": "2026-11-23",
       "source": "awealthofcommonsense",
@@ -1220,6 +1235,11 @@
       "first_seen": "2026-10-02",
       "source": "hn_show",
       "title": "Show HN: Dental Scope – Interactive 3D dental anatomy"
+    },
+    "3b4a005225e619d8": {
+      "first_seen": "2026-12-14",
+      "source": "hn_show",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
     },
     "3b5ea873484b2183": {
       "first_seen": "2026-09-29",
@@ -1615,6 +1635,11 @@
       "first_seen": "2026-10-01",
       "source": "hn_show",
       "title": "Show HN: TurboGPT: train 22KiB transformer in 13s"
+    },
+    "50222d37d081c85f": {
+      "first_seen": "2026-12-14",
+      "source": "hn_show",
+      "title": "Show HN: No Slop UI"
     },
     "506433f17d0bc692": {
       "first_seen": "2026-12-02",
@@ -2060,6 +2085,11 @@
       "first_seen": "2026-09-28",
       "source": "ft_companies",
       "title": "AI hyperscalers are transforming debt"
+    },
+    "633b02f51097aa6f": {
+      "first_seen": "2026-12-14",
+      "source": "hn_ask",
+      "title": "Ask HN: Best Podcasts of 2026?"
     },
     "6351979a48016218": {
       "first_seen": "2026-10-14",
@@ -2785,6 +2815,11 @@
       "first_seen": "2026-09-22",
       "source": "hn_show",
       "title": "Show HN: Vellum, the best diagram editor you'll ever use"
+    },
+    "81bb39cfc5bf38fb": {
+      "first_seen": "2026-12-14",
+      "source": "hn_show",
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
     },
     "8217be680a8fef2a": {
       "first_seen": "2026-09-18",
@@ -4356,6 +4391,11 @@
       "source": "hn_show",
       "title": "Show HN: Use your OpenAI subscription to create audiobooks"
     },
+    "d0a6308da2eec8f6": {
+      "first_seen": "2026-12-14",
+      "source": "hn_ask",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?"
+    },
     "d0ee0bd9c8e2762e": {
       "first_seen": "2026-10-01",
       "source": "hn_show",
@@ -4470,6 +4510,11 @@
       "first_seen": "2026-11-05",
       "source": "hn_ask",
       "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)"
+    },
+    "d5f6612fd411eae3": {
+      "first_seen": "2026-12-14",
+      "source": "ft_companies",
+      "title": "China’s humbling of Europe’s luxury giants"
     },
     "d655a38e8948a719": {
       "first_seen": "2026-10-30",
@@ -4836,6 +4881,11 @@
       "source": "marketwatch",
       "title": "‘We had the worst fight’: I want my husband to retire at 65, but I don’t want to lose his $280,000 salary. Is that unreasonable?"
     },
+    "e93c6f5c2e360859": {
+      "first_seen": "2026-12-14",
+      "source": "hn_ask",
+      "title": "Ask HN: How to measure what a token-saving tool saves?"
+    },
     "e9abf1e70b491ae8": {
       "first_seen": "2026-10-05",
       "source": "hn_show",
@@ -4991,6 +5041,11 @@
       "source": "hn_show",
       "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform"
     },
+    "f1610d9f38153eee": {
+      "first_seen": "2026-12-14",
+      "source": "nikkei_asia",
+      "title": "Takaichi seeks to win over Trump on Japan's defense spending at G20"
+    },
     "f16fc592d4331b29": {
       "first_seen": "2026-09-28",
       "source": "hn_show",
@@ -5065,6 +5120,11 @@
       "first_seen": "2026-11-30",
       "source": "hn_show",
       "title": "Show HN: A free online PDF editor that runs in the browser"
+    },
+    "f72c2d7ae4d6803a": {
+      "first_seen": "2026-12-14",
+      "source": "hn_show",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard"
     },
     "f76d02742cac31c7": {
       "first_seen": "2026-10-11",
