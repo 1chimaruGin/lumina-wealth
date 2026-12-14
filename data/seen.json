@@ -1,5 +1,5 @@
 {
-  "count": 1056,
+  "count": 1068,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -370,6 +370,11 @@
       "first_seen": "2026-09-30",
       "source": "hn_show",
       "title": "Show HN: Destroy Any Website with Stickman"
+    },
+    "1152d58e81da04a9": {
+      "first_seen": "2026-12-15",
+      "source": "hn_show",
+      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web"
     },
     "1190fbbe33df33fa": {
       "first_seen": "2026-11-20",
@@ -1086,6 +1091,11 @@
       "source": "hn_show",
       "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax"
     },
+    "3545971f30911d51": {
+      "first_seen": "2026-12-15",
+      "source": "hn_show",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
+    },
     "356c1d0b305cb2b7": {
       "first_seen": "2026-12-06",
       "source": "hn_ask",
@@ -1185,6 +1195,11 @@
       "first_seen": "2026-11-21",
       "source": "moneystuff",
       "title": "Anthropic Pops"
+    },
+    "391ea257ceab2282": {
+      "first_seen": "2026-12-15",
+      "source": "marketwatch",
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks"
     },
     "39203af7f2592df4": {
       "first_seen": "2026-10-13",
@@ -1415,6 +1430,11 @@
       "first_seen": "2026-11-01",
       "source": "hn_show",
       "title": "Show HN: A working Nintendo in ~1GB of Qwen weights"
+    },
+    "455bff5c2f62a6da": {
+      "first_seen": "2026-12-15",
+      "source": "marketwatch",
+      "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it."
     },
     "45a3e75c50e65f9b": {
       "first_seen": "2026-11-17",
@@ -2075,6 +2095,11 @@
       "first_seen": "2026-10-17",
       "source": "hn_show",
       "title": "Show HN: Stoke Money – Personal finance app built around a cash flow forecast"
+    },
+    "625b4eef8d28f76d": {
+      "first_seen": "2026-12-15",
+      "source": "hn_ask",
+      "title": "Ask HN: What are you optimistic about?"
     },
     "6280cf93f88b6704": {
       "first_seen": "2026-10-31",
@@ -2866,6 +2891,11 @@
       "source": "hn_show",
       "title": "Show HN: I restored Palm's last device, and brought its OS to other platforms"
     },
+    "840ed98cd8593962": {
+      "first_seen": "2026-12-15",
+      "source": "hn_ask",
+      "title": "Ask HN: What are you working on? (December 2026)"
+    },
     "84a8485377b7e2c9": {
       "first_seen": "2026-11-27",
       "source": "hn_ask",
@@ -3165,6 +3195,11 @@
       "first_seen": "2026-12-09",
       "source": "hn_show",
       "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+    },
+    "923686589e9fa048": {
+      "first_seen": "2026-12-15",
+      "source": "awealthofcommonsense",
+      "title": "Talk Your Book: Investing Beyond the Agg"
     },
     "923a984e5c2e0ade": {
       "first_seen": "2026-11-17",
@@ -4166,6 +4201,11 @@
       "source": "hn_show",
       "title": "Show HN: The Last Complication, a Zachtronics-style watchmaking puzzle game"
     },
+    "c246c7b30bfd0ae1": {
+      "first_seen": "2026-12-15",
+      "source": "hn_ask",
+      "title": "Ask HN: What are your favorite niche books?"
+    },
     "c2478135e0d014d0": {
       "first_seen": "2026-10-26",
       "source": "hn_show",
@@ -4370,6 +4410,11 @@
       "first_seen": "2026-10-30",
       "source": "hn_show",
       "title": "Show HN: Hatamoto batteries-included CMS in Go"
+    },
+    "cfcf886565751b02": {
+      "first_seen": "2026-12-15",
+      "source": "hn_ask",
+      "title": "Ask HN: How do you deal with AI anxiety?"
     },
     "cfee38c25797a9a1": {
       "first_seen": "2026-10-31",
@@ -4776,6 +4821,11 @@
       "source": "coindesk",
       "title": "Tether tapped by Kazakhstan’s central bank to explore stablecoin and tokenization"
     },
+    "e3d2ed518c4c901b": {
+      "first_seen": "2026-12-15",
+      "source": "coindesk",
+      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months"
+    },
     "e40297c9b5a8aa90": {
       "first_seen": "2026-11-13",
       "source": "hn_show",
@@ -4926,6 +4976,11 @@
       "source": "hn_show",
       "title": "Show HN: Making a smart TV dumb and then smart"
     },
+    "eaec5814b9653c68": {
+      "first_seen": "2026-12-15",
+      "source": "hn_ask",
+      "title": "Ask HN: What IDE are you using?"
+    },
     "eaf5bc60fd1da5a7": {
       "first_seen": "2026-10-28",
       "source": "hn_ask",
@@ -5070,6 +5125,11 @@
       "first_seen": "2026-10-23",
       "source": "hn_show",
       "title": "Show HN: I built a Markdown and raw HTML blog platform scoring 99 on PageSpeed"
+    },
+    "f3cef73806e9462f": {
+      "first_seen": "2026-12-15",
+      "source": "hn_ask",
+      "title": "Ask HN: How unsafe are old devices?"
     },
     "f42b726f0675b58b": {
       "first_seen": "2026-10-02",
