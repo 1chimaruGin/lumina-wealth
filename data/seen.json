@@ -1,5 +1,5 @@
 {
-  "count": 1068,
+  "count": 1080,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -256,6 +256,11 @@
       "source": "hn_show",
       "title": "Show HN: Rustable is an open source database client built in Rust"
     },
+    "0cd30892ca154e1b": {
+      "first_seen": "2026-12-16",
+      "source": "bbc_business",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees"
+    },
     "0ce9b259116624d1": {
       "first_seen": "2026-10-20",
       "source": "bbc_business",
@@ -360,6 +365,11 @@
       "first_seen": "2026-11-07",
       "source": "hn_show",
       "title": "Show HN: TubeHaus – an open-source YouTube client with no Google account"
+    },
+    "110776e482dbdcc2": {
+      "first_seen": "2026-12-16",
+      "source": "hn_show",
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server"
     },
     "110fb1b3a6af4898": {
       "first_seen": "2026-11-01",
@@ -951,6 +961,11 @@
       "source": "ft_companies",
       "title": "West End reports spending boost after Oxford Street bans cars and buses"
     },
+    "2eeb861102b852ee": {
+      "first_seen": "2026-12-16",
+      "source": "hn_show",
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS"
+    },
     "3025ed2a7a52d19c": {
       "first_seen": "2026-10-31",
       "source": "ft_companies",
@@ -1420,6 +1435,11 @@
       "first_seen": "2026-11-11",
       "source": "reddit_builders",
       "title": "Payments in Saas companies"
+    },
+    "448633e6d39052ed": {
+      "first_seen": "2026-12-16",
+      "source": "hn_show",
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language"
     },
     "44caccdb01c9a3b8": {
       "first_seen": "2026-10-05",
@@ -2311,6 +2331,11 @@
       "source": "ft_companies",
       "title": "Labour plan to cut funds from heat pump scheme sparks industry backlash"
     },
+    "6b177d83e26ea53f": {
+      "first_seen": "2026-12-16",
+      "source": "marginalrevolution",
+      "title": "There is a teen mental health recovery in the UK as well"
+    },
     "6b7d96a03f76c4b3": {
       "first_seen": "2026-12-11",
       "source": "hn_show",
@@ -2325,6 +2350,11 @@
       "first_seen": "2026-11-01",
       "source": "reddit_builders",
       "title": "Got 98+ Founding members in my SaaS post launching multi-lingual support"
+    },
+    "6c2e4ad3655e2c29": {
+      "first_seen": "2026-12-16",
+      "source": "hn_show",
+      "title": "Show HN: Grad – open-source post-training stack for developers"
     },
     "6c38f98d16c47ad3": {
       "first_seen": "2026-12-03",
@@ -3526,6 +3556,16 @@
       "source": "hn_ask",
       "title": "My Thoughts on AI and LLMs"
     },
+    "a0ff4dcc02e29fa3": {
+      "first_seen": "2026-12-16",
+      "source": "hn_ask",
+      "title": "Ask HN: What are you pessimistic about?"
+    },
+    "a10b8a8c8a6e1962": {
+      "first_seen": "2026-12-16",
+      "source": "hn_show",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg"
+    },
     "a119ba077639cb3e": {
       "first_seen": "2026-11-25",
       "source": "hn_show",
@@ -3570,6 +3610,11 @@
       "first_seen": "2026-12-11",
       "source": "hn_ask",
       "title": "Ask HN: Where Is the AI Productivity?"
+    },
+    "a3592d18e3c78364": {
+      "first_seen": "2026-12-16",
+      "source": "hn_ask",
+      "title": "Ask HN: Would knowing the interview process upfront change where you apply?"
     },
     "a35aa65040c62c19": {
       "first_seen": "2026-12-11",
@@ -4026,6 +4071,11 @@
       "source": "hn_show",
       "title": "Show HN: Waymark – A workflow engine that compiles jobs instead of replaying"
     },
+    "b9182ed3303a5e4e": {
+      "first_seen": "2026-12-16",
+      "source": "nikkei_asia",
+      "title": "Predictability, wealth and tech suppliers: Europe offers Asia AI hedge"
+    },
     "b955388224554f43": {
       "first_seen": "2026-11-19",
       "source": "hn_show",
@@ -4125,6 +4175,11 @@
       "first_seen": "2026-11-20",
       "source": "ft_companies",
       "title": "UK’s long-delayed pensions dashboard now due to launch next year"
+    },
+    "bed39fb0cdbc63c4": {
+      "first_seen": "2026-12-16",
+      "source": "hn_show",
+      "title": "Show HN: SVG that boots Linux"
     },
     "bee2389228360f43": {
       "first_seen": "2026-10-20",
@@ -5180,6 +5235,11 @@
       "first_seen": "2026-11-30",
       "source": "hn_show",
       "title": "Show HN: A free online PDF editor that runs in the browser"
+    },
+    "f6d3a7677df78e7a": {
+      "first_seen": "2026-12-16",
+      "source": "ft_companies",
+      "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack"
     },
     "f72c2d7ae4d6803a": {
       "first_seen": "2026-12-14",

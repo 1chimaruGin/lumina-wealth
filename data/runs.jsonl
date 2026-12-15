@@ -105,3 +105,4 @@
 {"at": "2026-12-13", "mode": "daily", "sources_ok": 31, "sources_total": 33, "failed": ["japanfinance", "reddit_builders"], "candidates": 250, "picks": 3, "scored_by": "claude-code", "cost_usd": 0.0}
 {"at": "2026-12-14", "mode": "daily", "sources_ok": 31, "sources_total": 33, "failed": ["japanfinance", "reddit_builders"], "candidates": 237, "picks": 3, "scored_by": "claude-code", "cost_usd": 0.0}
 {"at": "2026-12-15", "mode": "daily", "sources_ok": 31, "sources_total": 33, "failed": ["japanfinance", "reddit_builders"], "candidates": 226, "picks": 3, "scored_by": "claude-code", "cost_usd": 0.0}
+{"at": "2026-12-16", "mode": "daily", "sources_ok": 31, "sources_total": 33, "failed": ["japanfinance", "reddit_builders"], "candidates": 253, "picks": 3, "scored_by": "claude-code", "cost_usd": 0.0}
