@@ -1,5 +1,5 @@
 {
-  "count": 1080,
+  "count": 1092,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -55,6 +55,11 @@
       "first_seen": "2026-12-10",
       "source": "hn_ask",
       "title": "Ask HN: Is learning a waste of time?"
+    },
+    "01d3261e1aeab97f": {
+      "first_seen": "2026-12-17",
+      "source": "hn_show",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2"
     },
     "01eff61eed2a9591": {
       "first_seen": "2026-10-11",
@@ -416,6 +421,11 @@
       "source": "hn_ask",
       "title": "Tell HN: An inside view of Montana's new biotech law"
     },
+    "12bed368580ef6a1": {
+      "first_seen": "2026-12-17",
+      "source": "hn_ask",
+      "title": "Ask HN: Is the mood tense?"
+    },
     "12c3b173a1914c8b": {
       "first_seen": "2026-09-19",
       "source": "hn_show",
@@ -505,6 +515,11 @@
       "first_seen": "2026-10-06",
       "source": "hn_show",
       "title": "Show HN: Steve Jobs died 15 years ago today. I built an interactive tribute"
+    },
+    "186f727486d615ea": {
+      "first_seen": "2026-12-17",
+      "source": "hn_show",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
     },
     "1882e55caad4e932": {
       "first_seen": "2026-10-15",
@@ -780,6 +795,11 @@
       "first_seen": "2026-10-13",
       "source": "hn_show",
       "title": "Show HN: Shpyrd – A new type of cloud for AI era"
+    },
+    "28a9a7785aa141f1": {
+      "first_seen": "2026-12-17",
+      "source": "hn_show",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound"
     },
     "28aed8cfa03a51c2": {
       "first_seen": "2026-10-03",
@@ -1351,6 +1371,11 @@
       "source": "awealthofcommonsense",
       "title": "Animal Spirits: The Wobbly House of Cards"
     },
+    "3f1b5e8ed23b1aa8": {
+      "first_seen": "2026-12-17",
+      "source": "awealthofcommonsense",
+      "title": "Questions to Ask Your Financial Advisor"
+    },
     "3f408a3702098b12": {
       "first_seen": "2026-10-18",
       "source": "coindesk",
@@ -1370,6 +1395,11 @@
       "first_seen": "2026-12-13",
       "source": "hn_show",
       "title": "Show HN: I built a retro game console for my kids"
+    },
+    "4064c892336f5fa4": {
+      "first_seen": "2026-12-17",
+      "source": "ft_companies",
+      "title": "Europe’s luxury emporiums confront the end of China’s shopping spree"
     },
     "40a3cce8ddc83803": {
       "first_seen": "2026-10-08",
@@ -1891,6 +1921,11 @@
       "source": "hn_show",
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
     },
+    "57c7ff3276283c24": {
+      "first_seen": "2026-12-17",
+      "source": "hn_show",
+      "title": "Show HN: I made a Gmail extension that finds out the person behind an email"
+    },
     "582131a7fe8952fe": {
       "first_seen": "2026-12-06",
       "source": "hn_show",
@@ -2206,6 +2241,11 @@
       "source": "bbc_business",
       "title": "Budget 2026: Key points at a glance"
     },
+    "65720a434934509b": {
+      "first_seen": "2026-12-17",
+      "source": "hn_ask",
+      "title": "Ask HN: Is Hacker News getting slower?"
+    },
     "6588f2c998773af6": {
       "first_seen": "2026-11-06",
       "source": "hn_ask",
@@ -2245,6 +2285,11 @@
       "first_seen": "2026-10-16",
       "source": "hn_show",
       "title": "Show HN: Proa – A Rust web framework with fast SSR and multi-target rendering"
+    },
+    "672218037c44806f": {
+      "first_seen": "2026-12-17",
+      "source": "economist_fin",
+      "title": "Europe’s banks measure up to America’s better than you might think"
     },
     "67264e063a667900": {
       "first_seen": "2026-10-27",
@@ -3146,6 +3191,11 @@
       "source": "abnormalreturns",
       "title": "Friday links: people of honor"
     },
+    "8e04437908413bf0": {
+      "first_seen": "2026-12-17",
+      "source": "hn_ask",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?"
+    },
     "8f08d60b3313a5de": {
       "first_seen": "2026-12-03",
       "source": "hn_ask",
@@ -3955,6 +4005,11 @@
       "first_seen": "2026-11-01",
       "source": "hn_show",
       "title": "Show HN: Sketch Stadium – watch your agent play Pictionary"
+    },
+    "b4df39cab1b621dd": {
+      "first_seen": "2026-12-17",
+      "source": "hn_show",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server"
     },
     "b5344f6ddd1c1770": {
       "first_seen": "2026-09-25",
@@ -5065,6 +5120,11 @@
       "first_seen": "2026-11-14",
       "source": "hn_show",
       "title": "Show HN: Apron Chat Protocol"
+    },
+    "ec7e44e4b08da31e": {
+      "first_seen": "2026-12-17",
+      "source": "ft_companies",
+      "title": "Crest Nicholson appoints new chair as housebuilder battles to stay afloat"
     },
     "ed5392f81ba27677": {
       "first_seen": "2026-10-27",
