@@ -1,5 +1,5 @@
 {
-  "count": 1092,
+  "count": 1104,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -20,6 +20,11 @@
       "first_seen": "2026-11-19",
       "source": "hn_ask",
       "title": "Ask HN: Are iPhone Duo Customers Happy?"
+    },
+    "00785ef317f0d66e": {
+      "first_seen": "2026-12-18",
+      "source": "hn_show",
+      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show"
     },
     "007e061ec788b834": {
       "first_seen": "2026-10-09",
@@ -295,6 +300,11 @@
       "first_seen": "2026-10-23",
       "source": "hn_show",
       "title": "Show HN: Uberblok – an interactive museum of ZFS internals"
+    },
+    "0d72443b3dcd29cd": {
+      "first_seen": "2026-12-18",
+      "source": "awealthofcommonsense",
+      "title": "Animal Spirits: The Fed Just Might Crash the Stock Market"
     },
     "0dbc4de87d07b7f7": {
       "first_seen": "2026-11-05",
@@ -936,6 +946,11 @@
       "source": "hn_show",
       "title": "Show HN: Ant – A scripting language with goroutines and static types"
     },
+    "2c7b7b58e6f4c7a4": {
+      "first_seen": "2026-12-18",
+      "source": "hn_ask",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?"
+    },
     "2cc6dd43000d6844": {
       "first_seen": "2026-11-28",
       "source": "hn_show",
@@ -951,6 +966,11 @@
       "source": "hn_show",
       "title": "Show HN: Raven – The harness of harnesses, built for RSI"
     },
+    "2d5691fa8074f856": {
+      "first_seen": "2026-12-18",
+      "source": "hn_ask",
+      "title": "Gmail is still locking accounts out of the blue"
+    },
     "2d5e4fa6115e5985": {
       "first_seen": "2026-11-28",
       "source": "hn_ask",
@@ -960,6 +980,11 @@
       "first_seen": "2026-12-02",
       "source": "hn_show",
       "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
+    },
+    "2de7443a3dbab788": {
+      "first_seen": "2026-12-18",
+      "source": "hn_show",
+      "title": "Show HN: A relief map you can pour water on"
     },
     "2e308c4c1a3f7cb0": {
       "first_seen": "2026-12-08",
@@ -1331,10 +1356,20 @@
       "source": "hn_show",
       "title": "Show HN: Making a flexible \"neon\" t-shirt with LED filaments"
     },
+    "3d0f2f63bfd48646": {
+      "first_seen": "2026-12-18",
+      "source": "hn_ask",
+      "title": "Do you notice any change in the quality of software around you?"
+    },
     "3d344af9c440b35a": {
       "first_seen": "2026-09-26",
       "source": "marketwatch",
       "title": "A new bill in Congress would lower the retirement age to 60. See who would qualify."
+    },
+    "3d390c18efc3bce3": {
+      "first_seen": "2026-12-18",
+      "source": "hn_ask",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
     },
     "3d9660037aa42689": {
       "first_seen": "2026-11-16",
@@ -2546,6 +2581,11 @@
       "source": "hn_show",
       "title": "Show HN: AI SRE Arena, an Open Benchmark for AI SRE Agents on Kubernetes"
     },
+    "71fbc1bd88ff31bd": {
+      "first_seen": "2026-12-18",
+      "source": "ft_companies",
+      "title": "The secrets to entrepreneurial success"
+    },
     "721246f5ef477a45": {
       "first_seen": "2026-09-29",
       "source": "bbc_business",
@@ -3100,6 +3140,11 @@
       "first_seen": "2026-10-04",
       "source": "hn_show",
       "title": "Show HN: Offrun – manage every coding agent from one workspace"
+    },
+    "8bafe82409002279": {
+      "first_seen": "2026-12-18",
+      "source": "economist_fin",
+      "title": "How the Grinch stole China’s consumer spending"
     },
     "8be0fca2e2aa2ed6": {
       "first_seen": "2026-10-30",
@@ -3866,6 +3911,11 @@
       "source": "hn_show",
       "title": "Show HN: I built a little browser game to practice Vim commands"
     },
+    "ad6b5cc3da220bfb": {
+      "first_seen": "2026-12-18",
+      "source": "marketwatch",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+    },
     "ad90f0c89b677504": {
       "first_seen": "2026-10-06",
       "source": "hn_show",
@@ -4395,6 +4445,11 @@
       "first_seen": "2026-12-09",
       "source": "hn_show",
       "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
+    },
+    "c81a3d17ff63a6c8": {
+      "first_seen": "2026-12-18",
+      "source": "hn_show",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI"
     },
     "c851d13813897def": {
       "first_seen": "2026-09-24",
@@ -5225,6 +5280,11 @@
       "first_seen": "2026-09-27",
       "source": "ft_companies",
       "title": "Burnham to revive Help to Buy scheme in bid to aid first-time buyers"
+    },
+    "f1da3908b4125ade": {
+      "first_seen": "2026-12-18",
+      "source": "hn_ask",
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)"
     },
     "f2269a052f0bd4da": {
       "first_seen": "2026-11-03",
