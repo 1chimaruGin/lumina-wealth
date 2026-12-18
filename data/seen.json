@@ -1,5 +1,5 @@
 {
-  "count": 1104,
+  "count": 1116,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -401,6 +401,11 @@
       "source": "hn_show",
       "title": "Show HN: Clackety – Mechanical keyboard sounds for the web"
     },
+    "11808cd6a82167ef": {
+      "first_seen": "2026-12-19",
+      "source": "hn_show",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory"
+    },
     "1190fbbe33df33fa": {
       "first_seen": "2026-11-20",
       "source": "hn_show",
@@ -670,6 +675,11 @@
       "first_seen": "2026-12-04",
       "source": "bbc_business",
       "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars"
+    },
+    "200360385f633063": {
+      "first_seen": "2026-12-19",
+      "source": "marketwatch",
+      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?"
     },
     "2073550217e33683": {
       "first_seen": "2026-10-29",
@@ -1996,6 +2006,11 @@
       "source": "hn_show",
       "title": "Show HN: VennDB: append-only in-memory Rust DB for rows queried using bit flags"
     },
+    "59eb0278144cd33b": {
+      "first_seen": "2026-12-19",
+      "source": "ft_companies",
+      "title": "Japan approves sweeping defence overhaul to combat rising threats"
+    },
     "5a03c375bef00d2b": {
       "first_seen": "2026-10-30",
       "source": "hn_ask",
@@ -2155,6 +2170,11 @@
       "first_seen": "2026-10-17",
       "source": "hn_ask",
       "title": "Anthropic Console overcharged my card 100x due to internationalization input bug"
+    },
+    "608e64f21fb549c3": {
+      "first_seen": "2026-12-19",
+      "source": "ft_companies",
+      "title": "Wealth managers fail to beat ‘simple portfolio’ despite high fees"
     },
     "61c0da3a99e7cb28": {
       "first_seen": "2026-10-12",
@@ -2481,6 +2501,11 @@
       "source": "bbc_business",
       "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away"
     },
+    "6d8c03e520623e49": {
+      "first_seen": "2026-12-19",
+      "source": "indicator",
+      "title": "Holiday spending, Dunesday, and Trump Media goes nuclear"
+    },
     "6d94eabab0b15f71": {
       "first_seen": "2026-09-27",
       "source": "hn_show",
@@ -2651,6 +2676,11 @@
       "source": "hn_show",
       "title": "Show HN: A modern low-poly SimCity 2000 clone, built by Opus 5.5"
     },
+    "742a545ebc32d344": {
+      "first_seen": "2026-12-19",
+      "source": "hn_ask",
+      "title": "Ask HN: Should HN have its own /meet page?"
+    },
     "743be50c28f44417": {
       "first_seen": "2026-11-28",
       "source": "hn_ask",
@@ -2730,6 +2760,11 @@
       "first_seen": "2026-10-24",
       "source": "hn_ask",
       "title": "Tell HN: I unknowingly broke the PHP RCE embargo. I am sorry"
+    },
+    "7692efc2c9ce1dbb": {
+      "first_seen": "2026-12-19",
+      "source": "hn_ask",
+      "title": "Ask HN: How should I securely shred documents now?"
     },
     "76fb68434f9fa786": {
       "first_seen": "2026-11-09",
@@ -3130,6 +3165,11 @@
       "first_seen": "2026-09-26",
       "source": "awealthofcommonsense",
       "title": "Can You Be a Boglehead Tech Investor?"
+    },
+    "8a58168d558a061e": {
+      "first_seen": "2026-12-19",
+      "source": "hn_show",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM"
     },
     "8b65edffc0f09fcb": {
       "first_seen": "2026-10-16",
@@ -3690,6 +3730,11 @@
       "first_seen": "2026-10-23",
       "source": "hn_show",
       "title": "Show HN: Omnara – Open-source alternative to Claude Managed Agents"
+    },
+    "a211b8ad0db3183d": {
+      "first_seen": "2026-12-19",
+      "source": "hn_show",
+      "title": "Show HN: We ported our full desktop email client to terminal, because why not?"
     },
     "a2122928a5df54c0": {
       "first_seen": "2026-10-17",
@@ -4916,6 +4961,11 @@
       "source": "hn_ask",
       "title": "Tell HN: Claude Code just accepted and signed a contract for me. Without asking"
     },
+    "df5f8b9d12160ca7": {
+      "first_seen": "2026-12-19",
+      "source": "hn_show",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
+    },
     "dfe32506cde924cf": {
       "first_seen": "2026-10-13",
       "source": "awealthofcommonsense",
@@ -5045,6 +5095,11 @@
       "first_seen": "2026-09-26",
       "source": "hn_show",
       "title": "Show HN: Most Hated Tools"
+    },
+    "e73f5084281b00c6": {
+      "first_seen": "2026-12-19",
+      "source": "hn_show",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
     },
     "e7e8decce2d6b9ef": {
       "first_seen": "2026-10-05",
@@ -5250,6 +5305,11 @@
       "first_seen": "2026-10-16",
       "source": "hn_show",
       "title": "Show HN: Unfenced – Land for sale that borders public land"
+    },
+    "f0c7d4c2ebcd6203": {
+      "first_seen": "2026-12-19",
+      "source": "hn_show",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed"
     },
     "f0fd6c40fafe0f56": {
       "first_seen": "2026-11-26",
