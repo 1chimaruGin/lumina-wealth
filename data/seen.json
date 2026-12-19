@@ -1,5 +1,5 @@
 {
-  "count": 1116,
+  "count": 1128,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -206,6 +206,11 @@
       "source": "hn_show",
       "title": "Show HN: Sliding-panes React UI library (inspired by WebOS Enyo)"
     },
+    "08e17f20c1fd8ff1": {
+      "first_seen": "2026-12-20",
+      "source": "bbc_business",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving"
+    },
     "0939d704b87b6a9d": {
       "first_seen": "2026-11-09",
       "source": "reddit_builders",
@@ -250,6 +255,11 @@
       "first_seen": "2026-10-25",
       "source": "hn_show",
       "title": "Show HN: Corgi, a helpful {agent, terminal} multiplexer"
+    },
+    "0c5aa5a266c7353b": {
+      "first_seen": "2026-12-20",
+      "source": "marketwatch",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
     },
     "0c792f512e8ca45c": {
       "first_seen": "2026-11-21",
@@ -511,6 +521,11 @@
       "source": "economist_fin",
       "title": "For boomers, economic boom times are over"
     },
+    "1747bbfdb23865a8": {
+      "first_seen": "2026-12-20",
+      "source": "hn_ask",
+      "title": "Ask HN: How can one help improve open models?"
+    },
     "17b311412db5ea89": {
       "first_seen": "2026-12-14",
       "source": "hn_show",
@@ -575,6 +590,11 @@
       "first_seen": "2026-12-02",
       "source": "hn_show",
       "title": "Show HN: ZAR – A new archive format with history, deduplication, encryption"
+    },
+    "1ab27030b2141e5b": {
+      "first_seen": "2026-12-20",
+      "source": "hn_ask",
+      "title": "Youtubers using AI to generate videos"
     },
     "1ac09a398b6e2ac9": {
       "first_seen": "2026-11-26",
@@ -1966,6 +1986,11 @@
       "source": "hn_show",
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
     },
+    "5798a41b9f248c40": {
+      "first_seen": "2026-12-20",
+      "source": "hn_show",
+      "title": "Show HN: ML News – Hacker News for machine learning related content"
+    },
     "57c7ff3276283c24": {
       "first_seen": "2026-12-17",
       "source": "hn_show",
@@ -2421,6 +2446,11 @@
       "source": "reddit_builders",
       "title": "What payment data from 24 small products taught me about pricing: credits, one-time sales, lifetime deals and decay"
     },
+    "6a0ffece644964cf": {
+      "first_seen": "2026-12-20",
+      "source": "hn_ask",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership"
+    },
     "6a3ccd1ab0126cfc": {
       "first_seen": "2026-10-30",
       "source": "hn_show",
@@ -2700,6 +2730,11 @@
       "first_seen": "2026-12-09",
       "source": "hn_ask",
       "title": "Ten years ago I asked HN for help"
+    },
+    "74ceec1c306f237a": {
+      "first_seen": "2026-12-20",
+      "source": "hn_ask",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
     },
     "74d816fb25305bd5": {
       "first_seen": "2026-11-25",
@@ -4391,6 +4426,11 @@
       "source": "hn_show",
       "title": "Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365"
     },
+    "c12725e80863e12f": {
+      "first_seen": "2026-12-20",
+      "source": "hn_show",
+      "title": "Show HN: Assert – A new way to review software"
+    },
     "c1db2c647beb3aee": {
       "first_seen": "2026-10-29",
       "source": "hn_ask",
@@ -4495,6 +4535,11 @@
       "first_seen": "2026-12-18",
       "source": "hn_show",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI"
+    },
+    "c82e88f3a79094a6": {
+      "first_seen": "2026-12-20",
+      "source": "awealthofcommonsense",
+      "title": "My S&P 500 Price Target For 2027"
     },
     "c851d13813897def": {
       "first_seen": "2026-09-24",
@@ -4896,6 +4941,11 @@
       "source": "hn_show",
       "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps"
     },
+    "db679f147341e517": {
+      "first_seen": "2026-12-20",
+      "source": "hn_ask",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium"
+    },
     "dbb06f4b858fb0a2": {
       "first_seen": "2026-09-21",
       "source": "hn_ask",
@@ -5211,6 +5261,11 @@
       "source": "hn_show",
       "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck"
     },
+    "eb3d030632aa9714": {
+      "first_seen": "2026-12-20",
+      "source": "bbc_business",
+      "title": "Why some cyclists run red lights - and what could stop them"
+    },
     "eb728733a295bf87": {
       "first_seen": "2026-11-14",
       "source": "ft_companies",
@@ -5420,6 +5475,11 @@
       "first_seen": "2026-12-16",
       "source": "ft_companies",
       "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack"
+    },
+    "f6de8fae77277eed": {
+      "first_seen": "2026-12-20",
+      "source": "hn_show",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)"
     },
     "f72c2d7ae4d6803a": {
       "first_seen": "2026-12-14",
