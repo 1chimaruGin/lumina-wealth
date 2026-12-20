@@ -1,5 +1,5 @@
 {
-  "count": 1128,
+  "count": 1140,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -266,6 +266,11 @@
       "source": "hn_ask",
       "title": "Claude Gets Hella Paranoid"
     },
+    "0c866cbd2d1d9d5a": {
+      "first_seen": "2026-12-21",
+      "source": "hn_show",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip"
+    },
     "0cb4a4ca5fb121f8": {
       "first_seen": "2026-12-12",
       "source": "hn_ask",
@@ -401,6 +406,11 @@
       "source": "awealthofcommonsense",
       "title": "Earnings & Expectations"
     },
+    "1111579b6651c7bc": {
+      "first_seen": "2026-12-21",
+      "source": "marketwatch",
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?"
+    },
     "1137a522057ad664": {
       "first_seen": "2026-09-30",
       "source": "hn_show",
@@ -485,6 +495,11 @@
       "first_seen": "2026-10-21",
       "source": "hn_show",
       "title": "Show HN: Penmentor – Claude marks up your handwritten math like a teacher"
+    },
+    "15077c69a83d5e21": {
+      "first_seen": "2026-12-21",
+      "source": "hn_show",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots"
     },
     "151b4b4750a15cc6": {
       "first_seen": "2026-11-20",
@@ -710,6 +725,11 @@
       "first_seen": "2026-11-26",
       "source": "awealthofcommonsense",
       "title": "The Most Powerful Force on Earth"
+    },
+    "20d239a4217f6f73": {
+      "first_seen": "2026-12-21",
+      "source": "marginalrevolution",
+      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity"
     },
     "20e150296e94b6f7": {
       "first_seen": "2026-09-28",
@@ -2756,6 +2776,11 @@
       "source": "hn_show",
       "title": "Show HN: Mergeon – A native desktop Git client written in Rust with GPUI"
     },
+    "751ffd4355838b23": {
+      "first_seen": "2026-12-21",
+      "source": "hn_show",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later"
+    },
     "753bb2d1de6b3012": {
       "first_seen": "2026-10-23",
       "source": "ft_companies",
@@ -3180,6 +3205,11 @@
       "first_seen": "2026-11-29",
       "source": "marginalrevolution",
       "title": "Saturday assorted links"
+    },
+    "89737bb337b12ece": {
+      "first_seen": "2026-12-21",
+      "source": "hn_ask",
+      "title": "Future of AI"
     },
     "89f441741c92b404": {
       "first_seen": "2026-11-19",
@@ -3936,6 +3966,11 @@
       "source": "ft_companies",
       "title": "Nvidia reinstates Jensen Huang as chief executive"
     },
+    "aa5a103487bdae0f": {
+      "first_seen": "2026-12-21",
+      "source": "ft_companies",
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow"
+    },
     "aa5e277f511b1a33": {
       "first_seen": "2026-11-25",
       "source": "hn_show",
@@ -3965,6 +4000,11 @@
       "first_seen": "2026-09-23",
       "source": "hn_show",
       "title": "Show HN: Ive Sent It – online courier for files, with signed proof of delivery"
+    },
+    "ac559db927eedc16": {
+      "first_seen": "2026-12-21",
+      "source": "hn_ask",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?"
     },
     "ac64a3fde082e22a": {
       "first_seen": "2026-11-26",
@@ -4491,6 +4531,11 @@
       "source": "hn_show",
       "title": "Show HN: OCRia-nano-1, OCR at 8.1M parameters"
     },
+    "c4aaff5c71984c38": {
+      "first_seen": "2026-12-21",
+      "source": "hn_ask",
+      "title": "Ask HN: Intentional Typos on HN?"
+    },
     "c5751df832aa608c": {
       "first_seen": "2026-10-14",
       "source": "reddit_builders",
@@ -4916,6 +4961,11 @@
       "source": "reddit_builders",
       "title": "Trying to understand B2B SaaS pricing models."
     },
+    "d9f744f1967c18a9": {
+      "first_seen": "2026-12-21",
+      "source": "hn_show",
+      "title": "Show HN: Voxel Car Game (WebGL)"
+    },
     "da45486f0cc429d9": {
       "first_seen": "2026-11-13",
       "source": "indicator",
@@ -5046,6 +5096,11 @@
       "source": "reddit_builders",
       "title": "Do you keep a separate staging environment running for every client project?"
     },
+    "e0ff94536337fb41": {
+      "first_seen": "2026-12-21",
+      "source": "hn_show",
+      "title": "Show HN: A web browser for going down rabbit holes"
+    },
     "e127b664c96655a8": {
       "first_seen": "2026-09-29",
       "source": "hn_show",
@@ -5080,6 +5135,11 @@
       "first_seen": "2026-10-18",
       "source": "hn_show",
       "title": "Show HN: I got tired of btop not seeing my Mac's chip, so I built siltop"
+    },
+    "e372d5aabad8ca74": {
+      "first_seen": "2026-12-21",
+      "source": "marketwatch",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts"
     },
     "e3af9e67d41faaf3": {
       "first_seen": "2026-10-08",
