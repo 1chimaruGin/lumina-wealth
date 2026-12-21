@@ -1,5 +1,5 @@
 {
-  "count": 1140,
+  "count": 1152,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -641,6 +641,11 @@
       "source": "hn_show",
       "title": "Show HN: I used Fable to make an open source 80s-style Skyrim browser game"
     },
+    "1c55496f1f977ce5": {
+      "first_seen": "2026-12-22",
+      "source": "hn_ask",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)"
+    },
     "1c82148664f36ccb": {
       "first_seen": "2026-12-07",
       "source": "marketwatch",
@@ -1115,6 +1120,11 @@
       "first_seen": "2026-12-03",
       "source": "hn_show",
       "title": "Show HN: Gully Cricket"
+    },
+    "32c7323a704253c8": {
+      "first_seen": "2026-12-22",
+      "source": "marketwatch",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement"
     },
     "331037b7a40d5e0a": {
       "first_seen": "2026-10-11",
@@ -1961,6 +1971,11 @@
       "source": "hn_show",
       "title": "Show HN: Birds as Code"
     },
+    "5665cf93ed4088da": {
+      "first_seen": "2026-12-22",
+      "source": "hn_show",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts"
+    },
     "567321e0fee9a62c": {
       "first_seen": "2026-12-01",
       "source": "hn_show",
@@ -2051,6 +2066,11 @@
       "source": "hn_show",
       "title": "Show HN: VennDB: append-only in-memory Rust DB for rows queried using bit flags"
     },
+    "59e9517fe9372d33": {
+      "first_seen": "2026-12-22",
+      "source": "marketwatch",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?"
+    },
     "59eb0278144cd33b": {
       "first_seen": "2026-12-19",
       "source": "ft_companies",
@@ -2125,6 +2145,11 @@
       "first_seen": "2026-09-25",
       "source": "reddit_sideproject",
       "title": "Remix a launch video the way you fork a repo. My side project after 6 months."
+    },
+    "5cebb422ae601150": {
+      "first_seen": "2026-12-22",
+      "source": "hn_ask",
+      "title": "Ask HN: So, where is all the improvement?"
     },
     "5cf8bc3a52e1e15c": {
       "first_seen": "2026-10-18",
@@ -2816,6 +2841,11 @@
       "source": "marketwatch",
       "title": "Social Security’s fate — and your benefits — are in the hands of the candidates elected this year"
     },
+    "760d04cbb39e43ab": {
+      "first_seen": "2026-12-22",
+      "source": "hn_ask",
+      "title": "Improve HN: Hide all AI-related posts (including this one)"
+    },
     "760ea34d457135c0": {
       "first_seen": "2026-10-24",
       "source": "hn_ask",
@@ -3016,10 +3046,20 @@
       "source": "hn_show",
       "title": "Show HN: Petal, open-source CoScreen/ScreenHero finally free"
     },
+    "8060b9edecb1e292": {
+      "first_seen": "2026-12-22",
+      "source": "hn_show",
+      "title": "Show HN: A live map of what your agents are doing"
+    },
     "8071d2138091d32c": {
       "first_seen": "2026-10-31",
       "source": "awealthofcommonsense",
       "title": "Is Buying a House Now a Bad Investment?"
+    },
+    "807b94e22f151d20": {
+      "first_seen": "2026-12-22",
+      "source": "marketwatch",
+      "title": "More Epstein files may be released in days. Here’s how it could hit stocks."
     },
     "80b17e5ba2acecb3": {
       "first_seen": "2026-10-15",
@@ -4791,6 +4831,11 @@
       "source": "hn_ask",
       "title": "Median product \"lifespan\" has fallen from ~4y down to ~1.5y"
     },
+    "d3132c7a42d5f204": {
+      "first_seen": "2026-12-22",
+      "source": "hn_ask",
+      "title": "Ask HN: Can we filter out newer accounts?"
+    },
     "d31d319cf1df35a2": {
       "first_seen": "2026-12-12",
       "source": "hn_show",
@@ -4815,6 +4860,11 @@
       "first_seen": "2026-10-04",
       "source": "reddit_builders",
       "title": "I made a 34-second animated demo for my IT side project. Does the problem come across?"
+    },
+    "d3e6263f2c12ce1d": {
+      "first_seen": "2026-12-22",
+      "source": "hn_show",
+      "title": "Show HN: Vespin – a Slack style workspace for coding agents"
     },
     "d41cf6f493c765af": {
       "first_seen": "2026-12-10",
@@ -5266,6 +5316,11 @@
       "source": "hn_ask",
       "title": "Ask HN: How to measure what a token-saving tool saves?"
     },
+    "e99c98374f8fae67": {
+      "first_seen": "2026-12-22",
+      "source": "awealthofcommonsense",
+      "title": "Talk Your Book: How to Improve the 60/40 Portfolio"
+    },
     "e9abf1e70b491ae8": {
       "first_seen": "2026-10-05",
       "source": "hn_show",
@@ -5625,6 +5680,11 @@
       "first_seen": "2026-10-31",
       "source": "marketwatch",
       "title": "This strategist correctly recommended shorting Big Tech debt last year. Now he says the yields make it attractive."
+    },
+    "fdee3fd67833330c": {
+      "first_seen": "2026-12-22",
+      "source": "hn_ask",
+      "title": "Ask HN: What are your predictions for 2027?"
     },
     "fdfc418f4fb24f9e": {
       "first_seen": "2026-11-09",
