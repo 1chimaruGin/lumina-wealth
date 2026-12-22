@@ -1,5 +1,5 @@
 {
-  "count": 1152,
+  "count": 1164,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -216,6 +216,11 @@
       "source": "reddit_builders",
       "title": "Launched my first SaaS 3 days ago. Zero paying users. Here's what I'm doing next. What would you change?"
     },
+    "094b7b1166561423": {
+      "first_seen": "2026-12-23",
+      "source": "marketwatch",
+      "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?"
+    },
     "0a68678458619ed9": {
       "first_seen": "2026-10-24",
       "source": "ft_companies",
@@ -350,6 +355,11 @@
       "first_seen": "2026-10-20",
       "source": "reddit_builders",
       "title": "Would freelancers actually use a single link to onboard new clients?"
+    },
+    "0f32080fcf88c3a9": {
+      "first_seen": "2026-12-23",
+      "source": "ofdollarsanddata",
+      "title": "Which Is Easier: Top 1% Income or Top 1% Wealth?"
     },
     "0f601825cf49dc42": {
       "first_seen": "2026-11-10",
@@ -496,6 +506,11 @@
       "source": "hn_show",
       "title": "Show HN: Penmentor – Claude marks up your handwritten math like a teacher"
     },
+    "14d8b14f65e4c752": {
+      "first_seen": "2026-12-23",
+      "source": "hn_show",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history"
+    },
     "15077c69a83d5e21": {
       "first_seen": "2026-12-21",
       "source": "hn_show",
@@ -585,6 +600,11 @@
       "first_seen": "2026-10-18",
       "source": "hn_ask",
       "title": "Ask HN: Are you hesitant to install vibe-coded apps?"
+    },
+    "19ec75f6d08d8192": {
+      "first_seen": "2026-12-23",
+      "source": "hn_show",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II"
     },
     "1a1de7f011f64663": {
       "first_seen": "2026-11-05",
@@ -2446,6 +2466,11 @@
       "source": "awealthofcommonsense",
       "title": "What’s the Right Level of Interest Rates For the Economy?"
     },
+    "687acfdbb58c5fd2": {
+      "first_seen": "2026-12-23",
+      "source": "hn_ask",
+      "title": "Astra Refuses to Write Code"
+    },
     "6894eb2de6a0e095": {
       "first_seen": "2026-12-07",
       "source": "hn_ask",
@@ -2750,6 +2775,11 @@
       "first_seen": "2026-10-09",
       "source": "hn_show",
       "title": "Show HN: A modern low-poly SimCity 2000 clone, built by Opus 5.5"
+    },
+    "73e33f6d39ca2ac1": {
+      "first_seen": "2026-12-23",
+      "source": "coindesk",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak"
     },
     "742a545ebc32d344": {
       "first_seen": "2026-12-19",
@@ -4211,6 +4241,11 @@
       "source": "hn_show",
       "title": "Show HN: Seal – Letters and passwords that open for your family after you die"
     },
+    "b48ea607f89d09fc": {
+      "first_seen": "2026-12-23",
+      "source": "hn_ask",
+      "title": "Ask HN: Who is still coding and why?"
+    },
     "b4b5d4708ea8c5f7": {
       "first_seen": "2026-11-01",
       "source": "hn_show",
@@ -4571,6 +4606,11 @@
       "source": "hn_show",
       "title": "Show HN: OCRia-nano-1, OCR at 8.1M parameters"
     },
+    "c4a102910ace01fd": {
+      "first_seen": "2026-12-23",
+      "source": "marketwatch",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one."
+    },
     "c4aaff5c71984c38": {
       "first_seen": "2026-12-21",
       "source": "hn_ask",
@@ -4655,6 +4695,11 @@
       "first_seen": "2026-11-22",
       "source": "ft_companies",
       "title": "US tech stocks plunge into bear market in worst week since Covid-19 crisis"
+    },
+    "ca99dd0febf6829c": {
+      "first_seen": "2026-12-23",
+      "source": "hn_show",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS"
     },
     "cab07fce8c766aec": {
       "first_seen": "2026-09-24",
@@ -4980,6 +5025,11 @@
       "first_seen": "2026-11-22",
       "source": "hn_show",
       "title": "Show HN: Zero C#, Power of C# without any GC"
+    },
+    "d883ed7472ca991e": {
+      "first_seen": "2026-12-23",
+      "source": "hn_ask",
+      "title": "I'm canceling my Anthropic Max subscription"
     },
     "d8bec03fabcd5ff5": {
       "first_seen": "2026-10-27",
@@ -5616,6 +5666,11 @@
       "source": "marketwatch",
       "title": "Trump says data centers should generate their own electricity — but experts say only states can mandate that"
     },
+    "f89f85bb9b2da748": {
+      "first_seen": "2026-12-23",
+      "source": "hn_show",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
+    },
     "f933f1f1a760390e": {
       "first_seen": "2026-10-22",
       "source": "hn_show",
@@ -5625,6 +5680,11 @@
       "first_seen": "2026-10-28",
       "source": "hn_show",
       "title": "Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT"
+    },
+    "f989c99e65db4044": {
+      "first_seen": "2026-12-23",
+      "source": "hn_show",
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time"
     },
     "f9b54d49a5849a4b": {
       "first_seen": "2026-12-09",
