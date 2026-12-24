@@ -1,5 +1,5 @@
 {
-  "count": 1176,
+  "count": 1174,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -155,11 +155,6 @@
       "first_seen": "2026-12-14",
       "source": "hn_show",
       "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js"
-    },
-    "058f970eb7fe7d85": {
-      "first_seen": "2026-12-24",
-      "source": "hn_show",
-      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux"
     },
     "0596a6fc033831b9": {
       "first_seen": "2026-12-06",
@@ -740,11 +735,6 @@
       "first_seen": "2026-12-04",
       "source": "bbc_business",
       "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars"
-    },
-    "1fec66c0f8e4f041": {
-      "first_seen": "2026-12-24",
-      "source": "nikkei_asia",
-      "title": "Singapore's DBS targets China, Philippines in wealth management push"
     },
     "200360385f633063": {
       "first_seen": "2026-12-19",
@@ -1570,6 +1560,11 @@
       "first_seen": "2026-11-22",
       "source": "hn_show",
       "title": "Show HN: ADE Index – a sourced and ranked index of 975 agentic coding tools"
+    },
+    "42c48e979fef05c6": {
+      "first_seen": "2026-12-24",
+      "source": "boj",
+      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)"
     },
     "430b0db1de6bf653": {
       "first_seen": "2026-11-12",
@@ -2896,11 +2891,6 @@
       "source": "hn_ask",
       "title": "Tell HN: I unknowingly broke the PHP RCE embargo. I am sorry"
     },
-    "763b7126d002af78": {
-      "first_seen": "2026-12-24",
-      "source": "hn_show",
-      "title": "Show HN: Walk through Apple's first office"
-    },
     "7692efc2c9ce1dbb": {
       "first_seen": "2026-12-19",
       "source": "hn_ask",
@@ -4146,11 +4136,6 @@
       "source": "ft_companies",
       "title": "TotalEnergies boosts buybacks and dividends as oil prices surge"
     },
-    "adff51c6348b819c": {
-      "first_seen": "2026-12-24",
-      "source": "marketwatch",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year"
-    },
     "ae3d83d813a6043f": {
       "first_seen": "2026-11-26",
       "source": "hn_show",
@@ -5361,6 +5346,11 @@
       "source": "ft_companies",
       "title": "Investors look to shelter portfolios from rising AI concentration risks"
     },
+    "e7e90a7111001654": {
+      "first_seen": "2026-12-24",
+      "source": "hn_ask",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security"
+    },
     "e7f1f984909b0959": {
       "first_seen": "2026-11-08",
       "source": "ft_companies",
@@ -5571,11 +5561,6 @@
       "source": "hn_show",
       "title": "Show HN: Unfenced – Land for sale that borders public land"
     },
-    "f0ba3e1d3b4cb203": {
-      "first_seen": "2026-12-24",
-      "source": "ft_companies",
-      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang"
-    },
     "f0c7d4c2ebcd6203": {
       "first_seen": "2026-12-19",
       "source": "hn_show",
@@ -5720,6 +5705,11 @@
       "first_seen": "2026-11-10",
       "source": "hn_show",
       "title": "Show HN: DBDelve – Open-Source DB Client Made with Rust and GPUI"
+    },
+    "f7e4701b6287dd00": {
+      "first_seen": "2026-12-24",
+      "source": "hn_show",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models"
     },
     "f7f77bbb97fe20e6": {
       "first_seen": "2026-10-22",
