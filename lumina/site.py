@@ -25,6 +25,7 @@ from .curriculum import CurriculumState, load_lesson, load_syllabus
 from .issue import parse_issue
 from .markdown import render as render_md
 from .public import airy, minutes, public_text
+from .score import headline_is_noise
 from .streams import load_stream, split_frontmatter
 from .tools import TOOLS, tool_for
 from .util import log, now, read_jsonl, today, write_text
@@ -122,6 +123,8 @@ def collect_data(cfg: Config) -> dict:
                 shown.append({**view, "review": item["review"]})
         issue["lessons"] = shown
         issue["book"] = by_book.get(issue["book"]["id"]) if issue["book"] else None
+        # A headline nobody explained has to earn its place by itself.
+        issue["news"] = [n for n in issue["news"] if n["why"] or not headline_is_noise(n["title"])]
         r = issue["reading"]
         if r:
             r["summary"] = _html(r["summary"]) if r["summary"] else ""

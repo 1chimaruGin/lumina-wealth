@@ -423,6 +423,11 @@ _NEWS_NOISE = re.compile(
     r"best (?:gifts?|deals?)|horoscope|celebrity|stocks? to buy|price prediction)\b", re.I)
 
 
+def headline_is_noise(title: str) -> bool:
+    """A question, an advice column or gossip: nothing to learn from."""
+    return title.rstrip("'’\" ").endswith("?") or bool(_NEWS_NOISE.search(title))
+
+
 class HeuristicScorer:
     """Deterministic, offline, and honest about being rough."""
 
@@ -483,7 +488,7 @@ class HeuristicScorer:
         """
         def points(item) -> int:
             text = f"{item.title} {item.excerpt}"
-            if item.title.rstrip("'’\" ").endswith("?") or _NEWS_NOISE.search(item.title):
+            if headline_is_noise(item.title):
                 return -1
             return (3 if item.source_id == "boj" else 0) + 2 * len(set(
                 m.lower() for m in _NEWS_SIGNAL.findall(text)))
@@ -616,10 +621,10 @@ class _LLMScorer:
         return Lesson(
             topic=topic,
             body=body,
-            key_idea=one_line(payload.get("key_idea", ""), 220),
-            hard_truth=one_line(payload.get("hard_truth", ""), 300),
-            check=one_line(payload.get("check", ""), 300),
-            relevance=one_line(payload.get("relevance", ""), 200),
+            key_idea=one_line(payload.get("key_idea", ""), 300),
+            hard_truth=one_line(payload.get("hard_truth", ""), 600),
+            check=one_line(payload.get("check", ""), 600),
+            relevance=one_line(payload.get("relevance", ""), 300),
             written_by=self.name,
         )
 
@@ -645,8 +650,8 @@ class _LLMScorer:
         return BookNote(
             book=book, argument=argument,
             one_idea=one_line(payload.get("one_idea", ""), 240),
-            verdict=one_line(payload.get("verdict", ""), 320),
-            caveat=one_line(payload.get("caveat", ""), 320),
+            verdict=one_line(payload.get("verdict", ""), 700),
+            caveat=one_line(payload.get("caveat", ""), 600),
             written_by=self.name,
         )
 

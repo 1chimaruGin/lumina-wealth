@@ -20,7 +20,7 @@
     <div class="note-body">
       <h2>{{ l.title }}</h2>
       <p>{{ l.key_idea or (l.html|striptags|truncate(150)) }}</p>
-      <p class="note-go"><a class="btn paper" href="{{ root }}lesson/{{ l.id }}.html">Read the lesson {{ icon("arrow") }}</a><span>{{ l.minutes }} min{% if l.review %}. Worth a second look{% if l.first %}, first shown {{ l.first|pretty(False, False) }}{% endif %}{% endif %}</span></p>
+      <p class="note-go"><a class="btn paper" href="{{ root }}lesson/{{ l.id }}.html">Read the lesson {{ icon("arrow") }}</a><span>{{ l.minutes }} min{% if l.review %}. Worth a second look{% endif %}</span></p>
     </div>
   </article>
   {% endfor %}

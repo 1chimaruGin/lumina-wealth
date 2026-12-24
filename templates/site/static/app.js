@@ -33,7 +33,7 @@
     };
   }
   function band(ctx, cx, cy, r, amp, waves, lines, turn, upto) {
-    var steps = Math.max(160, waves * 14);
+    var steps = Math.max(180, waves * 30);
     for (var k = 0; k < lines * upto; k++) {
       var shift = (k / lines) * Math.PI * 2;
       ctx.beginPath();
@@ -60,9 +60,9 @@
     var rand = rng(host ? host.dataset.art : "lumina");
     var n1 = 6 + Math.floor(rand() * 9), n2 = 9 + Math.floor(rand() * 14), n3 = 5 + Math.floor(rand() * 6);
     var big = w > 560, small = h < 130 && !big, cover = host && host.classList.contains("cover");
-    var cx = big ? w * 0.81 : small ? w * 0.8 : w * (cover ? 0.5 : 0.86);
+    var cx = big ? w * 0.84 : small ? w * 0.8 : w * (cover ? 0.5 : 0.86);
     var cy = big ? h * 0.52 : small ? h * 0.5 : h * (cover ? 0.56 : 0.2);
-    var R = big ? Math.min(h * 0.62, w * 0.27) : small ? Math.max(h * 0.95, 50) : cover ? w * 0.62 : w * 0.52;
+    var R = big ? Math.min(h * 0.6, w * 0.25) : small ? Math.max(h * 0.95, 50) : cover ? w * 0.62 : w * 0.52;
     ctx.strokeStyle = "#fff"; ctx.lineWidth = big ? 1 : 0.8;
 
     /* the long waves behind everything */

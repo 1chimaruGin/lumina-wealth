@@ -33,15 +33,22 @@ def sentences(text: str) -> list[str]:
     return [s for s in _SENTENCE.split(text.strip()) if s]
 
 
+_POWER = re.compile(r"(?<=[\w)])\^\(?(-?\d+)\)?")
+_RAISED = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")
+
+
 def public_text(text: str) -> str:
     """Drop sentences about the owner. Paragraphs that lose everything go too."""
     paras = []
     for para in re.split(r"\n\s*\n", text or ""):
         kept = [s for s in sentences(para) if not _PRIVATE.search(s)]
+        # Older notes were cut at a fixed length, mid-word. End on a whole sentence.
+        if len(kept) > 1 and kept[-1].rstrip().endswith("…"):
+            kept.pop()
         if kept:
             paras.append(_WORKER.sub(lambda m: "salaried workers" if m.group(0).lower().endswith("engineers")
                                      else f"{m.group(1) or ''}salaried worker", " ".join(kept)))
-    return "\n\n".join(paras)
+    return _POWER.sub(lambda m: m.group(1).translate(_RAISED), "\n\n".join(paras))
 
 
 def airy(text: str, max_words: int = 48) -> str:
