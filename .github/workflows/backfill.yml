@@ -79,7 +79,9 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily digests ideas data
+          # curriculum/ too: that is where new lessons and book notes are kept.
+          # Leaving it out threw away 77 lessons and 35 notes.
+          git add daily digests ideas data curriculum
           if git diff --staged --quiet; then
             echo "Nothing changed — not committing."
             exit 0

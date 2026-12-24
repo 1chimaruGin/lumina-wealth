@@ -10,6 +10,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 from .config import Config
+from .issue import parse_issue
 from .principles import Principle
 from .rubric import CRITERIA
 from .score import MindPiece, StreamScore
@@ -197,17 +198,12 @@ def best_mind_of_week(briefs: list[dict]) -> dict | None:
     it is stated as a heuristic rather than dressed up as judgment."""
     best = None
     for b in briefs:
-        m = re.search(r"## 1 · Mind\s*\n+### \[(?P<title>.+?)\]\((?P<url>.+?)\)", b.get("_body", ""), re.S)
-        if not m:
+        issue = parse_issue(b["_path"])
+        piece = issue["reading"]
+        if not piece or not piece["key_idea"]:
             continue
-        key = re.search(r"> \*\*Key idea\.\*\* (.+?)\n", b.get("_body", ""))
-        cand = {
-            "title": m.group("title"),
-            "url": m.group("url"),
-            "source": b.get("mind_source", ""),
-            "date": b.get("date", ""),
-            "key_idea": (key.group(1).strip() if key else ""),
-        }
+        cand = {"title": piece["title"], "url": piece["url"], "source": piece["source"],
+                "date": issue["date"], "key_idea": piece["key_idea"]}
         if best is None or len(cand["key_idea"]) > len(best["key_idea"]):
             best = cand
     return best
@@ -241,10 +237,12 @@ def week_lessons(cfg: Config, briefs: list[dict]) -> list[dict]:
             if not topic:
                 continue
             lesson = load_lesson(cfg.root, topic)
+            if not lesson:
+                continue            # named that day, but never written
             out.append({
                 "id": topic.id, "title": topic.title, "track": topic.track,
                 "track_name": topic.track_name, "date": str(brief.get("date", "")),
-                "key_idea": lesson.key_idea if lesson else "",
+                "key_idea": lesson.key_idea,
             })
     return out
 
@@ -265,7 +263,9 @@ def compose_weekly(
 
     week_log = [e for e in stream.log if e.get("date") and start <= date.fromisoformat(str(e["date"])[:10]) <= end]
     week_revenue = sum(int(e.get("revenue") or 0) for e in week_log)
-    have = {b.get("date") for b in briefs}
+    # YAML reads an unquoted date as a date, so compare text with text. Without
+    # this every digest listed all seven days as missing.
+    have = {str(b.get("date")) for b in briefs}
     missing = [str(start.fromordinal(o)) for o in range(start.toordinal(), end.toordinal() + 1)
                if str(start.fromordinal(o)) not in have]
 

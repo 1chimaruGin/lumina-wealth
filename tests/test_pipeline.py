@@ -61,8 +61,10 @@ def test_heuristic_scores_are_in_range(cfg):
 
 
 def test_offline_summary_is_labelled_not_passed_off(cfg):
-    piece = HeuristicScorer(cfg).summarise_mind(_item("A post", excerpt="some words here"))
-    assert "Offline mode" in piece.summary
+    piece = HeuristicScorer(cfg).summarise_mind(
+        _item("A post", excerpt="Rates went up again this month. The post A post appeared first on Blog."))
+    assert piece.summary == "From the feed: “Rates went up again this month.”"
+    assert piece.key_idea == ""
 
 
 def test_principles_parse(cfg):

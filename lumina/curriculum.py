@@ -91,12 +91,19 @@ def load_syllabus(path: Path | str) -> Syllabus:
 class CurriculumState:
     path: Path
     taught: dict          # topic_id -> ISO date first taught
+    reviewed: dict = field(default_factory=dict)   # topic_id -> ISO date last shown again
 
     @classmethod
     def load(cls, data_dir: Path) -> "CurriculumState":
         path = Path(data_dir) / "curriculum.json"
         raw = read_json(path, default={"taught": {}}) or {}
-        return cls(path=path, taught=raw.get("taught", {}))
+        return cls(path=path, taught=raw.get("taught", {}), reviewed=raw.get("reviewed", {}))
+
+    def last_shown(self, topic_id: str) -> str:
+        return max(self.taught.get(topic_id, ""), self.reviewed.get(topic_id, ""))
+
+    def mark_review(self, topic_id: str, on: date) -> None:
+        self.reviewed[topic_id] = max(self.reviewed.get(topic_id, ""), str(on))
 
     def is_taught(self, topic_id: str) -> bool:
         return topic_id in self.taught
@@ -117,6 +124,8 @@ class CurriculumState:
         stale = [k for k, v in self.taught.items() if str(v) == day]
         for k in stale:
             del self.taught[k]
+        for k in [k for k, v in self.reviewed.items() if str(v) == day]:
+            del self.reviewed[k]
         return len(stale)
 
     def forget_since(self, d: date | str) -> int:
@@ -125,6 +134,8 @@ class CurriculumState:
         stale = [k for k, v in self.taught.items() if str(v) >= cutoff]
         for k in stale:
             del self.taught[k]
+        for k in [k for k, v in self.reviewed.items() if str(v) >= cutoff]:
+            del self.reviewed[k]
         return len(stale)
 
     def taught_by_track(self, syllabus: Syllabus) -> dict[str, int]:
@@ -136,7 +147,8 @@ class CurriculumState:
         return counts
 
     def save(self) -> None:
-        write_json(self.path, {"taught": self.taught, "count": len(self.taught)})
+        write_json(self.path, {"taught": self.taught, "count": len(self.taught),
+                               "reviewed": self.reviewed})
 
 
 def next_topics(syllabus: Syllabus, state: CurriculumState, day: date, count: int = 2,
@@ -207,6 +219,7 @@ class Lesson:
     check: str = ""
     relevance: str = ""
     written_by: str = "heuristic"
+    first_taught: str = ""      # set when an earlier lesson is shown again
 
     @property
     def is_placeholder(self) -> bool:
@@ -290,3 +303,37 @@ def get_or_write_lesson(root: Path, topic: Topic, writer) -> Lesson:
     elif cached:
         return cached
     return lesson
+
+
+def review_lessons(root: Path, syllabus: Syllabus, state: CurriculumState, day: date,
+                   count: int, skip: set[str] | None = None) -> list[Lesson]:
+    """Lessons already on file, to show again when no new one could be written.
+
+    A day with nothing to teach is worse than a day that repeats something from
+    two months ago, and seeing an idea a second time is how it sticks. Longest
+    unseen first, and one per subject before any subject gets a second.
+    """
+    skip = skip or set()
+    pool = []
+    for topic in syllabus.all_topics:
+        if topic.id in skip or not state.is_taught(topic.id):
+            continue
+        shown = state.last_shown(topic.id)
+        if shown >= str(day):
+            continue
+        pool.append((shown, topic.position, topic.id, topic))
+    pool.sort(key=lambda row: row[:3])
+    picked: list[Lesson] = []
+    for one_per_subject in (True, False):
+        for _, _, tid, topic in pool:
+            if len(picked) >= count:
+                return picked
+            if tid in {l.topic.id for l in picked}:
+                continue
+            if one_per_subject and topic.track in {l.topic.track for l in picked}:
+                continue
+            lesson = load_lesson(root, topic)
+            if lesson and not lesson.is_placeholder:
+                lesson.first_taught = state.taught.get(tid, "")
+                picked.append(lesson)
+    return picked

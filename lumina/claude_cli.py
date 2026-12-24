@@ -109,6 +109,26 @@ def extract_json(text: str) -> dict:
     raise ClaudeCodeError("unterminated JSON object")
 
 
+def failure_reason(stdout: str, stderr: str) -> str:
+    """The sentence a person needs, out of a failed CLI call.
+
+    With `--output-format json` the CLI prints its error as a JSON envelope on
+    stdout and says why in `result`. Showing the first 160 characters of that
+    envelope hid the reason behind session ids and token counts for seven weeks.
+    """
+    try:
+        envelope = json.loads(stdout)
+    except (json.JSONDecodeError, TypeError):
+        envelope = None
+    if isinstance(envelope, dict):
+        reason = envelope.get("result") or envelope.get("error") or "; ".join(map(str, envelope.get("errors") or []))
+        if reason:
+            status = envelope.get("api_error_status")
+            return (f"[{status}] " if status else "") + " ".join(str(reason).split())[:200]
+    lines = (stderr or stdout or "").strip().splitlines()
+    return lines[-1][:200] if lines else "no output"
+
+
 class ClaudeCodeClient:
     """One headless `claude -p` call per request, returning parsed JSON."""
 
@@ -154,8 +174,7 @@ class ClaudeCodeClient:
             raise ClaudeCodeError("the `claude` CLI is not installed") from exc
 
         if proc.returncode != 0:
-            detail = (proc.stderr or proc.stdout or "").strip().splitlines()
-            raise ClaudeCodeError(f"exit {proc.returncode}: {detail[-1][:160] if detail else 'no output'}")
+            raise ClaudeCodeError(f"exit {proc.returncode}: {failure_reason(proc.stdout, proc.stderr)}")
 
         try:
             envelope = json.loads(proc.stdout)
