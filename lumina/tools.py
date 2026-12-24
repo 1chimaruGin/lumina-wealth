@@ -16,7 +16,8 @@ def _c(id: str, label: str, lo, hi, step, value) -> dict:
 
 TOOLS = [
     {
-        "key": "compound", "tracks": ["time", "investing", "psychology"],
+        "key": "compound", "lessons": ["int-06", "tim-14", "tim-15", "man-01"],
+        "tracks": ["time", "investing", "psychology"],
         "title": "Watch savings grow",
         "ask": "What do small monthly savings become?",
         "lead": "Growth is almost nothing at first. Later it can pass everything you put in. "
@@ -26,7 +27,8 @@ TOOLS = [
                      _c("yrs", "Years", 1, 40, 1, 30)],
     },
     {
-        "key": "inflation", "tracks": ["intelligence", "history", "management"],
+        "key": "inflation", "lessons": ["int-04", "int-05", "his-06", "tim-16"],
+        "tracks": ["intelligence", "history", "management"],
         "title": "Watch cash shrink",
         "ask": "What will today's cash still buy?",
         "lead": "The number in your account stays the same. What it can buy gets smaller. "
@@ -36,7 +38,8 @@ TOOLS = [
                      _c("yrs", "Years", 1, 40, 1, 20)],
     },
     {
-        "key": "leverage", "tracks": ["markets", "crypto", "financing"],
+        "key": "leverage", "lessons": ["mkt-09", "mkt-08", "inv-09", "tim-04"],
+        "tracks": ["markets", "crypto", "financing"],
         "title": "Borrow to bet bigger",
         "ask": "What happens to your money if you borrow to invest?",
         "lead": "Borrowed money makes every move bigger, up and down. "
@@ -46,7 +49,8 @@ TOOLS = [
                      _c("mv", "The price moves", -50, 50, 1, -20)],
     },
     {
-        "key": "cash", "tracks": ["financing", "management"],
+        "key": "cash", "lessons": ["fin-12", "fin-13", "fin-11", "man-02"],
+        "tracks": ["financing", "management"],
         "title": "Profit, but no cash",
         "ask": "How can a profitable business run out of money?",
         "lead": "Costs are paid now. Customers pay later. "
@@ -56,7 +60,8 @@ TOOLS = [
                      _c("m", "Profit on each sale", 10, 90, 5, 30)],
     },
     {
-        "key": "drawdown", "tracks": ["time", "psychology", "investing"],
+        "key": "drawdown", "lessons": ["tim-10", "psy-01", "mkt-08", "inv-06"],
+        "tracks": ["time", "psychology", "investing"],
         "title": "Climb back from a loss",
         "ask": "How long does it take to undo a loss?",
         "lead": "Lose half, and you must double what is left to get back. "
@@ -65,7 +70,8 @@ TOOLS = [
                      _c("ret", "Yearly return after it", 1, 15, 0.5, 7)],
     },
     {
-        "key": "timerate", "tracks": ["time", "investing"],
+        "key": "timerate", "lessons": ["tim-14", "tim-09", "int-06", "tim-26"],
+        "tracks": ["time", "investing"],
         "title": "Long and slow, or short and fast",
         "ask": "Which wins: more years or a higher return?",
         "lead": "Two people save ¥20,000 a month. One waits longer. "
@@ -76,7 +82,8 @@ TOOLS = [
                      _c("y2", "Fast person's years", 1, 40, 1, 10)],
     },
     {
-        "key": "checking", "tracks": ["psychology", "markets", "time"],
+        "key": "checking", "lessons": ["tim-11", "psy-01", "tim-30", "tim-29"],
+        "tracks": ["psychology", "markets", "time"],
         "title": "Look less often",
         "ask": "Why does checking your account feel so bad?",
         "lead": "Prices jump up and down every day. Look daily and almost half your looks show a loss. "
@@ -85,7 +92,8 @@ TOOLS = [
                      _c("v", "How much it jumps around", 5, 40, 1, 18)],
     },
     {
-        "key": "fees", "tracks": ["investing", "markets", "management"],
+        "key": "fees", "lessons": ["inv-04", "inv-03", "mkt-03", "man-07"],
+        "tracks": ["investing", "markets", "management"],
         "title": "What a small fee takes",
         "ask": "How much does a 1% fee really cost?",
         "lead": "One percent sounds tiny. But it is taken every year, "

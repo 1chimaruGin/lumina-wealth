@@ -116,7 +116,8 @@
     /* names at the line ends, kept apart when two ends meet */
     ends.sort(function (a, b) { return a.y - b.y; });
     if (ends[1] && Math.abs(ends[1].y - ends[0].y) < 18 && Math.abs(ends[1].x - ends[0].x) < 150) ends[1].y = ends[0].y + 42;
-    ends.forEach(function (e) {
+    /* one line next to a named reference needs no name of its own */
+    if (!o.ref) ends.forEach(function (e) {
       var right = e.x > s.w * 0.6;
       s.svg.appendChild(el("text", {"class": "name", x: e.x + (right ? 4 : -4), y: Math.max(14, e.y), "text-anchor": right ? "end" : "start",
         stroke: "var(--surface)", "stroke-width": 4, "paint-order": "stroke", "stroke-linejoin": "round"}, e.q.name));
@@ -322,7 +323,7 @@
         cap: "One dot is one look at the same investment. This assumes returns follow a normal curve, which real markets only roughly do.",
         say: "Look once a year and " + y1 + " of 100 show a loss. Look every ten years and it is " + y10 + ". The investment did not change.",
         draw: function (h, mini) {
-          dots(h, {groups: mini ? [{n: d}, {n: y10}] : [{n: d, name: "Look every day"}, {n: y1, name: "Look every year"}, {n: y10, name: "Look every 10 years"}]}, mini);
+          dots(h, {groups: mini ? [{n: d}, {n: y10}] : [{n: d, name: "Every day"}, {n: y1, name: "Every year"}, {n: y10, name: "Every 10 years"}]}, mini);
         }
       };
     },
