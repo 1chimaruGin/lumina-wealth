@@ -1,0 +1,38 @@
+{% extends "site/base.html.j2" %}
+{% block title %}Week of {{ week.label }} · {{ data.title }}{% endblock %}
+{% block description %}What was taught in the week of {{ week.label }}.{% endblock %}
+{% block main %}
+<div class="wrap day-head">
+  <h1>{{ week.label }}</h1>
+  <nav class="pager" aria-label="Weeks">
+    {% if week.older %}<a rel="prev" href="{{ week.older.id }}.html">{{ p.icon("back") }} Week before</a>{% endif %}
+    {% if week.newer %}<a rel="next" href="{{ week.newer.id }}.html">Week after {{ p.icon("arrow") }}</a>{% endif %}
+  </nav>
+</div>
+<section class="wrap" aria-labelledby="wl-h">
+  <h2 id="wl-h" class="sec">{% if week.lessons %}{{ week.lessons|length }} new lessons{% else %}No new lessons this week{% endif %}</h2>
+  {% if week.lessons %}
+  <ol class="cards">
+    {% for issue, l in week.lessons %}<li data-track="{{ l.track }}"><a class="card" href="{{ root }}lesson/{{ l.id }}.html"><span class="card-art" data-art="{{ l.id }}" aria-hidden="true"><canvas class="art"></canvas><i>{{ l.n }}</i></span><b>{{ l.title }}</b><span class="card-idea">{{ l.key_idea }}</span></a></li>{% endfor %}
+  </ol>
+  {% endif %}
+  <p class="day-list">{% for x in week.issues %}<a href="{{ root }}day/{{ x.date }}.html"{% if x.track %} data-track="{{ x.track }}"{% endif %}>{{ "%s"|format(x.day.strftime("%a")) }} {{ x.day.day }}</a>{% endfor %}</p>
+</section>
+{% if week.best %}
+<section class="wrap narrow" aria-labelledby="wb-h">
+  <h2 id="wb-h" class="sec">Best read of the week</h2>
+  <article class="read"><h3><a href="{{ week.best.url }}">{{ week.best.title }}</a></h3><p class="quiet">{{ week.best.source }}</p><p class="lead">{{ week.best.key_idea }}</p></article>
+</section>
+{% endif %}
+{% if week.principles %}
+<section class="wrap narrow" aria-labelledby="wp-h">
+  <h2 id="wp-h" class="sec">Ideas to keep</h2>
+  <ul class="ideas">{% for x in week.principles %}<li>{{ x.title }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% if week.ideas %}
+<section class="wrap narrow">
+  <details class="waiting"><summary>Side projects other people launched</summary><ul>{% for i in week.ideas %}<li><a href="{{ i.url }}">{{ i.title }}</a></li>{% endfor %}</ul></details>
+</section>
+{% endif %}
+{% endblock %}

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 from dataclasses import dataclass
 from datetime import date, timedelta
 from pathlib import Path
@@ -10,8 +11,9 @@ from pathlib import Path
 from .classify import classify_all, prefilter
 from .collect import collect_all, dedupe, within_lookback
 from .compose import compose_daily, compose_weekly, load_inbox, load_week_briefs
-from .books import BookState, get_or_write_note, load_study, next_study
-from .curriculum import CurriculumState, get_or_write_lesson, load_syllabus, next_topics
+from .books import BookState, get_or_write_note, load_study, next_study, reread_note
+from .curriculum import (CurriculumState, get_or_write_lesson, load_syllabus, next_topics,
+                         review_lessons)
 from .config import Config, load_config
 from .inbox import save_ideas
 from .principles import parse_principles, pick_principle
@@ -112,11 +114,18 @@ def run_daily(
     cstate = cstate if cstate is not None else CurriculumState.load(cfg.data_dir)
     if owns_state and rebuilding:
         cstate.forget_on(d)
-    topics = next_topics(syllabus, cstate, d, int(cfg.get("curriculum.lessons_per_day", 2)),
+    per_day = int(cfg.get("curriculum.lessons_per_day", 2))
+    topics = next_topics(syllabus, cstate, d, per_day,
                          focus=str(cfg.get("curriculum.focus", "") or ""))
-    lessons = [get_or_write_lesson(cfg.root, topic, scorer) for topic in topics]
-    if topics and not any(l for l in lessons if not l.is_placeholder):
-        notes.append("Lessons could not be written this run; the syllabus entries are shown instead.")
+    attempted = [get_or_write_lesson(cfg.root, topic, scorer) for topic in topics]
+    # Only a lesson that exists is taught. Marking the topic either way is how
+    # 138 topics were used up in seven weeks with nothing written for any of them.
+    new_lessons = [l for l in attempted if not l.is_placeholder]
+    reviews = review_lessons(cfg.root, syllabus, cstate, d, per_day - len(new_lessons),
+                             skip={l.topic.id for l in new_lessons})
+    lessons = new_lessons + reviews
+    if topics and not new_lessons:
+        notes.append("No new lesson could be written this run, so earlier lessons are shown again.")
     if syllabus.tracks and not topics:
         notes.append("The syllabus is complete — every topic has been taught. Add more to curriculum/syllabus.yaml.")
 
@@ -127,6 +136,8 @@ def run_daily(
         bstate.forget_on(d)
     book = next_study(books, bstate, d, prefer_track=(topics[0].track if topics else ""))
     book_note = get_or_write_note(cfg.root, book, scorer) if book else None
+    if book_note and book_note.is_placeholder:
+        book_note = reread_note(cfg.root, books, bstate, d) or book_note
 
     # --- news: triaged, not summarised ---
     news_pool = prefilter([i for i in items if i.section == "news" and not seen.has(i.key)],
@@ -148,6 +159,10 @@ def run_daily(
 
     degraded = getattr(scorer, "degraded", [])
     if degraded:
+        # GitHub shows this on the run page. Without it a dead token looks like
+        # a green tick, which is how this went unnoticed from 2 November.
+        if os.getenv("GITHUB_ACTIONS"):
+            print(f"::warning title=Claude did not answer::{degraded[0]}")
         notes.append("Scoring degraded to the offline scorer for some items (" + "; ".join(sorted(set(degraded))[:2]) + ").")
 
     # --- save ---
@@ -193,10 +208,12 @@ def run_daily(
             seen.add(item.key, source=item.source_id, title=item.title, first_seen=d)
         if principle:
             plog.mark(principle.id, d)
-        for topic in topics:
-            cstate.mark(topic.id, d)
-        if book:
-            bstate.mark(book.id, d)
+        for lesson in new_lessons:
+            cstate.mark(lesson.topic.id, d)
+        for lesson in reviews:
+            cstate.mark_review(lesson.topic.id, d)
+        if book_note and not book_note.is_placeholder:
+            bstate.mark(book_note.book.id, d)
         for item, _why in news_picks:
             seen.add(item.key, source=item.source_id, title=item.title, first_seen=d)
         if owns_state:
@@ -208,9 +225,7 @@ def run_daily(
         # The river: a flat, append-only record of everything surfaced, so the
         # dashboard can show one continuous scroll instead of only day-sized pages.
         river = []
-        for lesson in lessons:
-            if lesson.is_placeholder:
-                continue
+        for lesson in new_lessons:
             river.append({
                 "date": str(d), "kind": "lesson", "track": lesson.topic.track,
                 "track_name": lesson.topic.track_name, "id": lesson.topic.id,
@@ -244,6 +259,8 @@ def run_daily(
             "at": str(d), "mode": mode, "sources_ok": len(ok), "sources_total": len(results),
             "failed": [f["id"] for f in failed], "candidates": len(fresh), "picks": len(picks),
             "scored_by": getattr(scorer, "name", "heuristic"), "cost_usd": round(usage.cost_usd, 5),
+            # The site says when the writer last worked, and why it stopped.
+            "new_lessons": len(new_lessons), "degraded": sorted(set(degraded))[:1],
         })
 
     return DailyResult(

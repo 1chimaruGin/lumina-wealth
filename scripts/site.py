@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the dashboard at site/index.html.
+"""Build the website into site/.
 
     python scripts/site.py            # build
     python scripts/site.py --open     # build, then open it in a browser
@@ -47,18 +47,14 @@ def open_in_browser(path: Path) -> bool:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", help="output path (default: site/index.html)")
-    ap.add_argument("--open", action="store_true", help="open the page in a browser")
-    ap.add_argument("--fragment", action="store_true",
-                    help="emit without the html/head/body wrapper, for a host that supplies one")
+    ap.add_argument("--out", help="output folder (default: site/)")
+    ap.add_argument("--open", action="store_true", help="open the site in a browser")
     args = ap.parse_args()
     setup_logging()
 
-    path = build_site(load_config(), Path(args.out) if args.out else None, fragment=args.fragment)
+    path = build_site(load_config(), Path(args.out) if args.out else None)
 
     if args.open:
-        if args.fragment:
-            log.warning("--fragment has no document wrapper; opening it in a browser will look wrong")
         if not open_in_browser(path):
             log.info("no browser opener found — open this yourself:")
         print(path.as_uri())

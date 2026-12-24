@@ -1,0 +1,17 @@
+{% extends "site/base.html.j2" %}
+{% block title %}{{ tool.title }} · {{ data.title }}{% endblock %}
+{% block description %}{{ tool.ask }} {{ tool.lead }}{% endblock %}
+{% block main %}
+<div class="wrap page-head"><p class="crumbs"><a href="{{ root }}try.html">{{ p.icon("back") }} All tools</a></p></div>
+<div class="wrap">{{ p.tool(tool, 1, root) }}</div>
+{% if related %}
+<section class="wrap" aria-labelledby="rel-h">
+  <h2 id="rel-h" class="sec">Lessons that explain it</h2>
+  <ol class="cards">
+    {% for l in related %}<li data-track="{{ l.track }}"><a class="card" href="{{ root }}lesson/{{ l.id }}.html"><span class="card-art" data-art="{{ l.id }}" aria-hidden="true"><canvas class="art"></canvas><i>{{ l.n }}</i></span><b>{{ l.title }}</b><span class="card-idea">{{ l.key_idea }}</span></a></li>{% endfor %}
+  </ol>
+</section>
+{% endif %}
+<nav class="wrap subjects" aria-label="Other tools">{% for t in data.tools if t.key != tool.key %}<a href="{{ t.key }}.html">{{ t.title }}</a>{% endfor %}</nav>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/tools.js?v={{ version }}" defer></script>{% endblock %}

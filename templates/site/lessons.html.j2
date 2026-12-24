@@ -1,0 +1,31 @@
+{% extends "site/base.html.j2" %}
+{% block title %}Lessons · {{ data.title }}{% endblock %}
+{% block description %}{{ data.lessons|length }} short lessons about money in {{ data.tracks|length }} subjects.{% endblock %}
+{% block main %}
+<div class="wrap page-head">
+  <h1>Lessons</h1>
+  <p class="lead">{{ data.lessons|length }} short lessons in {{ data.tracks|length }} subjects. Each takes a minute or two.</p>
+</div>
+<div class="wrap">
+  <nav class="subjects" aria-label="Subjects">
+    {% for t in data.tracks %}<a href="#{{ t.key }}" data-track="{{ t.key }}">{{ p.data_track(t.key) }} <span>{{ t.written|length }}</span></a>{% endfor %}
+  </nav>
+  {% for t in data.tracks %}
+  <section class="subject" id="{{ t.key }}" data-track="{{ t.key }}" aria-labelledby="{{ t.key }}-h">
+    <header>
+      <h2 id="{{ t.key }}-h">{{ p.data_track(t.key) }}</h2>
+      <p>{{ t.question }}</p>
+      <p class="prog"><span class="bar" aria-hidden="true"><i style="width:{{ (t.written|length / t.total * 100)|round|int if t.total else 0 }}%"></i></span>{{ t.written|length }} of {{ t.total }} ready</p>
+    </header>
+    <ol class="cards">
+      {% for l in t.written %}
+      <li><a class="card" href="lesson/{{ l.id }}.html"><span class="card-art" data-art="{{ l.id }}" aria-hidden="true"><canvas class="art"></canvas><i>{{ l.n }}</i></span><b>{{ l.title }}</b><span class="card-idea">{{ l.key_idea }}</span></a></li>
+      {% endfor %}
+    </ol>
+    {% if t.waiting %}
+    <details class="waiting"><summary>{{ t.waiting|length }} more to come</summary><ul>{% for w in t.waiting %}<li>{{ w.title }}</li>{% endfor %}</ul></details>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

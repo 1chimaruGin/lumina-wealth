@@ -202,8 +202,10 @@ def test_reddit_gets_a_longer_backoff_than_everything_else(cfg):
     assert patient.get("collect.timeout_seconds") == cfg.get("collect.timeout_seconds")
 
 
-def test_the_builder_subreddits_are_one_request_not_three(cfg):
-    reddit = [s for s in cfg.enabled_sources() if s.kind == "reddit_rss"]
-    assert len(reddit) <= 2, "each Reddit source is another chance to be rate limited"
-    builders = next((s for s in reddit if "SideProject" in s.url), None)
-    assert builders and "+" in builders.url        # multireddit form
+def test_dead_reddit_feeds_are_off_and_say_why(cfg):
+    """Both answered 404 on every run from 18 November. Reddit sources come
+    back only as one combined request, because each one is a chance to be
+    refused."""
+    reddit = [s for s in cfg.sources if s.kind == "reddit_rss"]
+    assert all(s.disabled_reason for s in reddit if not s.enabled)
+    assert not [s for s in reddit if s.enabled]

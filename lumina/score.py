@@ -119,9 +119,8 @@ Hard rules:
 - Never reproduce the article's sentences. Summarise in your own words only.
 - Never invent the reader's biography or ask them to recall their own past. You
   do not know what they have done.
-- No motivational padding.
-- Refer to the reader's habits in plain English. Never echo an identifier,
-  a field name, or snake_case text from the profile you were given.
+- No motivational padding. Simple words, short sentences.
+- The note is public. Never state or guess the reader's money, income or habits.
 """
 
 SCORE_TOOL = {
@@ -176,9 +175,16 @@ MIND_TOOL = {
 LESSON_SYSTEM = """You write one lesson in a money curriculum for a reader who has asked,
 explicitly, for the harsh version. Take that seriously.
 
-They are a salaried software engineer in Tokyo who wants to understand money,
-investing and markets properly. They have said plainly that they find invented,
-introspective prompts worthless. They are right.
+They are a salaried worker in Japan who wants to understand money, investing and
+markets properly. English is their second language, and they get lost in dense
+text. They have said plainly that they find invented, introspective prompts
+worthless. They are right.
+
+How to write for them:
+- Simple words and short sentences. One idea per sentence.
+- Short paragraphs, two or three sentences each.
+- Say what a finance term means the first time you use it.
+- Show one worked example with round numbers when the topic has arithmetic.
 
 Write:
 - body: 260-340 words. Plain English, your own words. Lead with the mechanism or
@@ -194,7 +200,7 @@ Write:
   work out, a fee to find on a real statement, a base rate to check. It must be
   answerable from facts, never from recalling their own feelings or past.
 - relevance: one sentence, <= 30 words, on what this changes for a salaried
-  engineer in Tokyo.
+  worker in Japan.
 
 Tone: direct and unsentimental. No motivational padding, no "the good news is",
 no reassurance the facts do not support. Respect costs them nothing.
@@ -215,8 +221,8 @@ Hard rules:
   bought, tried or abandoned. Do not write "think back to when you...".
 - This is education, not advice. Explain how instruments and markets work and
   what the evidence says. Never tell them what to buy, sell or hold.
-- Refer to the reader's habits in plain English. Never echo an identifier,
-  a field name, or snake_case text from the profile you were given.
+- The lesson is public. Never state or guess how much money the reader has, what
+  they earn, how many hours they have, or what their habits are.
 """
 
 LESSON_TOOL = {
@@ -394,6 +400,11 @@ def profile_block(cfg: Config) -> str:
     return "\n".join(lines)
 
 
+READER = """A salaried worker in Japan who writes software and wants to understand money,
+investing and markets properly. New to finance. English is their second language.
+What you write is published on a public website, so other people read it too."""
+
+
 # --- heuristic (no API) -----------------------------------------------------
 
 _PAYING = re.compile(r"\b(mrr|arr|revenue|paying|customers?|clients?|\$\d|¥\d|subscription|charge[ds]?|invoice)\b", re.I)
@@ -401,6 +412,20 @@ _RECURRING = re.compile(r"\b(saas|subscription|retainer|monthly|recurring|member
 _SERVICE = re.compile(r"\b(freelanc\w*|consult\w*|agency|contract\w*|audit|migration)\b", re.I)
 _TECHY = re.compile(r"\b(api|python|backend|infra|cloud|aws|devops|data|ml|ai|llm|database|postgres|kubernetes|automation|script|sdk|cli)\b", re.I)
 _HEAVY = re.compile(r"\b(hardware|inventory|warehouse|manufactur\w*|licen[cs]e[ds]?|regulat\w*|fund(ing|raise)|marketplace|two-sided)\b", re.I)
+
+
+_NEWS_SIGNAL = re.compile(
+    r"\b(central bank|bank of japan|boj|fed|ecb|interest rates?|rate (?:cut|hike|rise)s?|inflation|deflation|"
+    r"bonds?|yields?|yen|currency|debt|credit|default|regulat\w+|tax(?:es)?|tariffs?|pensions?|mortgages?|"
+    r"recession|gdp|wages?|banks?|liquidity|stablecoins?|monetary policy|nisa)\b", re.I)
+_NEWS_NOISE = re.compile(
+    r"\b(my (?:husband|wife|mother|father|sister|brother|ex)|should i|i(?:’|')m |grandma|whisk\w+|"
+    r"best (?:gifts?|deals?)|horoscope|celebrity|stocks? to buy|price prediction)\b", re.I)
+
+
+def headline_is_noise(title: str) -> bool:
+    """A question, an advice column or gossip: nothing to learn from."""
+    return title.rstrip("'’\" ").endswith("?") or bool(_NEWS_NOISE.search(title))
 
 
 class HeuristicScorer:
@@ -455,8 +480,22 @@ class HeuristicScorer:
                         caveat="", written_by="heuristic")
 
     def triage_news(self, items):
-        """Offline: take the highest-weighted few and say nothing about why."""
-        return [(i, "") for i in items[:3]], "Headlines were not triaged — offline mode."
+        """Offline: keep the few that look like a decision or a mechanism.
+
+        It cannot explain a headline, so it says nothing about why. It can still
+        refuse the obvious noise: questions, advice columns, gossip. An empty
+        list is a fine answer.
+        """
+        def points(item) -> int:
+            text = f"{item.title} {item.excerpt}"
+            if headline_is_noise(item.title):
+                return -1
+            return (3 if item.source_id == "boj" else 0) + 2 * len(set(
+                m.lower() for m in _NEWS_SIGNAL.findall(text)))
+
+        ranked = sorted(((points(i), -n, i) for n, i in enumerate(items)),
+                        key=lambda row: row[:2], reverse=True)
+        return [(i, "") for score, _, i in ranked if score >= 2][:3], ""
 
     def write_lesson(self, topic):
         """Offline mode cannot teach. It shows the syllabus entry and says so,
@@ -476,18 +515,15 @@ class HeuristicScorer:
         )
 
     def summarise_mind(self, item: Item) -> MindPiece:
-        excerpt = clip_words(item.excerpt, 35)
+        from .issue import clean_excerpt
+
+        excerpt = clean_excerpt(clip_words(item.excerpt, 35))
         # Offline mode cannot summarise, so it must not pretend to. The feed's
-        # own excerpt is shown, labelled as such, next to the link.
-        summary = (
-            f"*Offline mode — no summary was generated. The feed's own excerpt:* “{excerpt}”"
-            if excerpt else
-            "*Offline mode — no summary was generated and the feed gave no excerpt. Open the link to read it.*"
-        )
+        # own words are shown, labelled as such, next to the link.
         return MindPiece(
             item=item,
-            summary=summary,
-            key_idea=one_line(item.title, 120),
+            summary=f"From the feed: “{excerpt}”" if excerpt else "",
+            key_idea="",
             catch="",
             summarised_by=self.name,
         )
@@ -552,7 +588,7 @@ class _LLMScorer:
 
     def summarise_mind(self, item: Item) -> MindPiece:
         user = (
-            f"THE PERSON:\n{self.profile}\n\n"
+            f"THE READER:\n{READER}\n\n"
             f"ARTICLE\ntitle: {item.title}\nsource: {item.source_name}\n"
             f"excerpt: {clip_words(item.excerpt, 60) or '(the feed gave no excerpt)'}"
         )
@@ -571,7 +607,7 @@ class _LLMScorer:
         from .curriculum import Lesson
 
         user = (
-            f"THE READER:\n{self.profile}\n\n"
+            f"THE READER:\n{READER}\n\n"
             f"LESSON\ntrack: {topic.track_name} — {topic.question}\n"
             f"title: {topic.title}\n"
             f"scope: {topic.scope}"
@@ -585,10 +621,10 @@ class _LLMScorer:
         return Lesson(
             topic=topic,
             body=body,
-            key_idea=one_line(payload.get("key_idea", ""), 220),
-            hard_truth=one_line(payload.get("hard_truth", ""), 300),
-            check=one_line(payload.get("check", ""), 300),
-            relevance=one_line(payload.get("relevance", ""), 200),
+            key_idea=one_line(payload.get("key_idea", ""), 300),
+            hard_truth=one_line(payload.get("hard_truth", ""), 600),
+            check=one_line(payload.get("check", ""), 600),
+            relevance=one_line(payload.get("relevance", ""), 300),
             written_by=self.name,
         )
 
@@ -599,7 +635,7 @@ class _LLMScorer:
         label = "BOOK" if kind == "book" else f"SCREEN MATERIAL ({kind})"
         who = "author" if kind == "book" else "creator"
         user = (
-            f"THE READER:\n{self.profile}\n\n"
+            f"THE READER:\n{READER}\n\n"
             f"{label}\ntitle: {book.title}\n{who}: {book.author}\n"
             f"year: {book.year or 'unknown'}\ntrack: {book.track}"
             + (f"\nwhat it teaches: {book.teaches}" if getattr(book, "teaches", "") else "")
@@ -614,8 +650,8 @@ class _LLMScorer:
         return BookNote(
             book=book, argument=argument,
             one_idea=one_line(payload.get("one_idea", ""), 240),
-            verdict=one_line(payload.get("verdict", ""), 320),
-            caveat=one_line(payload.get("caveat", ""), 320),
+            verdict=one_line(payload.get("verdict", ""), 700),
+            caveat=one_line(payload.get("caveat", ""), 600),
             written_by=self.name,
         )
 
@@ -760,7 +796,7 @@ class ClaudeCodeScorer(_LLMScorer):
                     # One retry, with the instruction made blunter.
                     user = user + "\n\nReturn ONLY the JSON object. No explanation."
                     continue
-                self.degraded.append(message[:80])
+                self.degraded.append(message[:220])
                 log.warning("claude-code scorer: %s", message)
                 return None
         return None

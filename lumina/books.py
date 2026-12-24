@@ -16,7 +16,7 @@ nothing and reproduces the same note.
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 
@@ -118,23 +118,33 @@ def next_study(items: list[Book], state: "BookState", day: date, prefer_track: s
 class BookState:
     path: Path
     read: dict          # book id -> ISO date first surfaced
+    shown: dict = field(default_factory=dict)      # book id -> ISO date last surfaced
 
     @classmethod
     def load(cls, data_dir: Path) -> "BookState":
         path = Path(data_dir) / "books.json"
         raw = read_json(path, default={"read": {}}) or {}
-        return cls(path=path, read=raw.get("read", {}))
+        return cls(path=path, read=raw.get("read", {}), shown=raw.get("shown", {}))
+
+    def last_shown(self, book_id: str) -> str:
+        return max(self.read.get(book_id, ""), self.shown.get(book_id, ""))
 
     def mark(self, book_id: str, on: date) -> None:
         existing = self.read.get(book_id)
         if not existing or str(on) < existing:
             self.read[book_id] = str(on)
+        # Rereads must move a book to the back of the queue. Only the first date
+        # was kept, so once a side ran out it offered the same title every time:
+        # The Big Short came up every second day for five weeks.
+        self.shown[book_id] = max(self.shown.get(book_id, ""), str(on))
 
     def forget_on(self, d: date | str) -> int:
         day = str(d)
         stale = [k for k, v in self.read.items() if str(v) == day]
         for k in stale:
             del self.read[k]
+        for k in [k for k, v in self.shown.items() if str(v) == day]:
+            del self.shown[k]
         return len(stale)
 
     def forget_since(self, d: date | str) -> int:
@@ -142,10 +152,12 @@ class BookState:
         stale = [k for k, v in self.read.items() if str(v) >= cutoff]
         for k in stale:
             del self.read[k]
+        for k in [k for k, v in self.shown.items() if str(v) >= cutoff]:
+            del self.shown[k]
         return len(stale)
 
     def save(self) -> None:
-        write_json(self.path, {"read": self.read, "count": len(self.read)})
+        write_json(self.path, {"read": self.read, "count": len(self.read), "shown": self.shown})
 
 
 def next_book(books: list[Book], state: BookState, day: date, prefer_track: str = "") -> Book | None:
@@ -160,7 +172,7 @@ def next_book(books: list[Book], state: BookState, day: date, prefer_track: str 
         return sorted(pool, key=lambda b: (-b.weight, b.id))[0]
     if not books:
         return None
-    return sorted(books, key=lambda b: (state.read.get(b.id, ""), b.id))[0]
+    return sorted(books, key=lambda b: (state.last_shown(b.id), b.id))[0]
 
 
 _FM = re.compile(r"^---\s*\n(?P<fm>.*?)\n---\s*\n(?P<body>.*)$", re.S)
@@ -224,3 +236,14 @@ def get_or_write_note(root: Path, book: Book, writer) -> BookNote:
     elif cached:
         return cached
     return note
+
+
+def reread_note(root: Path, items: list[Book], state: BookState, day: date) -> BookNote | None:
+    """A note already on file, for a day when a new one could not be written."""
+    for book in sorted(items, key=lambda b: (state.last_shown(b.id), b.id)):
+        if state.last_shown(book.id) >= str(day):
+            continue
+        note = load_note(root, book)
+        if note and not note.is_placeholder:
+            return note
+    return None

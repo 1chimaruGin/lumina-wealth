@@ -116,7 +116,11 @@ mind:
     url: https://www.reddit.com/r/JapanFinance/new.rss
     section: mind
     track: management
-    enabled: true
+    enabled: false
+    disabled_reason: >-
+      HTTP 404 on every run since 2026-11-18, together with the other Reddit
+      feed. The public .rss address no longer answers; Reddit's API would need
+      an account key. Turned off 2026-12-24.
     backfill: false
     auth: optional
     weight: 1.2
@@ -370,7 +374,10 @@ streams:
     url: https://www.reddit.com/r/SideProject+SaaS+EntrepreneurRideAlong/new.rss
     section: streams
     track: ""
-    enabled: true
+    enabled: false
+    disabled_reason: >-
+      HTTP 404 on every run since 2026-11-18, like r/JapanFinance above. The
+      public .rss address no longer answers. Turned off 2026-12-24.
     backfill: false
     auth: optional
     weight: 0.9

@@ -1,0 +1,20 @@
+{% extends "site/base.html.j2" %}
+{% block title %}How it works · {{ data.title }}{% endblock %}
+{% block description %}Where the lessons, headlines and reading come from, and how the last update went.{% endblock %}
+{% block main %}
+<div class="wrap page-head"><h1>How it works</h1>
+  <p class="lead">Every morning in Japan a small program looks for new reading, writes the day's lessons and rebuilds these pages.</p></div>
+<div class="prose">
+  <h2>The lessons</h2>
+  <p>There is a plan of {{ data.total }} topics in {{ data.tracks|length }} subjects. Claude, an AI model, writes each lesson once. A lesson is then kept for good.</p>
+  <p>AI can be wrong. Each lesson ends with something you can check yourself, so please do.</p>
+  {% if not data.status.writer_ok %}<p class="box"><b>New lessons are paused.</b> The last new one was on {{ data.status.last_new }}. Until they start again, each day brings back three earlier lessons.</p>{% endif %}
+  <h2>The reading and the news</h2>
+  <p>Links come from the public feeds below. Only titles, links and short summaries are kept, never full articles.</p>
+  <h2>The pictures</h2>
+  <p>The line patterns are drawn by your browser. They copy the way banknotes are engraved. Every lesson has its own pattern, made from its number, so no two are the same.</p>
+  <h2>Last update</h2>
+  <p>{{ data.status.last_run }}. {{ data.status.sources|selectattr("ok")|list|length }} of {{ data.status.sources|length }} feeds answered.</p>
+  <ul class="feeds">{% for s in data.status.sources %}<li{% if not s.ok %} class="down"{% endif %}>{{ s.name }}{% if not s.ok %} <span>did not answer</span>{% endif %}</li>{% endfor %}</ul>
+</div>
+{% endblock %}
