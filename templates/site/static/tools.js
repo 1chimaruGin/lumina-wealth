@@ -109,10 +109,11 @@
       var p = o.dot == null ? q.pts[q.pts.length - 1] :
         q.pts.reduce(function (a, b) { return Math.abs(b[0] - o.dot) < Math.abs(a[0] - o.dot) ? b : a; });
       s.svg.appendChild(el("circle", {cx: X(p[0]), cy: Y(p[1]), r: mini ? 5 : 6, fill: q.color, stroke: "var(--surface)", "stroke-width": 2}));
-      ends.push({q: q, x: X(p[0]), y: Y(p[1]) - 12});
+      var e = q.pts[q.pts.length - 1];
+      ends.push({q: q, x: X(e[0]), y: Y(e[1]) - 12});
     });
     if (mini) return;
-    /* names at the points, kept apart when two ends meet */
+    /* names at the line ends, kept apart when two ends meet */
     ends.sort(function (a, b) { return a.y - b.y; });
     if (ends[1] && Math.abs(ends[1].y - ends[0].y) < 18 && Math.abs(ends[1].x - ends[0].x) < 150) ends[1].y = ends[0].y + 42;
     ends.forEach(function (e) {
