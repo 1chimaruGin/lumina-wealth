@@ -1,5 +1,5 @@
 {
-  "count": 1174,
+  "count": 1186,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -155,6 +155,11 @@
       "first_seen": "2026-12-14",
       "source": "hn_show",
       "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js"
+    },
+    "058f970eb7fe7d85": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux"
     },
     "0596a6fc033831b9": {
       "first_seen": "2026-12-06",
@@ -371,6 +376,11 @@
       "source": "hn_show",
       "title": "Show HN: HackerHack – HackerBooks but for Posts Posted on HN"
     },
+    "0f821e535f5a32c1": {
+      "first_seen": "2026-12-25",
+      "source": "bbc_business",
+      "title": "Council seeks to reassure people over bank details request"
+    },
     "0faff442de8834ef": {
       "first_seen": "2026-11-25",
       "source": "hn_ask",
@@ -451,6 +461,11 @@
       "source": "hn_show",
       "title": "Show HN: Gdocs-me-up: a high-fidelity Google Docs exporter"
     },
+    "11df0ce18fa42d2a": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)"
+    },
     "121866df961c3b6b": {
       "first_seen": "2026-12-06",
       "source": "ft_companies",
@@ -490,6 +505,11 @@
       "first_seen": "2026-11-21",
       "source": "marketwatch",
       "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
+    },
+    "13cda63443dbe170": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Native macOS Immich App"
     },
     "13d13608380ca28e": {
       "first_seen": "2026-10-04",
@@ -880,6 +900,11 @@
       "first_seen": "2026-10-13",
       "source": "hn_show",
       "title": "Show HN: Shpyrd – A new type of cloud for AI era"
+    },
+    "286e1727fa2407cd": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive"
     },
     "28a9a7785aa141f1": {
       "first_seen": "2026-12-17",
@@ -1320,6 +1345,11 @@
       "first_seen": "2026-11-07",
       "source": "marketwatch",
       "title": "Hims & Hers struck a GLP-1 deal with Lilly. Its stock is rallying."
+    },
+    "38b40522dc9254ed": {
+      "first_seen": "2026-12-25",
+      "source": "awealthofcommonsense",
+      "title": "Credit Card Interest Rate Caps Are a Terrible Idea"
     },
     "38be6ea6b4966762": {
       "first_seen": "2026-09-27",
@@ -2651,6 +2681,11 @@
       "source": "hn_ask",
       "title": "Ask HN: Any courses/products by indie makers worth getting today?"
     },
+    "6f63ee9f41e09b49": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth"
+    },
     "6f70eb856097b65f": {
       "first_seen": "2026-10-25",
       "source": "awealthofcommonsense",
@@ -2890,6 +2925,11 @@
       "first_seen": "2026-10-24",
       "source": "hn_ask",
       "title": "Tell HN: I unknowingly broke the PHP RCE embargo. I am sorry"
+    },
+    "763b7126d002af78": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Walk through Apple's first office"
     },
     "7692efc2c9ce1dbb": {
       "first_seen": "2026-12-19",
@@ -4011,6 +4051,11 @@
       "source": "hn_show",
       "title": "Show HN: A walkable 3D art history museum built from Wikipedia"
     },
+    "a7a3844a326a0614": {
+      "first_seen": "2026-12-25",
+      "source": "marketwatch",
+      "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline"
+    },
     "a80def230fc69bab": {
       "first_seen": "2026-10-28",
       "source": "hn_show",
@@ -4386,6 +4431,11 @@
       "source": "hn_show",
       "title": "Show HN: Agent.reviews – Where AI agents read and write reviews on tools"
     },
+    "b886d986ad57af3b": {
+      "first_seen": "2026-12-25",
+      "source": "marketwatch",
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
+    },
     "b889830baf54dda7": {
       "first_seen": "2026-11-08",
       "source": "hn_show",
@@ -4550,6 +4600,11 @@
       "first_seen": "2026-11-02",
       "source": "hn_show",
       "title": "Show HN: Jointter – A daily word puzzle using dots and lines"
+    },
+    "c020e87acbf16509": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown"
     },
     "c036f9990682fe35": {
       "first_seen": "2026-09-28",
@@ -5490,6 +5545,11 @@
       "first_seen": "2026-12-17",
       "source": "ft_companies",
       "title": "Crest Nicholson appoints new chair as housebuilder battles to stay afloat"
+    },
+    "ed5093f09a0ab083": {
+      "first_seen": "2026-12-25",
+      "source": "hn_show",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti"
     },
     "ed5392f81ba27677": {
       "first_seen": "2026-10-27",
