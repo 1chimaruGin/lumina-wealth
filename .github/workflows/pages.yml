@@ -34,6 +34,10 @@ on:
     types: [completed]
 
   workflow_dispatch:
+    inputs:
+      preview_ref:
+        description: "Also build this branch at /preview/ (gone after the next deploy)"
+        required: false
 
 permissions:
   contents: read
@@ -57,7 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_again.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -79,10 +83,39 @@ jobs:
         # always matches the repo it was deployed from.
         run: python scripts/site.py
 
+      - name: Check out the branch to preview
+        if: inputs.preview_ref
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.preview_ref }}
+          path: preview-src
+
+      - name: Build the preview
+        # Lets a redesign be looked at on the real host before it replaces
+        # anything. The live pages are untouched.
+        if: inputs.preview_ref
+        run: |
+          (cd preview-src && python scripts/site.py)
+          mkdir -p site/preview
+          cp -r preview-src/site/. site/preview/
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # About one deploy in ten failed with "No artifacts named github-pages were
+      # found", seconds after the upload succeeded: the artifact was not listed
+      # yet. Waiting and asking again is enough.
+      - name: Wait before trying the deploy again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy, second try
+        id: deploy_again
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
