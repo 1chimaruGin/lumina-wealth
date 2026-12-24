@@ -271,7 +271,7 @@ def build_site(cfg: Config, out: Path | None = None) -> Path:
              tool=tool_for(lesson["track"], date.fromordinal(lesson["n"] + 1)))
     for tool in data["tools"]:
         page("tool.html.j2", f"try/{tool['key']}.html", tool=tool, nav="try",
-             related=[l for t in data["tracks"] if t["key"] in tool["tracks"] for l in t["written"][:4 // len(tool["tracks"])]][:4])
+             related=[data["lessons"][i] for i in tool["lessons"] if i in data["lessons"]])
     for issue in data["issues"]:
         page("day.html.j2", f"day/{issue['date']}.html", issue=issue, nav="archive")
     for week in data["weeks"]:
