@@ -1,0 +1,16 @@
+{% extends "site/base.html.j2" %}
+{% block title %}Try it · {{ data.title }}{% endblock %}
+{% block description %}{{ data.tools|length }} small tools that show how money behaves. Move a slider and watch.{% endblock %}
+{% block main %}
+<div class="wrap page-head">
+  <h1>Try it</h1>
+  <p class="lead">Move a slider and watch what money does. No sign-up, and nothing you enter leaves this page.</p>
+</div>
+<ul class="wrap tools">
+  {% for t in data.tools %}
+  <li><a href="try/{{ t.key }}.html"><span class="mini" data-mini="{{ t.key }}" aria-hidden="true"></span><b>{{ t.title }}</b><span>{{ t.ask }}</span></a>
+  <span hidden data-defaults="{{ t.key }}">{% for c in t.controls %}<i data-id="{{ c.id }}" data-v="{{ c.value }}"></i>{% endfor %}</span></li>
+  {% endfor %}
+</ul>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/tools.js?v={{ version }}" defer></script>{% endblock %}

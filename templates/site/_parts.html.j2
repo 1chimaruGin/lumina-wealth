@@ -1,0 +1,135 @@
+{% macro icon(name) %}<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+{%- if name == "today" %}<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/>
+{%- elif name == "lessons" %}<path d="M4 5.5c3-1 5.500-.6 8 1.200 2.500-1.800 5-2.200 8-1.200V18c-3-1-5.500-.6-8 1.200C9.500 17.400 7 17 4 18zM12 6.700v12.500"/>
+{%- elif name == "try" %}<path d="M4 7h7M15 7h5M4 17h3M11 17h9"/><circle cx="13" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>
+{%- elif name == "books" %}<path d="M5 4h4v16H5zM9 6h4v14H9zM13.500 6.500l3.800-1 3.700 13.600-3.800 1z"/>
+{%- elif name == "archive" %}<rect x="4" y="5.500" width="16" height="14" rx="2"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4"/>
+{%- elif name == "search" %}<circle cx="11" cy="11" r="6"/><path d="M15.500 15.500L20 20"/>
+{%- elif name == "theme" %}<circle cx="12" cy="12" r="7.500"/><path d="M12 4.500a7.500 7.500 0 0 1 0 15z" fill="currentColor"/>
+{%- elif name == "arrow" %}<path d="M5 12h13M13 6.500l5.500 5.500-5.500 5.500"/>
+{%- elif name == "back" %}<path d="M19 12H6M11 6.500L5.500 12l5.500 5.500"/>
+{%- endif %}</svg>{% endmacro %}
+
+{% macro wallet(issue, root) %}
+<section class="wallet" data-wallet style="--n:{{ issue.lessons|length }}" aria-label="Lessons for this day">
+  {% for l in issue.lessons %}
+  <article class="note" data-track="{{ l.track }}" data-art="{{ l.id }}" style="--i:{{ loop.index0 }}">
+    <canvas class="art" aria-hidden="true"></canvas>
+    <button type="button" class="note-tab"><span class="sr">Bring forward: </span><b>{{ l.title }}</b><span>{{ data_track(l.track) }}</span></button>
+    <p class="note-top"><span>{{ data_track(l.track) }}</span><span>Lesson {{ l.n }}</span></p>
+    <div class="note-body">
+      <h2>{{ l.title }}</h2>
+      <p>{{ l.key_idea or (l.html|striptags|truncate(150)) }}</p>
+      <p class="note-go"><a class="btn paper" href="{{ root }}lesson/{{ l.id }}.html">Read the lesson {{ icon("arrow") }}</a><span>{{ l.minutes }} min{% if l.review %}. Worth a second look{% if l.first %}, first shown {{ l.first|pretty(False, False) }}{% endif %}{% endif %}</span></p>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endmacro %}
+
+{% macro data_track(key) %}{{ {"psychology": "Psychology", "intelligence": "How money works", "history": "History", "financing": "Raising money", "management": "Running your money", "investing": "Investing", "markets": "Markets and trading", "crypto": "Crypto", "time": "Time and patience"}.get(key, key|capitalize) }}{% endmacro %}
+
+{% macro tool(t, level=2, root="", link=False) %}
+<section class="tool" data-tool="{{ t.key }}" aria-labelledby="tool-{{ t.key }}">
+  <div class="tool-side">
+    <h{{ level }} id="tool-{{ t.key }}">{{ t.ask }}</h{{ level }}>
+    <p>{{ t.lead }}</p>
+    <div class="tool-controls">
+      {% for c in t.controls %}
+      <div class="ctl">
+        <label for="{{ t.key }}-{{ c.id }}">{{ c.label }}</label><output for="{{ t.key }}-{{ c.id }}" data-out="{{ c.id }}"></output>
+        <input type="range" id="{{ t.key }}-{{ c.id }}" data-in="{{ c.id }}" min="{{ c.min }}" max="{{ c.max }}" step="{{ c.step }}" value="{{ c.value }}">
+      </div>
+      {% endfor %}
+    </div>
+    {% if link %}<p><a class="more" href="{{ root }}try.html">All {{ link }} tools {{ icon("arrow") }}</a></p>{% endif %}
+  </div>
+  <div class="tool-main">
+    <p class="tool-big"><b data-big></b> <span data-big-label></span></p>
+    <ul class="keys" data-keys></ul>
+    <figure><div class="chart" data-chart></div><figcaption data-cap></figcaption></figure>
+    <p class="tool-say" data-say role="status"></p>
+    <noscript><p>This tool needs JavaScript.</p></noscript>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro day_rest(issue, root, tools) %}
+{% if issue.principle %}
+<section class="keep" aria-labelledby="keep-h">
+  <div class="keep-in">
+    <h2 id="keep-h">{{ issue.principle.title }}</h2>
+    <div class="keep-text">{{ issue.principle.body }}
+      {% if issue.principle.prompt %}<p class="keep-ask">{{ issue.principle.prompt }}</p>{% endif %}
+      <p class="keep-src">An idea to keep, from {{ issue.principle.source }}</p></div>
+  </div>
+</section>
+{% endif %}
+
+<div class="wrap two">
+  {% if issue.reading %}
+  <section aria-labelledby="read-h">
+    <h2 id="read-h" class="sec">Read next</h2>
+    {% set r = issue.reading %}
+    <article class="read">
+      <h3><a href="{{ r.url }}">{{ r.title }}</a></h3>
+      <p class="quiet">{{ r.source }}{% if r.length %}, {{ r.length }}{% endif %}</p>
+      {% if r.key_idea %}<p class="lead">{{ r.key_idea }}</p>{% endif %}
+      {% if r.summary %}{{ r.summary }}{% elif r.excerpt %}<p>In their words: “{{ r.excerpt }}”</p>{% endif %}
+      {% if r.catch %}<p class="catch"><b>But note:</b> {{ r.catch }}</p>{% endif %}
+    </article>
+    {% if issue.more %}
+    <ul class="links">
+      {% for m in issue.more %}<li><a href="{{ m.url }}">{{ m.title }}</a> <span class="quiet">{{ m.source }}{% if m.length %}, {{ m.length }}{% endif %}</span></li>{% endfor %}
+    </ul>
+    {% endif %}
+  </section>
+  {% endif %}
+  {% if issue.news %}
+  <section aria-labelledby="news-h">
+    <h2 id="news-h" class="sec">In the news</h2>
+    <ul class="news">
+      {% for n in issue.news %}
+      <li><a href="{{ n.url }}">{{ n.title }}</a>{% if n.why %}<p>{{ n.why }}</p>{% endif %}<p class="quiet">{{ n.source }}</p></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</div>
+
+{% if issue.book %}
+<section class="wrap" aria-labelledby="book-h">
+  <h2 id="book-h" class="sec">{{ "Watch this" if issue.book.screen else "A book worth knowing" }}</h2>
+  {{ book(issue.book, 3) }}
+</section>
+{% endif %}
+{% endmacro %}
+
+{% macro book(b, level=3, open=True) %}
+<article class="book" id="{{ b.id }}" data-track="{{ b.track }}" data-kind="{{ 'screen' if b.screen else 'book' }}">
+  <div class="cover" data-art="{{ b.id }}" aria-hidden="true"><canvas class="art"></canvas><b>{{ b.title }}</b><span>{{ b.author }}</span></div>
+  <div class="book-text">
+    <h{{ level }}>{{ b.title }}</h{{ level }}>
+    <p class="quiet">{{ b.kind }} by {{ b.author }}{% if b.year %}, {{ b.year }}{% endif %}</p>
+    {% if b.one_idea %}<p class="lead">{{ b.one_idea }}</p>{% endif %}
+    <details{% if open %} open{% endif %}><summary>What it says, and is it worth your time?</summary>
+      {{ b.argument }}
+      {% if b.verdict %}<p><b>Worth it?</b> {{ b.verdict }}</p>{% endif %}
+      {% if b.caveat %}<p class="catch"><b>But note:</b> {{ b.caveat }}</p>{% endif %}
+    </details>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro sheet(data, root) %}
+<div class="sheet" role="list">
+  {% for t in data.tracks %}
+  <div class="sheet-row" role="listitem" data-track="{{ t.key }}">
+    <a class="sheet-name" href="{{ root }}lessons.html#{{ t.key }}">{{ data_track(t.key) }}<span>{{ t.written|length }} of {{ t.total }}</span></a>
+    <span class="cells" aria-hidden="true">
+      {% for id in t.cells %}{% if id %}<a tabindex="-1" class="cell on" href="{{ root }}lesson/{{ id }}.html" title="{{ data.lessons[id].title }}"></a>{% else %}<i class="cell"></i>{% endif %}{% endfor %}
+    </span>
+  </div>
+  {% endfor %}
+</div>
+{% endmacro %}

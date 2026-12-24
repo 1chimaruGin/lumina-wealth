@@ -138,7 +138,11 @@ stream:
     require_written_decision: true
 
 site:
-  title: "Lumina Daily"
-  tagline: "Learning money from 3000 BC · building one stream at a time"
-  # Number of briefs listed on the dashboard.
-  recent_briefs: 30
+  title: "Lumina Wealth"
+  tagline: "One small idea about money, every day."
+  # Used for link previews and for the "page not found" page.
+  url: "https://1chimarugin.github.io/lumina-wealth/"
+  repo: "https://github.com/1chimaruGin/lumina-wealth"
+  sister:
+    name: "Lumina AI News"
+    url: "https://1chimarugin.github.io/Lumina-AI-News/"

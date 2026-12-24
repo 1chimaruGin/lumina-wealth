@@ -1,0 +1,26 @@
+{% extends "site/base.html.j2" %}
+{% block title %}{{ data.title }}: {{ data.tagline }}{% endblock %}
+{% block description %}{% if issue and issue.lessons %}Today: {{ issue.lessons[0].title }}. {% endif %}{{ data.tagline }}{% endblock %}
+{% block main %}
+{% if issue %}
+<div class="wrap day-head">
+  <h1>{{ issue.day|pretty(True, False) }}</h1>
+  <p>{% if issue.lessons %}{{ issue.lessons|length }} short lessons, about {{ issue.lessons|sum(attribute="minutes") }} minutes.{% endif %} {% if issue.older %}<a href="{{ root }}day/{{ issue.older.date }}.html">See yesterday</a>{% endif %}</p>
+</div>
+{% if issue.lessons %}<div class="wrap">{{ p.wallet(issue, root) }}</div>
+{% elif data.lessons %}
+<div class="wrap"><p class="lead">No lesson came out today. <a href="{{ root }}lessons.html">Pick one from the {{ data.lessons|length }} on file.</a></p></div>
+{% endif %}
+{% if data.project %}<div class="wrap"><p class="project"><b>Current project:</b> {{ data.project.name }}, day {{ data.project.day }} of {{ data.project.cycle }}</p></div>{% endif %}
+<div class="wrap">{{ p.tool(issue.tool, 2, root, data.tools|length) }}</div>
+{{ p.day_rest(issue, root, data.tools) }}
+{% else %}
+<div class="wrap"><h1>{{ data.title }}</h1><p class="lead">No lessons yet. The first one arrives with the next daily run.</p></div>
+{% endif %}
+<section class="wrap" aria-labelledby="sheet-h">
+  <h2 id="sheet-h" class="sec">{{ data.lessons|length }} of {{ data.total }} lessons are ready</h2>
+  <p class="under">Each square is a lesson. Coloured ones are ready to read. Choose a subject to start.</p>
+  {{ p.sheet(data, root) }}
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/tools.js?v={{ version }}" defer></script>{% endblock %}

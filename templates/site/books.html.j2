@@ -1,0 +1,17 @@
+{% extends "site/base.html.j2" %}
+{% block title %}Books and films · {{ data.title }}{% endblock %}
+{% block description %}{{ data.books|length }} books and films about money: the one idea in each, and whether it is worth your time.{% endblock %}
+{% block main %}
+<div class="wrap page-head">
+  <h1>Books and films</h1>
+  <p class="lead">{{ data.books|length }} titles. The one idea in each, and an honest word on whether it is worth your time.</p>
+  <div class="chips js-only" role="group" aria-label="Show" data-filter=".book">
+    <button type="button" aria-pressed="true" data-kind="">All</button>
+    <button type="button" aria-pressed="false" data-kind="book">Books</button>
+    <button type="button" aria-pressed="false" data-kind="screen">Films, series and manga</button>
+  </div>
+</div>
+<div class="wrap shelf">
+  {% for b in data.books %}{{ p.book(b, 2, False) }}{% else %}<p>No notes yet.</p>{% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "site/base.html.j2" %}
+{% block title %}Past days · {{ data.title }}{% endblock %}
+{% block description %}Every past day, every week and {{ data.reading|length }} things worth reading.{% endblock %}
+{% block main %}
+<div class="wrap page-head">
+  <h1>Past days</h1>
+  <p class="lead">{{ data.issues|length }} days so far. The colour shows the subject of the main lesson. Grey days have reading and news only.</p>
+</div>
+<div class="wrap months">
+  {% for m in data.months %}
+  <section aria-labelledby="m{{ loop.index }}">
+    <h2 id="m{{ loop.index }}">{{ m.name }}</h2>
+    <ol class="cal" style="--b:{{ m.blanks }}">
+      {% for d in m.days %}<li>{% if d.issue %}<a href="day/{{ d.issue.date }}.html"{% if d.issue.track %} data-track="{{ d.issue.track }}"{% endif %} aria-label="{{ d.issue.pretty }}{% if d.issue.lessons %}: {{ d.issue.lessons[0].title }}{% endif %}" title="{{ d.issue.lessons[0].title if d.issue.lessons else 'Reading and news' }}">{{ d.n }}</a>{% else %}<span>{{ d.n }}</span>{% endif %}</li>{% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</div>
+<section class="wrap" aria-labelledby="weeks-h">
+  <h2 id="weeks-h" class="sec">By week</h2>
+  <ul class="weeks">{% for w in data.weeks %}<li><a href="week/{{ w.id }}.html"><b>{{ w.label }}</b><span>{% if w.lessons %}{{ w.lessons|length }} new lessons{% else %}Reading and news{% endif %}</span></a></li>{% endfor %}</ul>
+</section>
+<section class="wrap" aria-labelledby="reading-h">
+  <h2 id="reading-h" class="sec">Everything worth reading</h2>
+  <p class="js-only find"><label for="find">Find an article or episode</label><input id="find" type="search" data-find="#reading li" autocomplete="off"><span class="quiet" role="status" data-find-count></span></p>
+  <ul class="links long" id="reading">
+    {% for r in data.reading %}<li><a href="{{ r.url }}">{{ r.title }}</a> <span class="quiet">{{ r.source }}{% if r.length %}, {{ r.length }}{% endif %}, {{ r.short }}</span>{% if r.idea %}<p>{{ r.idea }}</p>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

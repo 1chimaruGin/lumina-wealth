@@ -1,0 +1,64 @@
+{% import "site/_parts.html.j2" as p %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{{ data.title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ data.tagline }}{% endblock %}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F1F4F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B121D" media="(prefers-color-scheme: dark)">
+{% if path != "404.html" %}<link rel="canonical" href="{{ data.url }}{{ path if path != 'index.html' else '' }}">{% endif %}
+
+<link rel="icon" href="{{ root }}static/seal.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem("lumina-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400&family=Besley:wght@500..850&display=swap">
+<link rel="stylesheet" href="{{ root }}static/site.css?v={{ version }}">
+</head>
+<body data-root="{{ root }}" data-v="{{ version }}">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="{{ root }}index.html"><img src="{{ root }}static/seal.svg" alt="" width="34" height="34"><span>Lumina <b>Wealth</b></span></a>
+    <nav class="nav" aria-label="Main">
+      {% for key, label, href in [("today", "Today", "index.html"), ("lessons", "Lessons", "lessons.html"), ("try", "Try it", "try.html"), ("books", "Books", "books.html"), ("archive", "Past days", "archive.html")] %}
+      <a href="{{ root }}{{ href }}"{% if nav == key %} aria-current="page"{% endif %}>{{ p.icon(key) }}<span>{{ label }}</span></a>
+      {% endfor %}
+    </nav>
+    <div class="top-tools">
+      <button type="button" class="icon-btn js-only" data-search-open aria-label="Search" title="Search ( / )">{{ p.icon("search") }}</button>
+      <button type="button" class="icon-btn js-only" data-theme-btn aria-label="Switch to dark colours">{{ p.icon("theme") }}</button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><b>{{ data.title }}</b> teaches one small idea about money every day. It is for learning, not financial advice. Tax rules change, so check them at the official source.</p>
+    <ul>
+      <li><a href="{{ root }}about.html">How it works</a></li>
+      {% if data.repo %}<li><a href="{{ data.repo }}">Source code</a></li>{% endif %}
+      {% if data.sister %}<li><a href="{{ data.sister.url }}">{{ data.sister.name }}</a></li>{% endif %}
+    </ul>
+    <p class="quiet">Updated {{ data.built_text }}</p>
+  </div>
+</footer>
+<dialog class="search" id="search" aria-label="Search">
+  <form method="dialog">
+    <label for="q">Search lessons, tools, books and reading</label>
+    <div class="search-row"><input id="q" type="search" autocomplete="off" placeholder="Try “inflation”"><button type="submit" class="btn plain">Close</button></div>
+  </form>
+  <p class="quiet" id="q-count" role="status"></p>
+  <ol id="q-list"></ol>
+</dialog>
+<script src="{{ root }}static/app.js?v={{ version }}" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

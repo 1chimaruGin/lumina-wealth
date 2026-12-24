@@ -1,0 +1,27 @@
+{% extends "site/base.html.j2" %}
+{% block title %}{{ lesson.title }} · {{ data.title }}{% endblock %}
+{% block description %}{{ lesson.key_idea }}{% endblock %}
+{% block main %}
+<article data-track="{{ lesson.track }}">
+  <header class="note flat" data-art="{{ lesson.id }}">
+    <canvas class="art" aria-hidden="true"></canvas>
+    <div class="flat-in">
+      <p class="crumbs"><a href="{{ root }}lessons.html#{{ lesson.track }}">{{ p.data_track(lesson.track) }}</a><span>Lesson {{ lesson.n }} of {{ data.track[lesson.track].total }}, {{ lesson.minutes }} min</span></p>
+      <h1>{{ lesson.title }}</h1>
+      {% if lesson.key_idea %}<p class="flat-idea">{{ lesson.key_idea }}</p>{% endif %}
+    </div>
+  </header>
+  <div class="prose">
+    {{ lesson.html }}
+    {% if lesson.hard_truth %}<aside class="box hard"><h2>The hard part</h2><p>{{ lesson.hard_truth }}</p></aside>{% endif %}
+    {% if lesson.check %}<aside class="box"><h2>Check it yourself</h2><p>{{ lesson.check }}</p></aside>{% endif %}
+    {% if lesson.first %}<p class="quiet">First shown on <a href="{{ root }}day/{{ lesson.first }}.html">{{ lesson.first|pretty }}</a>.</p>{% endif %}
+  </div>
+</article>
+<div class="wrap">{{ p.tool(tool, 2, root, data.tools|length) }}</div>
+<nav class="wrap steps" aria-label="More in this subject" data-track="{{ lesson.track }}">
+  {% if lesson.prev %}<a rel="prev" href="{{ lesson.prev.id }}.html"><span>{{ p.icon("back") }} Before this</span><b>{{ lesson.prev.title }}</b></a>{% endif %}
+  {% if lesson.next %}<a rel="next" class="next" href="{{ lesson.next.id }}.html"><span>Next lesson {{ p.icon("arrow") }}</span><b>{{ lesson.next.title }}</b></a>{% endif %}
+</nav>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/tools.js?v={{ version }}" defer></script>{% endblock %}

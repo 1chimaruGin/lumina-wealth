@@ -1,0 +1,16 @@
+{% extends "site/base.html.j2" %}
+{% block title %}{{ issue.pretty }} · {{ data.title }}{% endblock %}
+{% block description %}{% for l in issue.lessons %}{{ l.title }}{{ ". " }}{% else %}Reading and news from {{ issue.pretty }}.{% endfor %}{% endblock %}
+{% block main %}
+<div class="wrap day-head">
+  <h1>{{ issue.pretty }}</h1>
+  <nav class="pager" aria-label="Days">
+    {% if issue.older %}<a rel="prev" href="{{ issue.older.date }}.html">{{ p.icon("back") }} {{ issue.older.short }}</a>{% endif %}
+    {% if issue.newer %}<a rel="next" href="{{ issue.newer.date }}.html">{{ issue.newer.short }} {{ p.icon("arrow") }}</a>{% endif %}
+  </nav>
+</div>
+{% if issue.lessons %}<div class="wrap">{{ p.wallet(issue, root) }}</div>
+{% else %}<div class="wrap"><p class="lead">No lesson was written on this day. The reading and headlines are below.</p></div>{% endif %}
+{{ p.day_rest(issue, root, data.tools) }}
+<p class="wrap"><a class="more" href="{{ root }}week/{{ issue.week }}.html">See the whole week {{ p.icon("arrow") }}</a></p>
+{% endblock %}
