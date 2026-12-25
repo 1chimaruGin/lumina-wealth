@@ -1,5 +1,5 @@
 {
-  "count": 1186,
+  "count": 1199,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -956,6 +956,11 @@
       "source": "hn_show",
       "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
     },
+    "29913d0bbc0061ef": {
+      "first_seen": "2026-12-26",
+      "source": "notboring",
+      "title": "Weekly Dose of Optimism #225"
+    },
     "29e9658fc03818e7": {
       "first_seen": "2026-11-12",
       "source": "marketwatch",
@@ -1420,6 +1425,11 @@
       "first_seen": "2026-09-21",
       "source": "hn_show",
       "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM"
+    },
+    "3b41d2102d8f94d0": {
+      "first_seen": "2026-12-26",
+      "source": "coindesk",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines"
     },
     "3b44a93f6faadb43": {
       "first_seen": "2026-10-02",
@@ -2421,6 +2431,11 @@
       "source": "bbc_business",
       "title": "How a Chinese-made toy gets to a US retailer"
     },
+    "653f3c231ff9e80c": {
+      "first_seen": "2026-12-26",
+      "source": "boj",
+      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)"
+    },
     "654baa855ed1697f": {
       "first_seen": "2026-10-30",
       "source": "bbc_business",
@@ -2911,6 +2926,11 @@
       "source": "ft_companies",
       "title": "UK spending on subscriptions rapidly outpaces other goods and services"
     },
+    "75ed09507ba79e21": {
+      "first_seen": "2026-12-26",
+      "source": "boj",
+      "title": "Liquidity Indicators in the JGB Markets (November)"
+    },
     "7607b83163a07fd5": {
       "first_seen": "2026-11-01",
       "source": "marketwatch",
@@ -2930,6 +2950,11 @@
       "first_seen": "2026-12-25",
       "source": "hn_show",
       "title": "Show HN: Walk through Apple's first office"
+    },
+    "766f165fea6ad9cf": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird"
     },
     "7692efc2c9ce1dbb": {
       "first_seen": "2026-12-19",
@@ -3246,6 +3271,11 @@
       "source": "hn_show",
       "title": "Show HN: Fable52.games – Play and inspect Fable 5.2 single-file HTML games"
     },
+    "8605e0722fc86290": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge"
+    },
     "864cbfe55cb5547f": {
       "first_seen": "2026-10-09",
       "source": "hn_show",
@@ -3261,6 +3291,11 @@
       "source": "hn_ask",
       "title": "Ask HN: Where do you see Software in 5 years?"
     },
+    "873d3ef410f6b1e7": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: Open-source Pixel Art games harness"
+    },
     "876449a0944e93d0": {
       "first_seen": "2026-10-11",
       "source": "hn_show",
@@ -3275,6 +3310,11 @@
       "first_seen": "2026-10-19",
       "source": "marketwatch",
       "title": "These surprising stocks could be some of the biggest drivers of S&P 500 earnings growth"
+    },
+    "87bfcd60a0ae4630": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia"
     },
     "87e38cf4d0402398": {
       "first_seen": "2026-12-03",
@@ -3660,6 +3700,11 @@
       "first_seen": "2026-11-06",
       "source": "bbc_business",
       "title": "Elon Musk's millions failed to deliver Republican wins in fierce midterms"
+    },
+    "977dd5f6b313084e": {
+      "first_seen": "2026-12-26",
+      "source": "hn_ask",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
     },
     "97865404743201e3": {
       "first_seen": "2026-11-03",
@@ -4081,6 +4126,11 @@
       "source": "reddit_builders",
       "title": "I’m looking for some honest advice from people who have actually bought or sold small SaaS products."
     },
+    "a8ca8fe9c79cce00": {
+      "first_seen": "2026-12-26",
+      "source": "coindesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug"
+    },
     "a94fb36c5136298b": {
       "first_seen": "2026-12-05",
       "source": "hn_show",
@@ -4110,6 +4160,11 @@
       "first_seen": "2026-11-05",
       "source": "awealthofcommonsense",
       "title": "Animal Spirits: Drowning Financially"
+    },
+    "aba87660740a2885": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: BUSE – Block Devices in Userspace"
     },
     "abe7dbda3c312fce": {
       "first_seen": "2026-11-13",
@@ -4756,6 +4811,11 @@
       "source": "ft_companies",
       "title": "Treasuries rally as investors seek shelter from AI turbulence"
     },
+    "c87195f57ca575bf": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: Counting tree rotations without rotating the tree"
+    },
     "c87add8232b3e7a6": {
       "first_seen": "2026-11-03",
       "source": "hn_show",
@@ -5370,6 +5430,11 @@
       "first_seen": "2026-10-28",
       "source": "reddit_builders",
       "title": "Posso lanciare una SaaS per 30 giorni con Lemon Squeezy senza partita IVA italiana?"
+    },
+    "e599859998f0f81c": {
+      "first_seen": "2026-12-26",
+      "source": "hn_show",
+      "title": "Show HN: Say Sans – see how English sounds"
     },
     "e5bf94c4fb0fb7a1": {
       "first_seen": "2026-12-08",
