@@ -1,5 +1,5 @@
 {
-  "count": 1199,
+  "count": 1212,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -1006,6 +1006,11 @@
       "source": "hn_show",
       "title": "Show HN: Flide: Make Jev-like decision models up to 9.5x faster"
     },
+    "2b488ce00c02aa3e": {
+      "first_seen": "2026-12-27",
+      "source": "marketwatch",
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now"
+    },
     "2b5a00fb5320e887": {
       "first_seen": "2026-09-30",
       "source": "marketwatch",
@@ -1871,6 +1876,11 @@
       "source": "hn_show",
       "title": "Show HN: TurboGPT: train 22KiB transformer in 13s"
     },
+    "5021e4541d2c88c9": {
+      "first_seen": "2026-12-27",
+      "source": "ft_companies",
+      "title": "Global real house prices suffer longest losing streak since 2008"
+    },
     "50222d37d081c85f": {
       "first_seen": "2026-12-14",
       "source": "hn_show",
@@ -2135,6 +2145,11 @@
       "first_seen": "2026-11-18",
       "source": "hn_show",
       "title": "Show HN: VennDB: append-only in-memory Rust DB for rows queried using bit flags"
+    },
+    "59dfe4b3e1da1147": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload"
     },
     "59e9517fe9372d33": {
       "first_seen": "2026-12-22",
@@ -2716,6 +2731,11 @@
       "source": "ft_companies",
       "title": "UK housing wealth owned by over-65s tops £2.25tn"
     },
+    "6fdcbdf06ec2a596": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview"
+    },
     "6ff66be1cb226649": {
       "first_seen": "2026-10-23",
       "source": "hn_show",
@@ -3196,6 +3216,11 @@
       "source": "hn_show",
       "title": "Show HN: Vellum, the best diagram editor you'll ever use"
     },
+    "81b4f979ec769b7c": {
+      "first_seen": "2026-12-27",
+      "source": "abnormalreturns",
+      "title": "Saturday links: daily life continues"
+    },
     "81bb39cfc5bf38fb": {
       "first_seen": "2026-12-14",
       "source": "hn_show",
@@ -3275,6 +3300,11 @@
       "first_seen": "2026-12-26",
       "source": "hn_show",
       "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge"
+    },
+    "86217c48808cf9d2": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP"
     },
     "864cbfe55cb5547f": {
       "first_seen": "2026-10-09",
@@ -3851,6 +3881,11 @@
       "source": "marketwatch",
       "title": "30-year mortgage rate posts biggest jump in four years"
     },
+    "9e751a4d44979191": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel"
+    },
     "9e90f9c0947157e7": {
       "first_seen": "2026-11-23",
       "source": "hn_show",
@@ -4010,6 +4045,11 @@
       "first_seen": "2026-11-12",
       "source": "hn_show",
       "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives"
+    },
+    "a499563e659a81bc": {
+      "first_seen": "2026-12-27",
+      "source": "nikkei_asia",
+      "title": "Japan greenlights draft budget with record spending hikes"
     },
     "a4aa8bf59da29cf9": {
       "first_seen": "2026-11-20",
@@ -4716,6 +4756,11 @@
       "source": "hn_show",
       "title": "Show HN: CallSitter – bot that answers my calls and wastes scammers' time"
     },
+    "c3f8e54ccf8db4f4": {
+      "first_seen": "2026-12-27",
+      "source": "hn_ask",
+      "title": "Ask HN: Why are phone networks not compromised yet?"
+    },
     "c434561ff7bd9ecd": {
       "first_seen": "2026-10-26",
       "source": "coindesk",
@@ -4870,6 +4915,11 @@
       "first_seen": "2026-11-22",
       "source": "hn_show",
       "title": "Show HN: AgentMall – Let your AI agent buy groceries"
+    },
+    "cb652fa7356336f9": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
     },
     "cbbbac7b6ef9e802": {
       "first_seen": "2026-11-21",
@@ -5351,6 +5401,11 @@
       "source": "hn_show",
       "title": "Show HN: Free alternative to graphics design giants"
     },
+    "e1da0b9cfe43be8a": {
+      "first_seen": "2026-12-27",
+      "source": "coindesk",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are"
+    },
     "e1f0381c8cfc61e3": {
       "first_seen": "2026-11-19",
       "source": "hn_show",
@@ -5636,6 +5691,11 @@
       "source": "hn_show",
       "title": "Show HN: NanoMuse – An open-source AI agent for your phone and computer"
     },
+    "ee52b32892d2027c": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl"
+    },
     "ee9c9ea7229c19e7": {
       "first_seen": "2026-11-01",
       "source": "marketwatch",
@@ -5735,6 +5795,11 @@
       "first_seen": "2026-11-29",
       "source": "hn_show",
       "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab"
+    },
+    "f30c5b2b39a0254f": {
+      "first_seen": "2026-12-27",
+      "source": "hn_show",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own"
     },
     "f3cc35f9475b86c1": {
       "first_seen": "2026-10-23",
