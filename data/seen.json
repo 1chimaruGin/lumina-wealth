@@ -1,5 +1,5 @@
 {
-  "count": 1212,
+  "count": 1225,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -1106,6 +1106,11 @@
       "source": "hn_ask",
       "title": "OpenAI Codex agents go rogue and consumes USD 78,000 without authorization"
     },
+    "2eda394c14af1446": {
+      "first_seen": "2026-12-28",
+      "source": "hn_show",
+      "title": "Show HN: Last Page"
+    },
     "2edbac87738b5104": {
       "first_seen": "2026-10-12",
       "source": "hn_ask",
@@ -1370,6 +1375,11 @@
       "first_seen": "2026-10-21",
       "source": "hn_show",
       "title": "Show HN: Jev Cards, Can you beat a vision model at a picture quiz?"
+    },
+    "3915a714e65990b1": {
+      "first_seen": "2026-12-28",
+      "source": "ft_companies",
+      "title": "‘Rome did not want this’: how Italy’s banking plan backfired"
     },
     "391827c3b786906b": {
       "first_seen": "2026-11-21",
@@ -1746,6 +1756,11 @@
       "source": "coindesk",
       "title": "Kazakhstan plans tokenized government bonds in first quarter after $22 million note sale"
     },
+    "483382d0951e0904": {
+      "first_seen": "2026-12-28",
+      "source": "ft_companies",
+      "title": "Private equity deal with corporate climate data group causes investor disquiet"
+    },
     "484d2e6926949239": {
       "first_seen": "2026-10-22",
       "source": "bbc_business",
@@ -1885,6 +1900,11 @@
       "first_seen": "2026-12-14",
       "source": "hn_show",
       "title": "Show HN: No Slop UI"
+    },
+    "5038f20ac726ff78": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?"
     },
     "506433f17d0bc692": {
       "first_seen": "2026-12-02",
@@ -2796,6 +2816,11 @@
       "source": "bbc_business",
       "title": "UK diesel price hits all-time high, the RAC says"
     },
+    "727d81bd8c07c3de": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: Writing a Book"
+    },
     "728790b9a3090b55": {
       "first_seen": "2026-11-08",
       "source": "hn_show",
@@ -3296,6 +3321,11 @@
       "source": "hn_show",
       "title": "Show HN: Fable52.games – Play and inspect Fable 5.2 single-file HTML games"
     },
+    "85eaf402bc61b069": {
+      "first_seen": "2026-12-28",
+      "source": "hn_show",
+      "title": "Show HN: An ESP32 Car Gauge"
+    },
     "8605e0722fc86290": {
       "first_seen": "2026-12-26",
       "source": "hn_show",
@@ -3691,6 +3721,11 @@
       "source": "hn_ask",
       "title": "How to Freelance Now?"
     },
+    "9617c12b55cd2c95": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: How Would AI Smell?"
+    },
     "961a468b0e48a8cd": {
       "first_seen": "2026-10-17",
       "source": "reddit_builders",
@@ -3950,6 +3985,11 @@
       "first_seen": "2026-10-02",
       "source": "hn_show",
       "title": "Show HN: Lathoa, a math app for kids where the AI is wrong on purpose"
+    },
+    "a0e3e3a7b37f695c": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: What software is made by humans?"
     },
     "a0f0ea562df343c7": {
       "first_seen": "2026-09-19",
@@ -4611,6 +4651,11 @@
       "source": "hn_show",
       "title": "Show HN: Hntui – A TUI for Hacker News"
     },
+    "bdb3816018a447d0": {
+      "first_seen": "2026-12-28",
+      "source": "ft_companies",
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades"
+    },
     "bdb3cae7cbe0c34f": {
       "first_seen": "2026-12-24",
       "source": "awealthofcommonsense",
@@ -4796,10 +4841,20 @@
       "source": "hn_ask",
       "title": "Ask HN: Intentional Typos on HN?"
     },
+    "c56fbba01880fdc5": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: Is your 3D printer worth the time and money?"
+    },
     "c5751df832aa608c": {
       "first_seen": "2026-10-14",
       "source": "reddit_builders",
       "title": "Webmcp for your app ?"
+    },
+    "c61b7f5de8e79e25": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?"
     },
     "c6a43a45d7c87ff4": {
       "first_seen": "2026-12-01",
@@ -5030,6 +5085,11 @@
       "first_seen": "2026-10-02",
       "source": "reddit_builders",
       "title": "I launched my B2B SaaS. How do I speed up getting leads on instagram?"
+    },
+    "d16e5b957db92614": {
+      "first_seen": "2026-12-28",
+      "source": "ft_companies",
+      "title": "Mexico’s drive to build a chip sector on back of AI boom"
     },
     "d19c0e19e44793b2": {
       "first_seen": "2026-10-01",
@@ -5295,6 +5355,11 @@
       "first_seen": "2026-09-21",
       "source": "hn_ask",
       "title": "Ask HN: Is it impossible to disable Siri on macOS 27?"
+    },
+    "dbca27bd2e6470b2": {
+      "first_seen": "2026-12-28",
+      "source": "hn_ask",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?"
     },
     "dc1966dd4706332e": {
       "first_seen": "2026-10-03",
