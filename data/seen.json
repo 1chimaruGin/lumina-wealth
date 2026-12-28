@@ -1,5 +1,5 @@
 {
-  "count": 1225,
+  "count": 1238,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -240,6 +240,11 @@
       "first_seen": "2026-09-24",
       "source": "hn_show",
       "title": "Show HN: I built a post-mortem debugger for native Windows x64/x86 crashes"
+    },
+    "0b5acb6e14637a54": {
+      "first_seen": "2026-12-29",
+      "source": "economist_fin",
+      "title": "AI is making recruiters return to old talent-hunting ways"
     },
     "0b943b34f96f56d2": {
       "first_seen": "2026-10-18",
@@ -860,6 +865,11 @@
       "first_seen": "2026-11-07",
       "source": "hn_show",
       "title": "Show HN: Stroq – a local audit of what your coding agent did and why"
+    },
+    "24ff3761a4f77da4": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "I'm Exhausted"
     },
     "25da9c1289801aa5": {
       "first_seen": "2026-12-13",
@@ -2061,6 +2071,11 @@
       "source": "awealthofcommonsense",
       "title": "Do Retirees Have Too Much Money in the Stock Market?"
     },
+    "55456a6a0bcb3277": {
+      "first_seen": "2026-12-29",
+      "source": "marketwatch",
+      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life"
+    },
     "55aa1dc18cbb251b": {
       "first_seen": "2026-11-09",
       "source": "hn_show",
@@ -2155,6 +2170,11 @@
       "first_seen": "2026-11-04",
       "source": "hn_show",
       "title": "Show HN: HackerChurn – which SaaS tools HN wants to cancel"
+    },
+    "5985dd2823f835e1": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
     },
     "599c95193b51a96b": {
       "first_seen": "2026-11-19",
@@ -2576,6 +2596,11 @@
       "source": "reddit_builders",
       "title": "My new SaaS reached $1200 MRR!!"
     },
+    "6952d36249dfc801": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?"
+    },
     "6954c2918556f038": {
       "first_seen": "2026-10-02",
       "source": "hn_show",
@@ -2630,6 +2655,11 @@
       "first_seen": "2026-12-11",
       "source": "hn_show",
       "title": "Show HN: Ultra-wideband pt. 1 – how it works"
+    },
+    "6b86f54f163f01fa": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "I am still not convinced"
     },
     "6bcbd1b996df15e7": {
       "first_seen": "2026-10-21",
@@ -2876,6 +2906,11 @@
       "source": "hn_show",
       "title": "Show HN: MailAccess – the true Email OSINT framework"
     },
+    "735bbc39d4c067b5": {
+      "first_seen": "2026-12-29",
+      "source": "hn_show",
+      "title": "Show HN: OpenSurgery – practice surgery in your browser"
+    },
     "73b24eb698e80244": {
       "first_seen": "2026-10-09",
       "source": "hn_show",
@@ -2905,6 +2940,11 @@
       "first_seen": "2026-09-22",
       "source": "hn_show",
       "title": "Show HN: Hack – my Hacker News mobile client now lets you block AI posts"
+    },
+    "7465d2fa94ab8f6d": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "Ask HN: Why don't tech workers have a strong union?"
     },
     "746e36a1457dfadf": {
       "first_seen": "2026-12-09",
@@ -3150,6 +3190,11 @@
       "first_seen": "2026-10-29",
       "source": "marketwatch",
       "title": "3 reasons home prices keep going up, even though fewer people are buying"
+    },
+    "7df3b14d9523f68d": {
+      "first_seen": "2026-12-29",
+      "source": "ft_companies",
+      "title": "The year the UK’s hottest retirement trade cooled"
     },
     "7e1b17e91a6b6a2c": {
       "first_seen": "2026-10-21",
@@ -4431,6 +4476,11 @@
       "source": "ft_companies",
       "title": "US tech stocks tumble as concerns over AI spending intensify"
     },
+    "b40ccea161567893": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "Ask HN: What does AI 2.0 look like?"
+    },
     "b450e551abb74931": {
       "first_seen": "2026-12-06",
       "source": "hn_show",
@@ -5071,6 +5121,11 @@
       "source": "hn_show",
       "title": "Show HN: Use your OpenAI subscription to create audiobooks"
     },
+    "d05e7a386107aa1a": {
+      "first_seen": "2026-12-29",
+      "source": "awealthofcommonsense",
+      "title": "Talk Your Book: The Asset Allocation Playbook for 2027"
+    },
     "d0a6308da2eec8f6": {
       "first_seen": "2026-12-14",
       "source": "hn_ask",
@@ -5295,6 +5350,11 @@
       "first_seen": "2026-10-19",
       "source": "coindesk",
       "title": "Crypto audits give investors false sense of security as Q3 hacks cost $1.18 billion, Hacken says"
+    },
+    "d8e50c667ee4ec23": {
+      "first_seen": "2026-12-29",
+      "source": "marketwatch",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?"
     },
     "d8f53164e01e3c35": {
       "first_seen": "2026-11-18",
@@ -5605,6 +5665,11 @@
       "first_seen": "2026-11-04",
       "source": "reddit_builders",
       "title": "Jasper went from a $1.5B valuation to a reported 20% internal cut in about a year. What does that teach new SaaS builders about building on "
+    },
+    "e857e1307fcef235": {
+      "first_seen": "2026-12-29",
+      "source": "hn_ask",
+      "title": "Doomerism is more exhausting than AI"
     },
     "e86027df822f90e5": {
       "first_seen": "2026-09-20",
