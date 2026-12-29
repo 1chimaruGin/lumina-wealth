@@ -120,3 +120,4 @@
 {"at": "2026-12-27", "mode": "daily", "sources_ok": 31, "sources_total": 31, "failed": [], "candidates": 227, "picks": 0, "scored_by": "claude-code", "cost_usd": 0.29603, "new_lessons": 3, "degraded": []}
 {"at": "2026-12-28", "mode": "daily", "sources_ok": 29, "sources_total": 31, "failed": ["behavioralscientist", "timharford"], "candidates": 207, "picks": 2, "scored_by": "claude-code", "cost_usd": 0.27985, "new_lessons": 3, "degraded": []}
 {"at": "2026-12-29", "mode": "daily", "sources_ok": 31, "sources_total": 31, "failed": [], "candidates": 219, "picks": 1, "scored_by": "claude-code", "cost_usd": 0.30708, "new_lessons": 3, "degraded": []}
+{"at": "2026-12-30", "mode": "daily", "sources_ok": 31, "sources_total": 31, "failed": [], "candidates": 229, "picks": 3, "scored_by": "claude-code", "cost_usd": 0.2991, "new_lessons": 3, "degraded": []}

@@ -1,5 +1,5 @@
 {
-  "count": 1238,
+  "count": 1251,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -50,6 +50,11 @@
       "first_seen": "2026-10-25",
       "source": "hn_show",
       "title": "Show HN: agent-usage-guard – a Claude Code mod to protect your usage window"
+    },
+    "014fff1eb78e78fd": {
+      "first_seen": "2026-12-30",
+      "source": "hn_show",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
     },
     "016479c1ca843f13": {
       "first_seen": "2026-10-29",
@@ -110,6 +115,11 @@
       "first_seen": "2026-10-09",
       "source": "hn_show",
       "title": "Show HN: Procinsh – A 3D Linux process inspector"
+    },
+    "038b8e3bb1621079": {
+      "first_seen": "2026-12-30",
+      "source": "bbc_business",
+      "title": "Discount retailer Poundstretcher on brink of administration"
     },
     "0399a0401b25eb75": {
       "first_seen": "2026-10-09",
@@ -1866,6 +1876,11 @@
       "source": "ft_companies",
       "title": "HSBC’s bet on bots could reshape the wealth wars"
     },
+    "4d1d1642aa62cc0c": {
+      "first_seen": "2026-12-30",
+      "source": "indicator",
+      "title": "Why Pokémon cards are growing faster than your retirement account (Encore)"
+    },
     "4d20a54c0eac7cc0": {
       "first_seen": "2026-10-07",
       "source": "bbc_business",
@@ -2751,6 +2766,11 @@
       "source": "hn_ask",
       "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed"
     },
+    "6e755fa45f57c6a2": {
+      "first_seen": "2026-12-30",
+      "source": "hn_show",
+      "title": "Show HN: Stem Fission, a new music source separation model"
+    },
     "6e93a757e35ab48f": {
       "first_seen": "2026-10-29",
       "source": "reddit_builders",
@@ -3346,6 +3366,11 @@
       "source": "hn_ask",
       "title": "Ask HN: What are you working on? (December 2026)"
     },
+    "845d7193a4523965": {
+      "first_seen": "2026-12-30",
+      "source": "hn_ask",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?"
+    },
     "84a8485377b7e2c9": {
       "first_seen": "2026-11-27",
       "source": "hn_ask",
@@ -3675,6 +3700,11 @@
       "first_seen": "2026-10-10",
       "source": "hn_show",
       "title": "Show HN: Quake ported to safe Rust, playable in browser"
+    },
+    "9189bb8f29ec348a": {
+      "first_seen": "2026-12-30",
+      "source": "hn_ask",
+      "title": "Ask HN: Why Build a Software Factory?"
     },
     "91a1bade31a290a3": {
       "first_seen": "2026-11-30",
@@ -4091,6 +4121,11 @@
       "source": "nikkei_asia",
       "title": "US has full confidence in Takaichi's fiscal discipline: Treasury official"
     },
+    "a25ccc2dd0bf663c": {
+      "first_seen": "2026-12-30",
+      "source": "ft_companies",
+      "title": "What airlines can do to fix the sputtering engine market"
+    },
     "a2da745830e5decf": {
       "first_seen": "2026-11-21",
       "source": "hn_show",
@@ -4356,10 +4391,20 @@
       "source": "hn_show",
       "title": "Show HN: Apogee: Rebuilding Mozilla's Orbit, fully local and private"
     },
+    "adaf85413013bb2b": {
+      "first_seen": "2026-12-30",
+      "source": "hn_show",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
+    },
     "addcb9e869faa539": {
       "first_seen": "2026-09-29",
       "source": "ft_companies",
       "title": "TotalEnergies boosts buybacks and dividends as oil prices surge"
+    },
+    "ae01eff0ea911ced": {
+      "first_seen": "2026-12-30",
+      "source": "ft_companies",
+      "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza"
     },
     "ae3d83d813a6043f": {
       "first_seen": "2026-11-26",
@@ -4410,6 +4455,11 @@
       "first_seen": "2026-11-04",
       "source": "hn_show",
       "title": "Show HN: Subvocal – Talk to your computer without making noise"
+    },
+    "b038c68c27822e50": {
+      "first_seen": "2026-12-30",
+      "source": "hn_show",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler"
     },
     "b09bb44bfd32c55e": {
       "first_seen": "2026-11-07",
@@ -4481,6 +4531,11 @@
       "source": "hn_ask",
       "title": "Ask HN: What does AI 2.0 look like?"
     },
+    "b41a1d1e3e3d5b87": {
+      "first_seen": "2026-12-30",
+      "source": "ft_companies",
+      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts"
+    },
     "b450e551abb74931": {
       "first_seen": "2026-12-06",
       "source": "hn_show",
@@ -4550,6 +4605,11 @@
       "first_seen": "2026-11-16",
       "source": "hn_show",
       "title": "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP"
+    },
+    "b6bd623562bdc0e7": {
+      "first_seen": "2026-12-30",
+      "source": "howibuiltthis",
+      "title": "Ariat: Beth Cross. The Consulting Assignment that Launched the World's Biggest Equestrian Brand"
     },
     "b6d27ada39475d11": {
       "first_seen": "2026-09-24",
@@ -5430,6 +5490,11 @@
       "first_seen": "2026-10-10",
       "source": "economist_fin",
       "title": "In search of tax alpha"
+    },
+    "dc79d5363e278316": {
+      "first_seen": "2026-12-30",
+      "source": "hn_ask",
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?"
     },
     "dd23b6754dfdde09": {
       "first_seen": "2026-12-06",
