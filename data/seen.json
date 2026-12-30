@@ -1,5 +1,5 @@
 {
-  "count": 1251,
+  "count": 1263,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -360,6 +360,11 @@
       "first_seen": "2026-12-08",
       "source": "bbc_business",
       "title": "Report calls for government spending transparency"
+    },
+    "0e95cead27f83eba": {
+      "first_seen": "2026-12-31",
+      "source": "coindesk",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards"
     },
     "0ea575d9c4e561dc": {
       "first_seen": "2026-09-21",
@@ -1276,6 +1281,11 @@
       "source": "hn_show",
       "title": "Show HN: Trail – new kind of logic game"
     },
+    "3490bd1d89ccca9b": {
+      "first_seen": "2026-12-31",
+      "source": "hn_show",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM"
+    },
     "34c146c1bc5c134d": {
       "first_seen": "2026-09-26",
       "source": "hn_show",
@@ -1290,6 +1300,11 @@
       "first_seen": "2026-11-16",
       "source": "hn_show",
       "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax"
+    },
+    "34e5dd6a2c860490": {
+      "first_seen": "2026-12-31",
+      "source": "awealthofcommonsense",
+      "title": "Animal Spirits: We’re Cooked"
     },
     "3545971f30911d51": {
       "first_seen": "2026-12-15",
@@ -1620,6 +1635,11 @@
       "first_seen": "2026-10-23",
       "source": "hn_ask",
       "title": "eMudhra to Exit Global SSL/TLS Certificate Business;"
+    },
+    "4235097d96798191": {
+      "first_seen": "2026-12-31",
+      "source": "hn_show",
+      "title": "Show HN: Websites that closed for the holidays for security reasons"
     },
     "42535f84b4dd9be0": {
       "first_seen": "2026-11-18",
@@ -2361,6 +2381,11 @@
       "source": "hn_show",
       "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers"
     },
+    "5f58fa730940db2c": {
+      "first_seen": "2026-12-31",
+      "source": "hn_ask",
+      "title": "Ask HN: Best short but information dense books?"
+    },
     "5f85cf6c7fc2ee3b": {
       "first_seen": "2026-10-29",
       "source": "hn_show",
@@ -2430,6 +2455,11 @@
       "first_seen": "2026-09-28",
       "source": "ft_companies",
       "title": "AI hyperscalers are transforming debt"
+    },
+    "63117e520c9e832c": {
+      "first_seen": "2026-12-31",
+      "source": "coindesk",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds"
     },
     "633b02f51097aa6f": {
       "first_seen": "2026-12-14",
@@ -4316,6 +4346,11 @@
       "source": "hn_show",
       "title": "Show HN: 3D story maps in JupyterLab, written in Python, run in the browser"
     },
+    "aab7359bb5ed56ea": {
+      "first_seen": "2026-12-31",
+      "source": "hn_show",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live"
+    },
     "ab29ca8bc2a8e5f5": {
       "first_seen": "2026-11-05",
       "source": "awealthofcommonsense",
@@ -4836,6 +4871,11 @@
       "source": "hn_show",
       "title": "Show HN: WallHop – 12ft.io is gone, so I built a replacement"
     },
+    "bf8e788179db7ae0": {
+      "first_seen": "2026-12-31",
+      "source": "hn_ask",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic"
+    },
     "bff9d77ec76cff10": {
       "first_seen": "2026-11-18",
       "source": "hn_show",
@@ -5120,6 +5160,16 @@
       "first_seen": "2026-12-05",
       "source": "abnormalreturns",
       "title": "Personal finance links: saving heartache"
+    },
+    "cd3407422f2cfcd4": {
+      "first_seen": "2026-12-31",
+      "source": "hn_ask",
+      "title": "Ask HN: What is the end game of AI?"
+    },
+    "cd45d04236c47913": {
+      "first_seen": "2026-12-31",
+      "source": "hn_show",
+      "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck"
     },
     "cd69215e60e4b7a4": {
       "first_seen": "2026-09-21",
@@ -5861,6 +5911,11 @@
       "source": "ft_companies",
       "title": "Crest Nicholson appoints new chair as housebuilder battles to stay afloat"
     },
+    "ecb4a7fdcac8543f": {
+      "first_seen": "2026-12-31",
+      "source": "nikkei_asia",
+      "title": "Japan's AI ambitions run up against an old outsourcing habit"
+    },
     "ed5093f09a0ab083": {
       "first_seen": "2026-12-25",
       "source": "hn_show",
@@ -5870,6 +5925,11 @@
       "first_seen": "2026-10-27",
       "source": "reddit_builders",
       "title": "Should SaaS platforms support customers who want to pay with stablecoins?"
+    },
+    "ed9098a7bc84453f": {
+      "first_seen": "2026-12-31",
+      "source": "hn_show",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
     },
     "edeaa49e1f5e7570": {
       "first_seen": "2026-10-22",
