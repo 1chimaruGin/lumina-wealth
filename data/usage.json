@@ -1474,11 +1474,25 @@
       "picks": 3,
       "run": "daily:2026-12-31",
       "stopped": null
+    },
+    {
+      "at": "2027-01-01",
+      "billed": false,
+      "calls": 7,
+      "cost_usd": 0.0,
+      "equivalent_usd_not_charged": 0.02649,
+      "input_tokens": 116156,
+      "items": 237,
+      "mode": "daily",
+      "output_tokens": 33168,
+      "picks": 3,
+      "run": "daily:2027-01-01",
+      "stopped": null
     }
   ],
   "totals_last_400_runs": {
     "cost_usd": 0.0,
-    "input_tokens": 6949767,
-    "output_tokens": 2237590
+    "input_tokens": 7065923,
+    "output_tokens": 2270758
   }
 }
