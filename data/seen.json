@@ -1,5 +1,5 @@
 {
-  "count": 1275,
+  "count": 1288,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -85,6 +85,11 @@
       "first_seen": "2026-10-18",
       "source": "hn_show",
       "title": "Show HN: Esp32sim – Run ESP32 firmware in the browser"
+    },
+    "0287d6921bde546d": {
+      "first_seen": "2027-01-02",
+      "source": "hn_show",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube"
     },
     "02aed7570a698e49": {
       "first_seen": "2026-12-10",
@@ -350,6 +355,11 @@
       "first_seen": "2026-12-18",
       "source": "awealthofcommonsense",
       "title": "Animal Spirits: The Fed Just Might Crash the Stock Market"
+    },
+    "0d7ae1a436a685f0": {
+      "first_seen": "2027-01-02",
+      "source": "marketwatch",
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
     },
     "0dbc4de87d07b7f7": {
       "first_seen": "2026-11-05",
@@ -1146,6 +1156,11 @@
       "source": "hn_show",
       "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features"
     },
+    "2e325218b61e6983": {
+      "first_seen": "2027-01-02",
+      "source": "bbc_business",
+      "title": "Energy bills rise for millions as price cap jumps by 26%"
+    },
     "2e872540e50a8ee3": {
       "first_seen": "2026-09-28",
       "source": "hn_ask",
@@ -1931,6 +1946,11 @@
       "source": "ft_companies",
       "title": "Temu’s UK sales more than double to $171mn"
     },
+    "4d7a162c8dec8876": {
+      "first_seen": "2027-01-02",
+      "source": "hn_ask",
+      "title": "Tell HN: You can't ever change your Anthropic email"
+    },
     "4e40bb256af08a13": {
       "first_seen": "2026-09-17",
       "source": "hn_show",
@@ -2611,6 +2631,11 @@
       "source": "hn_show",
       "title": "Show HN: Proa – A Rust web framework with fast SSR and multi-target rendering"
     },
+    "66f39c4ce3b70957": {
+      "first_seen": "2027-01-02",
+      "source": "awealthofcommonsense",
+      "title": "An Average Year in the Stock Market?"
+    },
     "672218037c44806f": {
       "first_seen": "2026-12-17",
       "source": "economist_fin",
@@ -2830,6 +2855,11 @@
       "first_seen": "2026-10-29",
       "source": "reddit_builders",
       "title": "relator digital: tudo que voce precisa para seu trafego pago"
+    },
+    "6eb3248358fcd894": {
+      "first_seen": "2027-01-02",
+      "source": "hn_ask",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?"
     },
     "6f4551363709e1c3": {
       "first_seen": "2026-11-27",
@@ -3201,6 +3231,11 @@
       "source": "bbc_business",
       "title": "White House lifts tariffs on some Canadian goods as midterm elections loom"
     },
+    "7aa1d4d6c9b73317": {
+      "first_seen": "2027-01-02",
+      "source": "hn_show",
+      "title": "Show HN: I built a local-first typesetting studio, Manicule"
+    },
     "7b06ea738f27b6bf": {
       "first_seen": "2026-10-06",
       "source": "ft_companies",
@@ -3510,6 +3545,11 @@
       "first_seen": "2026-09-18",
       "source": "sethgodin",
       "title": "A series of bad decisions"
+    },
+    "8879c066f32c0f32": {
+      "first_seen": "2027-01-02",
+      "source": "hn_show",
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works"
     },
     "88a1de970ec6cee5": {
       "first_seen": "2026-10-03",
@@ -3990,6 +4030,11 @@
       "first_seen": "2026-11-17",
       "source": "hn_ask",
       "title": "Ask HN: Stripe closed us after one $1,500 invoice and never asked for evidence"
+    },
+    "9cec3e4861674ffe": {
+      "first_seen": "2027-01-02",
+      "source": "hn_ask",
+      "title": "Tell HN: Today I have some hope about programming"
     },
     "9cfb5433a5a1f760": {
       "first_seen": "2026-10-27",
@@ -4771,6 +4816,11 @@
       "source": "hn_show",
       "title": "Show HN: Waymark – A workflow engine that compiles jobs instead of replaying"
     },
+    "b8dea1460e82031f": {
+      "first_seen": "2027-01-02",
+      "source": "hn_show",
+      "title": "Show HN: Much Faster Rust Compiles"
+    },
     "b9182ed3303a5e4e": {
       "first_seen": "2026-12-16",
       "source": "nikkei_asia",
@@ -5391,6 +5441,11 @@
       "source": "hn_show",
       "title": "Show HN: An atlas of system designs with interactive architecture diagrams"
     },
+    "d46f441bdb87cb28": {
+      "first_seen": "2027-01-02",
+      "source": "ft_companies",
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite"
+    },
     "d49ab84d681895f6": {
       "first_seen": "2026-11-11",
       "source": "reddit_builders",
@@ -5466,6 +5521,11 @@
       "source": "hn_show",
       "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS"
     },
+    "d776b0c09dc6a404": {
+      "first_seen": "2027-01-02",
+      "source": "hn_show",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling"
+    },
     "d7d9a2a25df6ba53": {
       "first_seen": "2026-11-05",
       "source": "hn_ask",
@@ -5485,6 +5545,11 @@
       "first_seen": "2026-11-09",
       "source": "ft_companies",
       "title": "Private equity firm seeks to take control of LIV Golf from Saudi wealth fund"
+    },
+    "d81aa1512db3dfca": {
+      "first_seen": "2027-01-02",
+      "source": "ft_companies",
+      "title": "AI giants must rapidly report safety breaches under US states’ new laws"
     },
     "d83ec17eb498ffe0": {
       "first_seen": "2026-12-02",
