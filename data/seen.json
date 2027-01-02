@@ -1,5 +1,5 @@
 {
-  "count": 1288,
+  "count": 1301,
   "items": {
     "0011f826a1d9a10a": {
       "first_seen": "2026-12-06",
@@ -1671,6 +1671,11 @@
       "source": "hn_ask",
       "title": "eMudhra to Exit Global SSL/TLS Certificate Business;"
     },
+    "41ffe5e5f9183bad": {
+      "first_seen": "2027-01-03",
+      "source": "hn_show",
+      "title": "Show HN: I typeset 27,000 books to make a new literature archive"
+    },
     "4235097d96798191": {
       "first_seen": "2026-12-31",
       "source": "hn_show",
@@ -1930,6 +1935,11 @@
       "first_seen": "2026-11-16",
       "source": "ft_companies",
       "title": "HSBC’s bet on bots could reshape the wealth wars"
+    },
+    "4d16ad154ffc7a60": {
+      "first_seen": "2027-01-03",
+      "source": "hn_ask",
+      "title": "AI Has Dehumanized Me"
     },
     "4d1d1642aa62cc0c": {
       "first_seen": "2026-12-30",
@@ -2220,6 +2230,11 @@
       "first_seen": "2026-12-17",
       "source": "hn_show",
       "title": "Show HN: I made a Gmail extension that finds out the person behind an email"
+    },
+    "58126ea87edb0f27": {
+      "first_seen": "2027-01-03",
+      "source": "marketwatch",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
     },
     "582131a7fe8952fe": {
       "first_seen": "2026-12-06",
@@ -2921,6 +2936,11 @@
       "source": "hn_ask",
       "title": "Ask HN: How to deal with shipping AI-written code you don't understand?"
     },
+    "7128eb069081aad5": {
+      "first_seen": "2027-01-03",
+      "source": "hn_show",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer"
+    },
     "7146a2c9412fa2a4": {
       "first_seen": "2026-12-09",
       "source": "hn_show",
@@ -3371,6 +3391,11 @@
       "source": "hn_show",
       "title": "Show HN: A guided 3D Leonardo da Vinci museum, built in code"
     },
+    "80c1ce7adf595d85": {
+      "first_seen": "2027-01-03",
+      "source": "hn_show",
+      "title": "Show HN: Big Dill – Pickleball in the browser"
+    },
     "812873a8e1e5facc": {
       "first_seen": "2026-10-23",
       "source": "marketwatch",
@@ -3530,6 +3555,11 @@
       "first_seen": "2026-10-19",
       "source": "marketwatch",
       "title": "These surprising stocks could be some of the biggest drivers of S&P 500 earnings growth"
+    },
+    "8795f39fa85ea2b5": {
+      "first_seen": "2027-01-03",
+      "source": "hn_show",
+      "title": "Show HN: Math Skill Trees"
     },
     "87bfcd60a0ae4630": {
       "first_seen": "2026-12-26",
@@ -4331,6 +4361,11 @@
       "source": "hn_show",
       "title": "Show HN: Fuck_data_brokers.py"
     },
+    "a6201793f5872fef": {
+      "first_seen": "2027-01-03",
+      "source": "hn_ask",
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups"
+    },
     "a6515c4c4a10b8db": {
       "first_seen": "2026-10-14",
       "source": "ft_companies",
@@ -4410,6 +4445,11 @@
       "first_seen": "2026-12-05",
       "source": "hn_show",
       "title": "Show HN: Custom X64-86 Operating System Written from Scratch"
+    },
+    "a96bccb46a8cb911": {
+      "first_seen": "2027-01-03",
+      "source": "hn_ask",
+      "title": "Tell HN: Travis CI shutting down by July 2027"
     },
     "a9d1da02010a0270": {
       "first_seen": "2026-10-26",
@@ -4646,6 +4686,11 @@
       "source": "hn_show",
       "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale"
     },
+    "b3be5b60041207ed": {
+      "first_seen": "2027-01-03",
+      "source": "marketwatch",
+      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
+    },
     "b3c26f3e27925974": {
       "first_seen": "2027-01-01",
       "source": "hn_ask",
@@ -4765,6 +4810,11 @@
       "first_seen": "2026-10-06",
       "source": "hn_ask",
       "title": "Tell HN: Bob Cringely has died"
+    },
+    "b72fd77ffeba9919": {
+      "first_seen": "2027-01-03",
+      "source": "bbc_business",
+      "title": "Surge in heating oil prices after strikes on Iran"
     },
     "b74bafa555b1872f": {
       "first_seen": "2026-10-27",
@@ -5186,6 +5236,11 @@
       "source": "hn_show",
       "title": "Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
     },
+    "ca3586e32bed31d7": {
+      "first_seen": "2027-01-03",
+      "source": "hn_ask",
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing"
+    },
     "ca81b9fb123eb4d9": {
       "first_seen": "2026-11-22",
       "source": "ft_companies",
@@ -5260,6 +5315,11 @@
       "first_seen": "2026-12-05",
       "source": "abnormalreturns",
       "title": "Personal finance links: saving heartache"
+    },
+    "ccf0d2cfb7e9f1bd": {
+      "first_seen": "2027-01-03",
+      "source": "bbc_business",
+      "title": "Middle East conflict could tip world closer to recession, economist warns"
     },
     "cd3407422f2cfcd4": {
       "first_seen": "2026-12-31",
@@ -5430,6 +5490,11 @@
       "first_seen": "2026-12-22",
       "source": "hn_show",
       "title": "Show HN: Vespin – a Slack style workspace for coding agents"
+    },
+    "d413c58faba51849": {
+      "first_seen": "2027-01-03",
+      "source": "hn_show",
+      "title": "Show HN: Big Wide – A social network built on RSS"
     },
     "d41cf6f493c765af": {
       "first_seen": "2026-12-10",
